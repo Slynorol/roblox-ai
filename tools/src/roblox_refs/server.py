@@ -1,0 +1,131 @@
+"""MCP server that lets an agent search the library and look at what it finds."""
+
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+from pathlib import Path
+from typing import Literal
+
+from mcp.server.mcpserver import Image, MCPServer
+from mcp.server.mcpserver.exceptions import ToolError
+from PIL import UnidentifiedImageError
+
+from .catalog import COLLECTIONS, find_root, resolve_asset, scan
+from .render import render_preview
+from .search import SearchIndex
+
+MAX_RESULTS = 50
+MAX_VIEW = 6
+
+INSTRUCTIONS = """\
+A library of Roblox reference media: GUI styles, HUDs, icons, game thumbnails,
+VFX, animation and cutscene frames, creator docs screenshots and sound effects.
+
+Look before you design: search_references to find candidates, then
+view_references on the 2-6 most relevant ones. Note layout, spacing, colour,
+outline weight and hierarchy, then build something original. Never copy another
+game's logo or artwork.
+"""
+
+
+def create_server(root: Path) -> MCPServer:
+    assets = scan(root)
+    index = SearchIndex(assets)
+    server = MCPServer("roblox-refs", instructions=INSTRUCTIONS)
+
+    @server.tool()
+    def list_collections() -> list[dict]:
+        """List the collections, what each is for, and its folders."""
+        counts = Counter(asset.collection for asset in assets)
+        folders: dict[str, set[str]] = {}
+        for asset in assets:
+            if asset.category:
+                folders.setdefault(asset.collection, set()).add(asset.category.split("/")[0])
+        return [
+            {
+                "collection": name,
+                "best_for": description,
+                "files": counts[name],
+                "folders": sorted(folders.get(name, ())),
+            }
+            for name, description in COLLECTIONS.items()
+            if counts[name]
+        ]
+
+    @server.tool()
+    def search_references(
+        query: str = "",
+        collection: str = "",
+        category: str = "",
+        kind: Literal["", "image", "animation", "video", "audio"] = "",
+        limit: int = 12,
+    ) -> list[dict]:
+        """Find reference files by words in their file and folder names.
+
+        Args:
+            query: What to look for, e.g. "pet shop" or "level up". Empty lists everything.
+            collection: Only this collection, e.g. "ui-styles". See list_collections.
+            category: Only folders containing this text, e.g. "horror".
+            kind: Only this type of file. "animation" means GIF.
+            limit: Maximum results, up to 50.
+        """
+        if collection and collection not in COLLECTIONS:
+            raise ToolError(f"unknown collection {collection!r}; use one of {list(COLLECTIONS)}")
+        results = index.search(
+            query,
+            collection=collection,
+            category=category,
+            kind=kind,
+            limit=min(max(limit, 1), MAX_RESULTS),
+        )
+        return [{"path": r.asset.path, "kind": r.asset.kind} for r in results]
+
+    @server.tool(structured_output=False)
+    def view_references(paths: list[str], max_size: int = 768) -> list:
+        """Look at reference images found with search_references.
+
+        GIFs are shown as a strip of frames. Video and audio files can't be shown,
+        so their location on disk is returned instead.
+
+        Args:
+            paths: Up to 6 library paths.
+            max_size: Longest side of each returned image in pixels (128-2048).
+        """
+        if not 1 <= len(paths) <= MAX_VIEW:
+            raise ToolError(f"pass between 1 and {MAX_VIEW} paths")
+        content: list = []
+        for relative in paths:
+            try:
+                file = resolve_asset(root, relative)
+            except (ValueError, FileNotFoundError) as error:
+                content.append(f"{relative}: {error}")
+                continue
+            if file.suffix.lower() in {".mp4", ".mp3", ".ogg", ".wav"}:
+                content.append(f"{relative}: cannot be previewed. File: {file}")
+                continue
+            try:
+                data, image_format, note = render_preview(file, max_size)
+            except (OSError, UnidentifiedImageError) as error:
+                content.append(f"{relative}: could not read the image ({error})")
+                continue
+            content.append(f"{relative} ({note})")
+            content.append(Image(data=data, format=image_format))
+        return content
+
+    return server
+
+
+def main(argv: list[str] | None = None) -> None:
+    parser = argparse.ArgumentParser(prog="roblox-refs-mcp", description=__doc__)
+    parser.add_argument("--root", help="path to your roblox-ai clone")
+    args = parser.parse_args(argv)
+    try:
+        root = find_root(args.root)
+    except FileNotFoundError as error:
+        parser.error(str(error))
+    create_server(root).run()
+
+
+if __name__ == "__main__":
+    main()

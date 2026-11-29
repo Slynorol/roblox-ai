@@ -3,13 +3,14 @@ name = "roblox-refs"
 version = "0.1.0"
 description = "Search and view the roblox-ai reference library from the terminal or any MCP client."
 requires-python = ">=3.10"
-dependencies = []
+dependencies = ["mcp>=2.0,<3", "pillow>=10.1"]
 
 [dependency-groups]
 dev = ["pytest>=8"]
 
 [project.scripts]
 roblox-refs = "roblox_refs.cli:main"
+roblox-refs-mcp = "roblox_refs.server:main"
 
 [build-system]
 requires = ["hatchling"]
