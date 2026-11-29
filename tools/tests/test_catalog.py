@@ -1,5 +1,6 @@
 import pytest
 
+from roblox_refs import catalog
 from roblox_refs.catalog import ENV_ROOT, find_root, resolve_asset, scan
 
 
@@ -35,6 +36,24 @@ def test_find_root_reads_environment(library, monkeypatch):
 def test_find_root_rejects_a_folder_without_collections(tmp_path):
     with pytest.raises(FileNotFoundError):
         find_root(tmp_path)
+
+
+def test_find_root_ignores_other_projects_with_similar_folders(tmp_path, monkeypatch):
+    """A game project with its own animations/ folder is not the library."""
+    (tmp_path / "animations").mkdir()
+    monkeypatch.delenv(ENV_ROOT, raising=False)
+    monkeypatch.chdir(tmp_path)
+    # Pretend the package is installed here too, so the real checkout isn't found.
+    monkeypatch.setattr(catalog, "__file__", str(tmp_path / "site-packages" / "catalog.py"))
+    with pytest.raises(FileNotFoundError):
+        find_root()
+
+
+def test_find_root_detects_a_checkout_from_a_subfolder(library, monkeypatch):
+    (library / "tools/src/roblox_refs").mkdir(parents=True)
+    monkeypatch.delenv(ENV_ROOT, raising=False)
+    monkeypatch.chdir(library / "ui-styles")
+    assert find_root() == library.resolve()
 
 
 def test_resolve_asset_returns_the_file(library):

@@ -55,6 +55,11 @@ def is_library_root(path: Path) -> bool:
     return any((path / name).is_dir() for name in COLLECTIONS)
 
 
+def is_checkout(path: Path) -> bool:
+    """Stricter than is_library_root: game projects also have folders like animations/."""
+    return (path / "tools" / "src" / "roblox_refs").is_dir() and is_library_root(path)
+
+
 def find_root(explicit: str | os.PathLike[str] | None = None) -> Path:
     """Locate the library: explicit path, then $ROBLOX_REFS_ROOT, then parent folders."""
     chosen = explicit or os.environ.get(ENV_ROOT)
@@ -66,7 +71,7 @@ def find_root(explicit: str | os.PathLike[str] | None = None) -> Path:
 
     for start in (Path.cwd(), Path(__file__).resolve().parent):
         for candidate in (start, *start.parents):
-            if is_library_root(candidate):
+            if is_checkout(candidate):
                 return candidate.resolve()
 
     raise FileNotFoundError(f"roblox-ai library not found. Pass --root or set {ENV_ROOT}.")
