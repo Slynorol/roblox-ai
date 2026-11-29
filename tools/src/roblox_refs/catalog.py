@@ -90,8 +90,11 @@ def scan(root: Path) -> list[Asset]:
                 if kind is None:
                     continue
                 full = Path(folder) / filename
-                inside = full.relative_to(base)
-                category = inside.parent.as_posix()
+                try:
+                    size = full.stat().st_size
+                except OSError:  # e.g. a path too long for Windows without long path support
+                    continue
+                category = full.relative_to(base).parent.as_posix()
                 assets.append(
                     Asset(
                         path=full.relative_to(root).as_posix(),
@@ -99,7 +102,7 @@ def scan(root: Path) -> list[Asset]:
                         category="" if category == "." else category,
                         name=stem,
                         kind=kind,
-                        size=full.stat().st_size,
+                        size=size,
                     )
                 )
     assets.sort(key=lambda asset: asset.path)

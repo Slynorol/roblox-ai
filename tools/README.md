@@ -9,12 +9,14 @@ You need [uv](https://docs.astral.sh/uv/) and a clone of this repository.
 The full library is over 1 GB. To download only what you need:
 
 ```bash
-git clone --filter=blob:none --sparse https://github.com/isaiahagi/roblox-ai.git
+git clone -c core.longpaths=true --filter=blob:none --sparse https://github.com/isaiahagi/roblox-ai.git
 cd roblox-ai
 git sparse-checkout set tools skill ui-styles vfx animations
 ```
 
-Add or remove collection names on the last line. A normal `git clone` gets everything.
+Add or remove collection names on the last line. Leave out `--filter=blob:none --sparse` and the last line to get everything.
+
+Some filenames are very long. On Windows, `core.longpaths` lets Git write them; if the search skips some, also [enable long paths in Windows](https://learn.microsoft.com/windows/win32/fileio/maximum-file-path-limitation).
 
 ## MCP server
 

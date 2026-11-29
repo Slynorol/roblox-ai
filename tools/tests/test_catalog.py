@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pytest
 
 from roblox_refs import catalog
@@ -21,6 +23,21 @@ def test_scan_fills_in_asset_fields(library):
     assert asset.size == 3
     assert by_path["sfx/cc0-audio/explosion/big-boom-0a1b2c3d.mp3"].kind == "audio"
     assert by_path["animations/11-tab-switch/ui-book-styles-1.gif"].kind == "animation"
+
+
+def test_scan_skips_files_it_cannot_read(library, monkeypatch):
+    """Windows can list a file whose path is too long for it to open."""
+    real_stat = Path.stat
+
+    def stat(path, *args, **kwargs):
+        if path.name == "after-3-am-1.jpg":
+            raise FileNotFoundError(path)
+        return real_stat(path, *args, **kwargs)
+
+    monkeypatch.setattr(Path, "stat", stat)
+    paths = [asset.path for asset in scan(library)]
+    assert len(paths) == 9
+    assert "game-refs/horror/after-3-am-1.jpg" not in paths
 
 
 def test_find_root_prefers_explicit_path_over_environment(library, tmp_path_factory, monkeypatch):
