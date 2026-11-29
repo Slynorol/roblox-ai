@@ -26,6 +26,12 @@ A categorized media library for **Roblox developers, designers, animators, and A
 
 > Some references are cross-listed in more than one folder so they are easier to find, so the file count is higher than the unique count. The sound effects in [`sfx/cc0-audio/`](./sfx/cc0-audio/) are short clips released under CC0, sorted by type: interface clicks, rewards, impacts, whooshes, explosions, magic, swords, footsteps, doors, power-ups, and more.
 
+## Let your AI assistant search it
+
+The [`tools/`](./tools/) folder has an MCP server so Claude Code, Codex and other agents can search the library and look at the images themselves, plus a `roblox-refs` command line search. There is also a [Claude Code skill](./skill/SKILL.md), based on [@Usermanfr](https://github.com/Usermanfr)'s suggestion in [#1](https://github.com/isaiahagi/roblox-ai/issues/1).
+
+Setup takes one command: see the [setup guide](./tools/README.md).
+
 ## Using the references
 
 1. Pick the folder that matches your goal, such as `ui-styles/`, `vfx/`, or `game-refs/`.

@@ -9,9 +9,11 @@ Library root: `<path-to-roblox-ai>` (github.com/isaiahagi/roblox-ai)
 
 ## How to use
 
-1. Pick the folder that fits the task (table below).
-2. List the folder before opening anything. Most filenames describe the subject or game; `previews/` and `game-refs/game-icons/` use numbers or IDs, so the folder name is the only clue there.
-3. Open 3-6 matching images with the Read tool (it shows images) and note layout, spacing, colors, outline thickness, font weight and hierarchy.
+1. Find candidates:
+   - If the `roblox-refs` MCP tools are available, call `search_references` (e.g. "pet shop").
+   - Otherwise, pick the folder that fits the task (table below) and list it. From a shell, `uv run --project <path-to-roblox-ai>/tools roblox-refs --root <path-to-roblox-ai> search pet shop` searches the whole library.
+2. Most filenames describe the subject or game. `previews/` and `game-refs/game-icons/` use numbers or IDs, so the folder name is the only clue there.
+3. Look at 3-6 matching images, with `view_references` or the Read tool, and note layout, spacing, colors, outline thickness, font weight and hierarchy.
 4. Build an ORIGINAL version in the game's own style. Never copy logos, thumbnails or distinctive artwork of other games 1:1.
 
 If the user has a fixed house style, that style wins; use the library only for layout and composition ideas.
@@ -39,4 +41,4 @@ Find images fast with Glob, e.g. `<path-to-roblox-ai>/ui-styles/**/*shop*`.
 
 ## Rights
 
-Reference does not mean free to reuse. Only the audio in `sfx/cc0-audio/` is released under CC0. Treat everything else as inspiration.
+Reference does not mean free to reuse. The audio in `sfx/cc0-audio/` is released under CC0. Treat everything else as inspiration unless its license says otherwise.
