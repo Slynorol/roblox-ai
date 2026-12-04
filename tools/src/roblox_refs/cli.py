@@ -9,6 +9,7 @@ from dataclasses import asdict
 
 from .catalog import COLLECTIONS, KINDS, find_root, scan
 from .search import SearchIndex
+from .stats import human_size, summarise
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -17,6 +18,7 @@ def build_parser() -> argparse.ArgumentParser:
     commands = parser.add_subparsers(dest="command", required=True)
 
     commands.add_parser("collections", help="list the collections and how many files each has")
+    commands.add_parser("stats", help="show how much of the library is downloaded")
 
     search = commands.add_parser("search", help="search by file and folder name")
     search.add_argument("query", nargs="*", help="words to look for, e.g. pet shop")
@@ -41,6 +43,19 @@ def main(argv: list[str] | None = None) -> int:
         counts = Counter(asset.collection for asset in assets)
         for name, description in COLLECTIONS.items():
             print(f"{name:<18} {counts[name]:>6}  {description}")
+        return 0
+
+    if args.command == "stats":
+        stats = summarise(assets)
+        for item in stats.collections:
+            kinds = ", ".join(f"{kind} {count}" for kind, count in item.kinds.items())
+            print(
+                f"{item.collection:<18} {item.files:>6} files "
+                f"{human_size(item.size):>9} {item.folders:>4} folders  {kinds}"
+            )
+        print(f"{'total':<18} {stats.files:>6} files {human_size(stats.size):>9}")
+        if stats.empty_collections:
+            print(f"not downloaded: {', '.join(stats.empty_collections)}")
         return 0
 
     results = SearchIndex(assets).search(

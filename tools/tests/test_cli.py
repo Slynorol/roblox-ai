@@ -11,6 +11,16 @@ def test_collections_lists_counts(library, capsys):
     assert any(line.split()[:2] == ["sfx", "2"] for line in lines)
 
 
+def test_stats_reports_files_and_size(library, capsys):
+    assert main(["--root", str(library), "stats"]) == 0
+    out = capsys.readouterr().out
+    assert "sfx" in out
+    assert "total" in out
+    assert "10 files" in out
+    assert "not downloaded:" in out
+    assert "roblox-docs" in out.split("not downloaded:")[1]
+
+
 def test_search_prints_paths(library, capsys):
     assert main(["--root", str(library), "search", "pet", "inventory"]) == 0
     assert capsys.readouterr().out.splitlines()[0] == (
