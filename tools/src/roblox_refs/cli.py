@@ -10,6 +10,7 @@ from dataclasses import asdict
 from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, scan
 from .duplicates import find_duplicates
 from .search import SearchIndex
+from .security import audit
 from .stats import human_size, summarise
 from .verify import verify
 from . import __version__
@@ -42,6 +43,14 @@ def build_parser() -> argparse.ArgumentParser:
         "--images", action="store_true", help="also decode every image (slow)"
     )
     check.add_argument("--json", action="store_true", help="print issues as JSON")
+
+    audit_parser = commands.add_parser(
+        "audit", help="look for code that reads cookies, posts to webhooks or drops a payload"
+    )
+    audit_parser.add_argument(
+        "--media", action="store_true", help="also check that every media file is what it claims"
+    )
+    audit_parser.add_argument("--json", action="store_true", help="print findings as JSON")
 
     search = commands.add_parser("search", help="search by file and folder name")
     search.add_argument("query", nargs="*", help="words to look for, e.g. pet shop")
@@ -131,6 +140,24 @@ def main(argv: list[str] | None = None) -> int:
                 print(issue)
             print(f"{len(issues)} issues in {len(assets)} files")
         return 0 if not issues else 1
+
+    if args.command == "audit":
+        findings = audit(root, assets, media=args.media)
+        if args.json:
+            print(
+                json.dumps(
+                    [
+                        {"check": item.check, "path": item.path, "detail": item.detail}
+                        for item in findings
+                    ],
+                    indent=2,
+                )
+            )
+        else:
+            for item in findings:
+                print(item)
+            print(f"{len(findings)} findings")
+        return 0 if not findings else 1
 
     results = SearchIndex(assets).search(
         " ".join(args.query),

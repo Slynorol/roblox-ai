@@ -50,7 +50,7 @@ def test_every_doc_names_folders_that_exist():
 @pytest.mark.parametrize("doc", DOCS, ids=lambda path: path.name)
 def test_no_doc_contains_a_credential_grab(doc):
     text = doc.read_text(encoding="utf-8").lower()
-    for pattern in ("document.cookie", "localstorage", "webhook", "bearer ", "api_key="):
+    for pattern in ("document.cookie", "localstorage", "webhook", "bearer ", "api_key="):  # refs-audit: allow
         assert pattern not in text, f"{doc.name} contains {pattern}"
 
 

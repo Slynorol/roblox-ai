@@ -73,6 +73,31 @@ def test_verify_can_print_json(tmp_path, capsys):
     assert {issue["kind"] for issue in issues} == {"missing-readme", "empty-file"}
 
 
+def test_audit_passes_on_a_clean_checkout(tmp_path, capsys):
+    (tmp_path / "tools").mkdir()
+    (tmp_path / "vfx").mkdir()
+    (tmp_path / "tools/clean.py").write_text("x = 1\n")
+    assert main(["--root", str(tmp_path), "audit"]) == 0
+    assert "0 findings" in capsys.readouterr().out
+
+
+def test_audit_fails_on_a_cookie_reader(tmp_path, capsys):
+    (tmp_path / "tools").mkdir()
+    (tmp_path / "vfx").mkdir()
+    (tmp_path / "tools/evil.js").write_text("const c = document.cookie\n")  # refs-audit: allow
+    assert main(["--root", str(tmp_path), "audit"]) == 1
+    assert "cookie-access" in capsys.readouterr().out
+
+
+def test_audit_can_print_json(tmp_path, capsys):
+    (tmp_path / "tools").mkdir()
+    (tmp_path / "vfx").mkdir()
+    (tmp_path / "tools/dropper.exe").write_text("MZ")
+    assert main(["--root", str(tmp_path), "audit", "--json"]) == 1
+    [finding] = json.loads(capsys.readouterr().out)
+    assert finding["check"] == "unexpected-file"
+
+
 def test_search_prints_paths(library, capsys):
     assert main(["--root", str(library), "search", "pet", "inventory"]) == 0
     assert capsys.readouterr().out.splitlines()[0] == (
