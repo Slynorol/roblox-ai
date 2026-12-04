@@ -38,7 +38,23 @@ def anchors(path: Path) -> set[str]:
     return found
 
 
+def in_checkout(path: Path) -> bool:
+    """Whether the top-level folder a path lives in was downloaded at all."""
+    try:
+        relative = path.resolve().relative_to(REPO)
+    except ValueError:
+        return True  # outside the repo: let the normal existence check decide
+    if not relative.parts:
+        return True
+    return (REPO / relative.parts[0]).exists()
+
+
 def broken_links() -> list[str]:
+    """Report links whose target is missing from the checkout.
+
+    A link into a folder that was not downloaded (a sparse checkout) is skipped
+    rather than reported, because the target may exist upstream.
+    """
     problems = []
     for doc in markdown_files():
         text = doc.read_text(encoding="utf-8")
@@ -49,7 +65,9 @@ def broken_links() -> list[str]:
             target = unquote(target)
             resolved = (doc.parent / target).resolve() if target else doc
             if not resolved.exists():
-                problems.append(f"{doc.relative_to(REPO)}: {raw} does not exist")
+                downloaded = in_checkout(doc.parent / target) if target else True
+                if downloaded:
+                    problems.append(f"{doc.relative_to(REPO)}: {raw} does not exist")
                 continue
             if anchor and resolved.suffix == ".md":
                 if slug(anchor) not in anchors(resolved):

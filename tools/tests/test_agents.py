@@ -29,13 +29,20 @@ def test_the_index_lists_every_agent_folder():
 
 
 def test_every_doc_names_folders_that_exist():
-    """A doc that names a renamed folder sends the agent nowhere."""
-    existing = {path.name for path in REPO.iterdir() if path.is_dir()}
+    """A doc that names a renamed folder sends the agent nowhere.
+
+    The allowed set is built from the catalog plus the non-media folders that
+    documentation lives in, so the check works in a sparse checkout that has not
+    downloaded the media.
+    """
+    from roblox_refs.catalog import COLLECTIONS
+
+    allowed = set(COLLECTIONS) | {"agents", "docs", "references", "skill", "tools"}
     mentioned = re.compile(r"`([a-z][a-z0-9-]+)/")
     for doc in DOCS:
         text = doc.read_text(encoding="utf-8")
         names = set(mentioned.findall(text))
-        assert names <= existing, f"{doc.name} mentions missing folders: {sorted(names - existing)}"
+        assert names <= allowed, f"{doc.name} mentions missing folders: {sorted(names - allowed)}"
         if "Where to look" in text:
             assert len(names) >= 3, f"{doc.name} names too few folders to be useful"
 
