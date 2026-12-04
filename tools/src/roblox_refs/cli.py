@@ -8,6 +8,7 @@ from collections import Counter
 from dataclasses import asdict
 
 from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, scan
+from .details import describe
 from .duplicates import find_duplicates
 from .search import SearchIndex
 from .security import audit
@@ -51,6 +52,10 @@ def build_parser() -> argparse.ArgumentParser:
         "--media", action="store_true", help="also check that every media file is what it claims"
     )
     audit_parser.add_argument("--json", action="store_true", help="print findings as JSON")
+
+    show = commands.add_parser("show", help="describe one reference file")
+    show.add_argument("path", help="a library path, as printed by search")
+    show.add_argument("--json", action="store_true", help="print the description as JSON")
 
     search = commands.add_parser("search", help="search by file and folder name")
     search.add_argument("query", nargs="*", help="words to look for, e.g. pet shop")
@@ -159,6 +164,20 @@ def main(argv: list[str] | None = None) -> int:
                 print(item)
             print(f"{len(findings)} findings")
         return 0 if not findings else 1
+
+    if args.command == "show":
+        try:
+            info = describe(root, args.path)
+        except (ValueError, FileNotFoundError) as error:
+            print(error)
+            return 1
+        if args.json:
+            print(json.dumps(info, indent=2))
+            return 0
+        width = max(len(key) for key in info)
+        for key, value in info.items():
+            print(f"{key:<{width}}  {value}")
+        return 0
 
     results = SearchIndex(assets).search(
         " ".join(args.query),

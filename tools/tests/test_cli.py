@@ -127,3 +127,21 @@ def test_search_can_skip_results(library, capsys):
     # Paging past the end is reported the same way as no matches at all.
     assert main(["--root", str(library), "search", "pet", "--limit", "1", "--offset", "1"]) == 1
     assert capsys.readouterr().out.strip() == ""
+
+def test_show_describes_one_file(library, capsys):
+    assert main(["--root", str(library), "show", "sfx/cc0-audio/explosion/big-boom-0a1b2c3d.mp3"]) == 0
+    out = capsys.readouterr().out
+    assert "collection  sfx" in out
+    assert "kind        audio" in out
+
+
+def test_show_can_print_json(library, capsys):
+    assert main(["--root", str(library), "show", "sfx/cc0-audio/ui-click/basic-click-wooden-e50d3e8f.mp3", "--json"]) == 0
+    info = json.loads(capsys.readouterr().out)
+    assert info["category"] == "cc0-audio/ui-click"
+    assert info["bytes"] == 6
+
+
+def test_show_rejects_a_path_outside_the_library(library, capsys):
+    assert main(["--root", str(library), "show", "../README.md"]) == 1
+    assert "outside the library" in capsys.readouterr().out
