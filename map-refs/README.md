@@ -64,4 +64,4 @@ useful at all.
 
 Each subfolder has a `README.md` naming where the images came from and what to
 learn from them. Reference does not mean free to reuse; see the
-[rights section](../../README.md#rights) in the root README.
+[rights section](../README.md#rights) in the root README.
