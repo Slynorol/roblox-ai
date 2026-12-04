@@ -58,6 +58,7 @@ def build_parser() -> argparse.ArgumentParser:
     search.add_argument("--category", default="", help="only folders containing this text")
     search.add_argument("--kind", default="", choices=["", *sorted(set(KINDS.values()))])
     search.add_argument("--limit", type=int, default=20)
+    search.add_argument("--offset", type=int, default=0, help="skip this many ranked results")
     search.add_argument("--json", action="store_true", help="print results as JSON")
     return parser
 
@@ -165,6 +166,7 @@ def main(argv: list[str] | None = None) -> int:
         category=args.category,
         kind=args.kind,
         limit=args.limit,
+        offset=args.offset,
     )
     if args.json:
         print(json.dumps([asdict(result.asset) for result in results], indent=2))

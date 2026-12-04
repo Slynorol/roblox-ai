@@ -83,12 +83,14 @@ class SearchIndex:
         category: str = "",
         kind: str = "",
         limit: int = 20,
+        offset: int = 0,
     ) -> list[Result]:
         """Rank assets by how many query words they match, then by where they match.
 
         An empty query lists everything that passes the filters. Equally ranked
         results are spread across folders. Cross-listed copies that share a
-        filename and size appear once.
+        filename and size appear once. `offset` skips ranked results, so a caller
+        can page through a large result set.
         """
         terms = [_expand(word) for word in dict.fromkeys(tokenize(query))]
         if query.strip() and not terms:
@@ -108,7 +110,9 @@ class SearchIndex:
                 continue
             found.append(Result(asset, matched, sum(scores)))
 
-        return _spread(found)[: max(limit, 0)]
+        ranked = _spread(found)
+        start = max(offset, 0)
+        return ranked[start : start + max(limit, 0)]
 
 
 def _term_score(term: frozenset[str], fields) -> float:

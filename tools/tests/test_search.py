@@ -80,3 +80,17 @@ def test_limit_is_respected(index):
     assert len(index.search(limit=3)) == 3
     assert index.search(limit=0) == []
     assert index.search(limit=-1) == []
+
+def test_offset_pages_through_the_ranking(index):
+    everything = index.search("", limit=100)
+    first = index.search("", limit=3)
+    second = index.search("", limit=3, offset=3)
+    assert [r.asset.path for r in first + second] == [r.asset.path for r in everything[:6]]
+
+
+def test_offset_past_the_end_is_empty(index):
+    assert index.search("", limit=5, offset=10_000) == []
+
+
+def test_negative_offset_is_treated_as_zero(index):
+    assert index.search("pet", limit=1, offset=-5) == index.search("pet", limit=1)
