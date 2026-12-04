@@ -4,7 +4,7 @@ Visual references for better Roblox experiences.
 
 A categorized media library for **Roblox developers, designers, animators, and AI-assisted workflows**. This repository contains image, video and audio files.
 
-**12,165 image files** · **13 collections** · **5 MP4 clips** · **2,210 MP3 sound effects** · **14,218 unique media files by content**
+**12,141 image files** · **14 collections** · **5 MP4 clips** · **2,210 MP3 sound effects** · **14,220 unique media files by content**
 
 ## Contents
 
@@ -14,6 +14,7 @@ A categorized media library for **Roblox developers, designers, animators, and A
 | [`cutscenes/`](./cutscenes/) | Framing, camera, and storytelling | 6 |
 | [`game-refs/`](./game-refs/) | Gameplay, icons, and thumbnail references | 6,604 |
 | [`logos/`](./logos/) | Game branding and icon composition | 10 |
+| [`map-refs/`](./map-refs/) | Environment, layout, and lighting references for maps | 2 |
 | [`motion-references/`](./motion-references/) | Animation, camera, cutscene, and motion sequence references | 172 |
 | [`previews/`](./previews/) | Quick inspiration by category | 709 |
 | [`roblox-docs/`](./roblox-docs/) | Creator documentation visuals | 3,732 |
