@@ -7,6 +7,8 @@ sparse checkout only lists what was actually downloaded.
 from __future__ import annotations
 
 import os
+from collections import Counter
+from collections.abc import Iterable
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -108,6 +110,26 @@ def scan(root: Path) -> list[Asset]:
                 )
     assets.sort(key=lambda asset: asset.path)
     return assets
+
+
+def describe_collections(assets: Iterable[Asset]) -> list[dict]:
+    """Describe each collection that has files: count, purpose and top folders."""
+    assets = list(assets)
+    counts = Counter(asset.collection for asset in assets)
+    folders: dict[str, set[str]] = {}
+    for asset in assets:
+        if asset.category:
+            folders.setdefault(asset.collection, set()).add(asset.category.split("/")[0])
+    return [
+        {
+            "collection": name,
+            "best_for": description,
+            "files": counts[name],
+            "folders": sorted(folders.get(name, ())),
+        }
+        for name, description in COLLECTIONS.items()
+        if counts[name]
+    ]
 
 
 def resolve_asset(root: Path, relative: str) -> Path:

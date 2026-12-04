@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 
 from roblox_refs import catalog
-from roblox_refs.catalog import ENV_ROOT, find_root, resolve_asset, scan
+from roblox_refs.catalog import ENV_ROOT, describe_collections, find_root, resolve_asset, scan
 
 
 def test_scan_indexes_only_collection_media(library):
@@ -104,3 +104,10 @@ def test_resolve_asset_refuses_absolute_paths_outside_the_library(library):
 def test_resolve_asset_reports_missing_files(library):
     with pytest.raises(FileNotFoundError):
         resolve_asset(library, "vfx/01-hit-spark/nope.png")
+
+def test_describe_collections_reports_purpose_and_folders(library):
+    rows = {row["collection"]: row for row in describe_collections(scan(library))}
+    assert "logos" not in rows
+    assert rows["sfx"]["best_for"]
+    assert rows["sfx"]["files"] == 2
+    assert rows["sfx"]["folders"] == ["cc0-audio"]

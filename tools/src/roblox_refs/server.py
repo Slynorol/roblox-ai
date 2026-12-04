@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import argparse
-from collections import Counter
 from pathlib import Path
 from typing import Literal
 
@@ -11,7 +10,7 @@ from mcp.server.mcpserver import Image, MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
 from PIL import UnidentifiedImageError
 
-from .catalog import COLLECTIONS, find_root, resolve_asset, scan
+from .catalog import COLLECTIONS, describe_collections, find_root, resolve_asset, scan
 from .render import render_preview
 from .search import SearchIndex
 
@@ -37,21 +36,7 @@ def create_server(root: Path) -> MCPServer:
     @server.tool()
     def list_collections() -> list[dict]:
         """List the collections, what each is for, and its folders."""
-        counts = Counter(asset.collection for asset in assets)
-        folders: dict[str, set[str]] = {}
-        for asset in assets:
-            if asset.category:
-                folders.setdefault(asset.collection, set()).add(asset.category.split("/")[0])
-        return [
-            {
-                "collection": name,
-                "best_for": description,
-                "files": counts[name],
-                "folders": sorted(folders.get(name, ())),
-            }
-            for name, description in COLLECTIONS.items()
-            if counts[name]
-        ]
+        return describe_collections(assets)
 
     @server.tool()
     def search_references(
