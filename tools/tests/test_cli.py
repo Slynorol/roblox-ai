@@ -48,6 +48,31 @@ def test_duplicates_can_print_json_and_filter_by_size(library, capsys):
     assert json.loads(capsys.readouterr().out) == []
 
 
+def test_verify_passes_on_a_clean_checkout(tmp_path, capsys):
+    (tmp_path / "vfx").mkdir()
+    (tmp_path / "vfx/README.md").write_text("effects")
+    (tmp_path / "vfx/spark.png").write_bytes(b"x")
+    assert main(["--root", str(tmp_path), "verify"]) == 0
+    assert "0 issues in 1 files" in capsys.readouterr().out
+
+
+def test_verify_fails_on_an_unknown_collection(tmp_path, capsys):
+    (tmp_path / "vfx").mkdir()
+    (tmp_path / "vfx/spark.png").write_bytes(b"x")
+    (tmp_path / "new-refs").mkdir()
+    (tmp_path / "new-refs/thing.png").write_bytes(b"x")
+    assert main(["--root", str(tmp_path), "verify"]) == 1
+    assert "unknown-collection: new-refs" in capsys.readouterr().out
+
+
+def test_verify_can_print_json(tmp_path, capsys):
+    (tmp_path / "vfx").mkdir()
+    (tmp_path / "vfx/spark.png").write_bytes(b"")
+    assert main(["--root", str(tmp_path), "verify", "--json"]) == 1
+    issues = json.loads(capsys.readouterr().out)
+    assert {issue["kind"] for issue in issues} == {"missing-readme", "empty-file"}
+
+
 def test_search_prints_paths(library, capsys):
     assert main(["--root", str(library), "search", "pet", "inventory"]) == 0
     assert capsys.readouterr().out.splitlines()[0] == (

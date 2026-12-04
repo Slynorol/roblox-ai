@@ -11,6 +11,7 @@ from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, scan
 from .duplicates import find_duplicates
 from .search import SearchIndex
 from .stats import human_size, summarise
+from .verify import verify
 from . import __version__
 
 
@@ -33,6 +34,14 @@ def build_parser() -> argparse.ArgumentParser:
         "--min-bytes", type=int, default=1, help="ignore duplicates smaller than this"
     )
     duplicates.add_argument("--json", action="store_true", help="print groups as JSON")
+
+    check = commands.add_parser(
+        "verify", help="check that the checkout is structurally sound"
+    )
+    check.add_argument(
+        "--images", action="store_true", help="also decode every image (slow)"
+    )
+    check.add_argument("--json", action="store_true", help="print issues as JSON")
 
     search = commands.add_parser("search", help="search by file and folder name")
     search.add_argument("query", nargs="*", help="words to look for, e.g. pet shop")
@@ -104,6 +113,24 @@ def main(argv: list[str] | None = None) -> int:
         total = sum(group.wasted for group in groups)
         print(f"{len(groups)} duplicate groups, {human_size(total)} reclaimable")
         return 0
+
+    if args.command == "verify":
+        issues = verify(root, assets, check_images=args.images)
+        if args.json:
+            print(
+                json.dumps(
+                    [
+                        {"kind": issue.kind, "path": issue.path, "detail": issue.detail}
+                        for issue in issues
+                    ],
+                    indent=2,
+                )
+            )
+        else:
+            for issue in issues:
+                print(issue)
+            print(f"{len(issues)} issues in {len(assets)} files")
+        return 0 if not issues else 1
 
     results = SearchIndex(assets).search(
         " ".join(args.query),
