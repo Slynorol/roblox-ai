@@ -1,0 +1,41 @@
+name: security
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Weekly, so a pattern that lands in an image or a dependency is caught even
+    # if nobody opens a pull request.
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      # Only the code. The audit does not need the media, and the media is most
+      # of the repository.
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            agents
+            docs
+            references
+            skill
+            tools
+      - uses: astral-sh/setup-uv@v10.4.0
+        with:
+          python-version: "3.13"
+      - name: Look for credential access, webhooks and disguised payloads
+        run: uv run --locked --project tools roblox-refs audit
+      - name: Reject files the library never uses
+        run: |
+          unexpected=$(git ls-files | grep -Ev '\.(png|jpg|jpeg|webp|gif|mp4|mp3|ogg|wav|md|mdc|py|ts|toml|lock|yml|yaml|json|txt|gitignore|gitattributes)$' || true)
+          if [ -n "$unexpected" ]; then
+            echo "These tracked files have an extension the library does not use:"
+            echo "$unexpected"
+            exit 1
+          fi
