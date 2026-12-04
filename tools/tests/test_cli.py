@@ -36,6 +36,18 @@ def test_stats_reports_files_and_size(library, capsys):
     assert "roblox-docs" in out.split("not downloaded:")[1]
 
 
+def test_duplicates_reports_cross_listed_files(library, capsys):
+    assert main(["--root", str(library), "duplicates"]) == 0
+    out = capsys.readouterr().out
+    assert "vfx/01-hit-spark/combat-fx-1.png" in out
+    assert "1 duplicate groups" in out
+
+
+def test_duplicates_can_print_json_and_filter_by_size(library, capsys):
+    assert main(["--root", str(library), "duplicates", "--json", "--min-bytes", "100"]) == 0
+    assert json.loads(capsys.readouterr().out) == []
+
+
 def test_search_prints_paths(library, capsys):
     assert main(["--root", str(library), "search", "pet", "inventory"]) == 0
     assert capsys.readouterr().out.splitlines()[0] == (

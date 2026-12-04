@@ -8,6 +8,7 @@ from collections import Counter
 from dataclasses import asdict
 
 from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, scan
+from .duplicates import find_duplicates
 from .search import SearchIndex
 from .stats import human_size, summarise
 from . import __version__
@@ -24,6 +25,14 @@ def build_parser() -> argparse.ArgumentParser:
     )
     collections.add_argument("--json", action="store_true", help="print the list as JSON")
     commands.add_parser("stats", help="show how much of the library is downloaded")
+
+    duplicates = commands.add_parser(
+        "duplicates", help="list files whose content is stored more than once"
+    )
+    duplicates.add_argument(
+        "--min-bytes", type=int, default=1, help="ignore duplicates smaller than this"
+    )
+    duplicates.add_argument("--json", action="store_true", help="print groups as JSON")
 
     search = commands.add_parser("search", help="search by file and folder name")
     search.add_argument("query", nargs="*", help="words to look for, e.g. pet shop")
@@ -64,6 +73,36 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{'total':<18} {stats.files:>6} files {human_size(stats.size):>9}")
         if stats.empty_collections:
             print(f"not downloaded: {', '.join(stats.empty_collections)}")
+        return 0
+
+    if args.command == "duplicates":
+        groups = [
+            group
+            for group in find_duplicates(root, assets)
+            if group.size >= args.min_bytes
+        ]
+        if args.json:
+            print(
+                json.dumps(
+                    [
+                        {
+                            "digest": group.digest,
+                            "size": group.size,
+                            "wasted": group.wasted,
+                            "paths": list(group.paths),
+                        }
+                        for group in groups
+                    ],
+                    indent=2,
+                )
+            )
+            return 0
+        for group in groups:
+            print(f"{human_size(group.wasted):>9} wasted  {human_size(group.size)} x {len(group.paths)}")
+            for path in group.paths:
+                print(f"  {path}")
+        total = sum(group.wasted for group in groups)
+        print(f"{len(groups)} duplicate groups, {human_size(total)} reclaimable")
         return 0
 
     results = SearchIndex(assets).search(
