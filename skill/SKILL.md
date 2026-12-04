@@ -28,6 +28,7 @@ If the user has a fixed house style, that style wins; use the library only for l
 | Buttons | `previews/buttons-user-interface/`, `ui-styles/10-chunky-candy-buttons/`, `ui-styles/11-glossy-bubble/` |
 | Specific screens | `ui-styles/103-settings-menu/`, `ui-styles/111-codes-redeem-box/`, `ui-styles/13-pet-collector-grid/`, `ui-styles/108-damage-numbers/` |
 | Style per genre (mockups, contact sheets) | `style-refs/` |
+| Maps, environments, lighting passes | `map-refs/`, `previews/nature-user-interface/` |
 | Game thumbnails / icons by genre | `game-refs/`, `thumbnails/` |
 | Logos | `logos/` |
 | VFX (hit spark, slash, fireball, aura, level-up, portal...) | `vfx/`, `previews/vfx-*/`, `previews/effects-*/` |
