@@ -15,6 +15,7 @@ COLLECTIONS: dict[str, str] = {
     "cutscenes": "Framing, camera and storytelling",
     "game-refs": "Gameplay, icon and thumbnail references by genre",
     "logos": "Game branding and icon composition",
+    "map-refs": "Environment, layout and lighting references for maps",
     "motion-references": "Animation, camera and cutscene frame sequences",
     "previews": "Quick inspiration by category",
     "roblox-docs": "Creator documentation visuals",
