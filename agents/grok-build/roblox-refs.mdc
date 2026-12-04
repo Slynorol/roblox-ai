@@ -1,0 +1,69 @@
+---
+description: Roblox reference-first workflow, Luau server authority and UI layout rules
+globs: **/*.{lua,luau,json,md}
+alwaysApply: true
+---
+
+# Roblox project rules
+
+The reference library is at `<path-to-roblox-ai>` (or `$ROBLOX_REFS_ROOT`). It is
+a local clone of 12,000+ Roblox reference images plus sound effects. Nothing
+here needs network access.
+
+## Look before you build
+
+Before writing any GUI, art, VFX, animation or map code, open real references:
+
+```
+uv run --project <root>/tools roblox-refs --root <root> search <words>
+```
+
+| Task | Folder |
+| :--- | :--- |
+| Whole GUI look | `ui-styles/`, `previews/*-user-interface/` |
+| Stud-style menus, shops, HUDs | `visual-refs/studs-ui/` |
+| Icons | `visual-refs/icons/` |
+| Maps, environments, lighting | `map-refs/` |
+| Thumbnails, icons by genre | `game-refs/`, `thumbnails/` |
+| VFX | `vfx/`, `previews/vfx-*/` |
+| Animation | `animations/`, `motion-references/` |
+| Cutscenes, camera | `cutscenes/` |
+| Studio feature screenshots | `roblox-docs/` |
+| Sound effects | `sfx/cc0-audio/` (CC0 only) |
+
+Open three to six images and extract the layout grid, type scale, colour roles,
+shape language and button states. Rebuild the structure; do not copy another
+game's artwork, logo, icons or fonts.
+
+## Server authority
+
+- Currency, rewards, purchases, progression and inventory are decided on the
+  server. The client sends intent and the server validates.
+- Validate every remote: argument types, ranges, ownership, and a rate limit on
+  anything a player can spam.
+- Never trust a client-supplied amount, item id, price or stat.
+- DataStore: retry with backoff, never block a player's join on a write, and
+  never silently reset a save when a read fails.
+
+## Luau style
+
+- Modular, one responsibility per module, `--!strict` where practical.
+- No `while true do task.wait()` polling for state an event already provides.
+- Disconnect every `RBXScriptConnection` you create outside the script's
+  lifetime.
+- One remote per feature, not one per action.
+- Do not reformat code you were not asked to change.
+
+## UI
+
+- `UIListLayout`, `UIGridLayout`, `UIPadding`, `UIAspectRatioConstraint` over
+  absolute offsets, always.
+- Palette and type scale in a `ModuleScript` table, referenced by role name.
+- One corner radius and one stroke weight per hierarchy level.
+- Verify at 1920x1080, 1280x720, a 9:16 phone aspect, and with gamepad selection
+  visible.
+
+## Reporting
+
+State which reference folders you used, what you ran in Studio, and what you
+could not test. Never claim a feature is production-ready without evidence.
