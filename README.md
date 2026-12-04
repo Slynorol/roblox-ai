@@ -33,6 +33,22 @@ The [`tools/`](./tools/) folder has an MCP server so Claude Code, Codex and othe
 
 Setup takes one command: see the [setup guide](./tools/README.md).
 
+### Ready-made integrations
+
+[`agents/`](./agents/) has a drop-in file for each agent, all generated from one [core prompt](./agents/core-prompt.md) so they cannot drift apart:
+
+| Agent | File | Installs to |
+| :--- | :--- | :--- |
+| Claude Code | [`agents/claude-code/SKILL.md`](./agents/claude-code/SKILL.md) | `~/.claude/skills/roblox-visual-refs/` |
+| OpenAI Codex | [`agents/codex/AGENTS.md`](./agents/codex/AGENTS.md) | `AGENTS.md` in your project |
+| Google Antigravity | [`agents/antigravity/rules.md`](./agents/antigravity/rules.md) | your workspace rules file |
+| OpenCode | [`agents/opencode/`](./agents/opencode/) | `.opencode/` |
+| Grok CLI | [`agents/grok-cli/GROK.md`](./agents/grok-cli/GROK.md) | `GROK.md` in your project |
+| Grok Build / Cursor | [`agents/grok-build/roblox-refs.mdc`](./agents/grok-build/roblox-refs.mdc) | `.cursor/rules/` |
+| Local LLMs | [`agents/local-llm/`](./agents/local-llm/) | paste the prompt, or build a context pack |
+
+None of these integrations fetch anything from the network, read cookies, or send data anywhere. They point the agent at a local clone and tell it where to look.
+
 ## Using the references
 
 1. Pick the folder that matches your goal, such as `ui-styles/`, `vfx/`, or `game-refs/`.
