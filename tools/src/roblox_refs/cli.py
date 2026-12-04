@@ -7,17 +7,22 @@ import json
 from collections import Counter
 from dataclasses import asdict
 
-from .catalog import COLLECTIONS, KINDS, find_root, scan
+from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, scan
 from .search import SearchIndex
 from .stats import human_size, summarise
+from . import __version__
 
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="roblox-refs", description=__doc__)
     parser.add_argument("--root", help="path to your roblox-ai clone")
+    parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     commands = parser.add_subparsers(dest="command", required=True)
 
-    commands.add_parser("collections", help="list the collections and how many files each has")
+    collections = commands.add_parser(
+        "collections", help="list the collections and how many files each has"
+    )
+    collections.add_argument("--json", action="store_true", help="print the list as JSON")
     commands.add_parser("stats", help="show how much of the library is downloaded")
 
     search = commands.add_parser("search", help="search by file and folder name")
@@ -41,6 +46,9 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.command == "collections":
         counts = Counter(asset.collection for asset in assets)
+        if args.json:
+            print(json.dumps(describe_collections(assets), indent=2))
+            return 0
         for name, description in COLLECTIONS.items():
             print(f"{name:<18} {counts[name]:>6}  {description}")
         return 0

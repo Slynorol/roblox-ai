@@ -11,6 +11,21 @@ def test_collections_lists_counts(library, capsys):
     assert any(line.split()[:2] == ["sfx", "2"] for line in lines)
 
 
+def test_collections_can_print_json(library, capsys):
+    assert main(["--root", str(library), "collections", "--json"]) == 0
+    rows = {row["collection"]: row for row in json.loads(capsys.readouterr().out)}
+    assert rows["sfx"]["files"] == 2
+    assert rows["sfx"]["folders"] == ["cc0-audio"]
+    assert "logos" not in rows
+
+
+def test_version_is_printed_without_a_library(capsys):
+    with pytest.raises(SystemExit) as stop:
+        main(["--version"])
+    assert stop.value.code == 0
+    assert capsys.readouterr().out.startswith("roblox-refs ")
+
+
 def test_stats_reports_files_and_size(library, capsys):
     assert main(["--root", str(library), "stats"]) == 0
     out = capsys.readouterr().out
