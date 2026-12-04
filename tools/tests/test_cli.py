@@ -145,3 +145,21 @@ def test_show_can_print_json(library, capsys):
 def test_show_rejects_a_path_outside_the_library(library, capsys):
     assert main(["--root", str(library), "show", "../README.md"]) == 1
     assert "outside the library" in capsys.readouterr().out
+
+def test_preview_writes_a_smaller_copy(tmp_path, capsys):
+    (tmp_path / "ui-styles/real").mkdir(parents=True)
+    from PIL import Image
+    Image.new("RGB", (2000, 1000), "navy").save(tmp_path / "ui-styles/real/big.png")
+    out = tmp_path / "small.jpg"
+    assert main(["--root", str(tmp_path), "preview", "ui-styles/real/big.png", "--out", str(out)]) == 0
+    assert out.exists()
+    with Image.open(out) as image:
+        assert max(image.size) == 1024
+    assert "2000x1000" in capsys.readouterr().out
+
+
+def test_preview_refuses_audio(tmp_path, capsys):
+    (tmp_path / "sfx/click").mkdir(parents=True)
+    (tmp_path / "sfx/click/click.mp3").write_bytes(b"ID3")
+    assert main(["--root", str(tmp_path), "preview", "sfx/click/click.mp3"]) == 1
+    assert "cannot be previewed" in capsys.readouterr().out

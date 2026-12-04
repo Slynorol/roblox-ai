@@ -6,10 +6,14 @@ import argparse
 import json
 from collections import Counter
 from dataclasses import asdict
+from pathlib import Path
 
-from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, scan
+from PIL import UnidentifiedImageError
+
+from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, resolve_asset, scan
 from .details import describe
 from .duplicates import find_duplicates
+from .render import render_preview
 from .search import SearchIndex
 from .security import audit
 from .stats import human_size, summarise
@@ -56,6 +60,13 @@ def build_parser() -> argparse.ArgumentParser:
     show = commands.add_parser("show", help="describe one reference file")
     show.add_argument("path", help="a library path, as printed by search")
     show.add_argument("--json", action="store_true", help="print the description as JSON")
+
+    preview = commands.add_parser(
+        "preview", help="write a downscaled copy of an image so it can be attached cheaply"
+    )
+    preview.add_argument("path", help="a library path, as printed by search")
+    preview.add_argument("--out", help="where to write it (default: alongside the original)")
+    preview.add_argument("--size", type=int, default=1024, help="longest side in pixels")
 
     search = commands.add_parser("search", help="search by file and folder name")
     search.add_argument("query", nargs="*", help="words to look for, e.g. pet shop")
@@ -177,6 +188,25 @@ def main(argv: list[str] | None = None) -> int:
         width = max(len(key) for key in info)
         for key, value in info.items():
             print(f"{key:<{width}}  {value}")
+        return 0
+
+    if args.command == "preview":
+        try:
+            source = resolve_asset(root, args.path)
+        except (ValueError, FileNotFoundError) as error:
+            print(error)
+            return 1
+        if source.suffix.lower() in {".mp4", ".mp3", ".ogg", ".wav"}:
+            print(f"{args.path} is {source.suffix}, which cannot be previewed as an image")
+            return 1
+        try:
+            data, image_format, note = render_preview(source, args.size)
+        except (OSError, UnidentifiedImageError) as error:
+            print(f"could not read {args.path}: {error}")
+            return 1
+        target = Path(args.out) if args.out else source.with_name(f"{source.stem}-preview.{image_format}")
+        target.write_bytes(data)
+        print(f"{note} -> {target} ({human_size(len(data))})")
         return 0
 
     results = SearchIndex(assets).search(
