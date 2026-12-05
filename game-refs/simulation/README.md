@@ -47,3 +47,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Restaurant Tycoon 3](./restaurant-tycoon-3/) | Ultraw | 400.2M | [Play](https://www.roblox.com/games/119048529960596) |
 | [Mini War](./mini-war/) | M&M Community | 380.1M | [Play](https://www.roblox.com/games/131346454575416) |
 | [Rensselaer County](./rensselaer-county/) | Rensselaer County Official | 362.9M | [Play](https://www.roblox.com/games/4637668954) |
+| [Tank Game](./tank-game/) | 7x3 | 289.7M | [Play](https://www.roblox.com/games/119789365111500) |
