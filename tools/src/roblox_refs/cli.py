@@ -13,6 +13,7 @@ from PIL import UnidentifiedImageError
 from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, resolve_asset, scan
 from .coverage import folders_missing_readmes
 from .details import describe
+from .importer import import_image, readme_stub, validate_placement
 from .duplicates import find_duplicates
 from .names import check_names
 from .pack import build_pack
@@ -101,6 +102,14 @@ def build_parser() -> argparse.ArgumentParser:
     pack = commands.add_parser("pack", help="write a short context pack for a model that cannot browse")
     pack.add_argument("query", nargs="+", help="what the model is about to build")
     pack.add_argument("--limit", type=int, default=4)
+
+    bring = commands.add_parser("import", help="re-encode one image into a collection folder")
+    bring.add_argument("source", help="the image to import")
+    bring.add_argument("--collection", required=True, choices=list(COLLECTIONS))
+    bring.add_argument("--folder", required=True, help="subject folder, lowercase and hyphenated")
+    bring.add_argument("--name", required=True, help="file name, without an extension")
+    bring.add_argument("--title", default="", help="heading for the folder README, if one is created")
+    bring.add_argument("--source-note", default="Inspiration only.", help="attribution line for the README")
 
     gaps = commands.add_parser("coverage", help="list subject folders that have media and no README")
     gaps.add_argument("--collection", default="", choices=["", *COLLECTIONS], metavar="NAME")
@@ -271,6 +280,28 @@ def main(argv: list[str] | None = None) -> int:
         text = build_pack(root, assets, " ".join(args.query), limit=args.limit)
         print(text, end="")
         return 0 if text and "(none" not in text else 1
+
+    if args.command == "import":
+        try:
+            validate_placement(args.collection, args.folder, args.name)
+        except ValueError as error:
+            print(error)
+            return 1
+        destination = root / args.collection / args.folder / f"{args.name}.jpg"
+        try:
+            written = import_image(Path(args.source), destination)
+        except (ValueError, OSError) as error:
+            print(error)
+            return 1
+        readme = written.parent / "README.md"
+        if not readme.exists():
+            title = args.title or args.folder.replace("-", " ").title()
+            readme.write_text(
+                readme_stub(title, "Describe what this folder is for.", args.source_note),
+                encoding="utf-8",
+            )
+        print(written.relative_to(root).as_posix())
+        return 0
 
     if args.command == "coverage":
         missing = folders_missing_readmes(root, args.collection)

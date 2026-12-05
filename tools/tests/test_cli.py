@@ -194,6 +194,35 @@ def test_pack_prints_the_task_and_a_hit(library, capsys):
     assert "pet-inventory-1.png" in out
 
 
+def test_import_reencodes_into_the_library(tmp_path, capsys):
+    from PIL import Image
+
+    (tmp_path / "map-refs").mkdir()
+    source = tmp_path / "shot.jpg"
+    Image.new("RGB", (12, 8), "navy").save(source)
+    source.write_bytes(source.read_bytes() + b"PAYLOAD")
+    assert main([
+        "--root", str(tmp_path), "import", str(source),
+        "--collection", "map-refs", "--folder", "shrine-gate", "--name", "wide-shot",
+        "--source-note", "inspiration only",
+    ]) == 0
+    written = tmp_path / "map-refs" / "shrine-gate" / "wide-shot.jpg"
+    assert written.read_bytes()[-7:] != b"PAYLOAD"
+    assert "What to learn" in (written.parent / "README.md").read_text(encoding="utf-8")
+    assert "map-refs/shrine-gate/wide-shot.jpg" in capsys.readouterr().out
+
+
+def test_import_rejects_a_bad_name(tmp_path, capsys):
+    (tmp_path / "map-refs").mkdir()
+    source = tmp_path / "shot.jpg"
+    source.write_bytes(b"x")
+    assert main([
+        "--root", str(tmp_path), "import", str(source),
+        "--collection", "map-refs", "--folder", "Shrine", "--name", "wide",
+    ]) == 1
+    assert "folder name" in capsys.readouterr().out
+
+
 def test_coverage_lists_a_folder_without_a_readme(tmp_path, capsys):
     (tmp_path / "vfx/sparks").mkdir(parents=True)
     (tmp_path / "vfx/sparks/hit.png").write_bytes(b"x")
