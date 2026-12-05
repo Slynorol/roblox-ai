@@ -4,6 +4,7 @@ Characters, props, vehicles and modelling workflow. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Layered clothing jacket | [@jaidensleeps](https://x.com/jaidensleeps) | image | 2026-04-27 | [Watch](https://x.com/jaidensleeps/status/2048687606435557694) |
 | Themed hammer pack | [@Galaxy_2090_2](https://x.com/Galaxy_2090_2) | video | 2026-04-19 | [Watch](https://x.com/Galaxy_2090_2/status/2045721410606354496) |
 | Free low-poly pickaxe models | [@Deheart_lullaby](https://x.com/Deheart_lullaby) | video | 2026-02-27 | [Watch](https://x.com/Deheart_lullaby/status/2027188739332575639) |
 | Old gambling robot character | [@ibbaoo](https://x.com/ibbaoo) | video | 2026-02-19 | [Watch](https://x.com/ibbaoo/status/2024488546007207948) |
