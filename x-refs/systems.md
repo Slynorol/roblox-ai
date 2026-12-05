@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Skateboard replay system | [@nooby12310](https://x.com/nooby12310) | video | 2026-08-31 | [Watch](https://x.com/nooby12310/status/2094242726891917475) |
 | Firehose mechanic testing a 3D particle system | [@DexxterDax](https://x.com/DexxterDax) | video | 2026-08-28 | [Watch](https://x.com/DexxterDax/status/2093342962377748747) |
 | Foldable decals using EditableMesh | [@MaliciousMeans](https://x.com/MaliciousMeans) | video | 2026-07-28 | [Watch](https://x.com/MaliciousMeans/status/2081963738446360909) |
 | Flight system with trails and screen effects | [@SKATERSTUDIOS](https://x.com/SKATERSTUDIOS) | video | 2026-07-27 | [Watch](https://x.com/SKATERSTUDIOS/status/2081544097391673596) |
