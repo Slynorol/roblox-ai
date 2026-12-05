@@ -37,6 +37,10 @@ The integration is deliberately small. A large rule file gets truncated or
 ignored; a 60-line file that tells the agent where to look and what to do with
 what it finds gets followed.
 
+## The command line, if the agent can run one
+
+`roblox-refs search`, `show`, `palette`, `pack` and `random` do the same job as the MCP tools, and they work in any agent that can run a shell. `doctor` is the check to run before trusting a checkout. See the [tools guide](../tools/README.md).
+
 ## Requirements
 
 - The library cloned somewhere the agent can read. Set `ROBLOX_REFS_ROOT` to that
