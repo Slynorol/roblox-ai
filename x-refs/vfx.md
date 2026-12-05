@@ -6,6 +6,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 | :--- | :--- | :--- | :--- | :--- |
 | Remade Sol's RNG aura | [@AusraUmi](https://x.com/AusraUmi) | video | 2026-12-01 | [Watch](https://x.com/AusraUmi/status/2127604162934554674) |
 | Star magic recreation in Studio | [@TJNexus27](https://x.com/TJNexus27) | video | 2026-12-01 | [Watch](https://x.com/TJNexus27/status/2127667642882248965) |
+| Thirty-minute test of new particle features | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-12-01 | [Watch](https://x.com/Kumokoiscool/status/2127848406387180002) |
 | Work-in-progress moveset inspired by Punishing: Gray Raven | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-11-30 | [Watch](https://x.com/Kumokoiscool/status/2127426600052674603) |
 | VFX models for a Sol's RNG collaboration | [@onlyyxyyz](https://x.com/onlyyxyyz) | video | 2026-11-28 | [Watch](https://x.com/onlyyxyyz/status/2126600267395453207) |
 | Realistic explosion study | [@NicoDecem](https://x.com/NicoDecem) | video | 2026-11-28 | [Watch](https://x.com/NicoDecem/status/2126608917044310276) |
