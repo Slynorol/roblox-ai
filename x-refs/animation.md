@@ -4,6 +4,7 @@ Character motion, rigs and animation workflow. Links to posts by their creators 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Expression and talking practice on a narrator character | [@lucasda_coolest](https://x.com/lucasda_coolest) | video | 2026-12-04 | [Watch](https://x.com/lucasda_coolest/status/2128685430979846608) |
 | Car animation set with working wheels | [@100Alphh](https://x.com/100Alphh) | video | 2026-11-30 | [Watch](https://x.com/100Alphh/status/2127367473053769838) |
 | Animations for holding weapons | [@NothingS_ecial](https://x.com/NothingS_ecial) | video | 2026-11-26 | [Watch](https://x.com/NothingS_ecial/status/2126042554898719025) |
 | Shukaku rig and idle | [@ibbaoo](https://x.com/ibbaoo) | video | 2026-11-22 | [Watch](https://x.com/ibbaoo/status/2124505322685620295) |
