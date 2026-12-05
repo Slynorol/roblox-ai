@@ -4,6 +4,7 @@ GFX, game covers and icon art. Links to posts by their creators on X, newest fir
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Jailbreak scene render | [@ItalimpexFX](https://x.com/ItalimpexFX) | image | 2021-06-22 | [Watch](https://x.com/ItalimpexFX/status/1407401362997006345) |
 | Realistic style GFX | [@nabisnotfunny](https://x.com/nabisnotfunny) | image | 2021-03-25 | [Watch](https://x.com/nabisnotfunny/status/1375083973274071043) |
 | Arsenal collaboration renders | [@EmirpERIF94](https://x.com/EmirpERIF94) | image | 2021-03-16 | [Watch](https://x.com/EmirpERIF94/status/1371863467930570756) |
 | Anime Fighting Simulator season thumbnail | [@ArtszyGFX](https://x.com/ArtszyGFX) | image | 2020-11-03 | [Watch](https://x.com/ArtszyGFX/status/1323692522594574338) |
