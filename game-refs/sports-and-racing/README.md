@@ -16,3 +16,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Azure Latch](./azure-latch/) | (B:S) Azure Latch Team | 627.3M | [Play](https://www.roblox.com/games/94647229517154) |
 | [Soccer: Touch Football](./soccer-touch-football/) | Touch Games | 479.5M | [Play](https://www.roblox.com/games/16447934574) |
 | [Illegal Soccer](./illegal-soccer/) | Repotted | 395.8M | [Play](https://www.roblox.com/games/126987974021910) |
+| [Turbo Soccer](./turbo-soccer/) | Turbo Soccer | 279.1M | [Play](https://www.roblox.com/games/101880234193261) |
