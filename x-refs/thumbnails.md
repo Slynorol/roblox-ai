@@ -4,6 +4,7 @@ GFX, game covers and icon art. Links to posts by their creators on X, newest fir
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Season update thumbnail | [@rightIess](https://x.com/rightIess) | image | 2020-10-25 | [Watch](https://x.com/rightIess/status/1320360525931466752) |
 | Story-driven robot render | [@Matt_Robloxs](https://x.com/Matt_Robloxs) | image | 2020-08-24 | [Watch](https://x.com/Matt_Robloxs/status/1297767405536661504) |
 | Blox Fruits thumbnail | [@rightIess](https://x.com/rightIess) | image | 2020-08-04 | [Watch](https://x.com/rightIess/status/1290721722157740060) |
 | Mad City update thumbnail | [@rightIess](https://x.com/rightIess) | image | 2020-07-27 | [Watch](https://x.com/rightIess/status/1287719195191517185) |
