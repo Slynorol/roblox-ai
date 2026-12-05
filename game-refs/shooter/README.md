@@ -17,3 +17,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Deagle Arena](./deagle-arena/) | Deagle Arena | 356.8M | [Play](https://www.roblox.com/games/84556640895285) |
 | [Murder Duels](./murder-duels/) | Breakfast | 351.8M | [Play](https://www.roblox.com/games/120851538706364) |
 | [ENTRENCHED](./entrenched/) | Edot | 334.6M | [Play](https://www.roblox.com/games/3678761576) |
+| [FRONTLINES](./frontlines/) | MAXIMILLIAN | 213.8M | [Play](https://www.roblox.com/games/5938036553) |
