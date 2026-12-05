@@ -8,12 +8,13 @@
 
   <h1>roblox-ai</h1>
 
-  <p><strong>Better references. Better Roblox experiences.</strong></p>
-  <p>A visual reference library for Roblox creators and AI coding agents.<br />Explore UI, gameplay, animation, effects, maps, audio, and more.</p>
+  <p><strong>Real games. Real creators. Better Roblox experiences.</strong></p>
+  <p>A reference library for Roblox creators and AI coding agents, built from<br />top Roblox games and posts by Roblox developers.</p>
 
   <p>
     <a href="#get-started">Get started</a> ·
-    <a href="#browse-the-library">Explore references</a> ·
+    <a href="#real-games">Games</a> ·
+    <a href="#creator-posts-on-x">Creator posts</a> ·
     <a href="#use-with-ai">Use with AI</a> ·
     <a href="./tools/README.md">Tools &amp; setup</a>
   </p>
@@ -29,56 +30,81 @@
 
 <h2 id="what-is-roblox-ai">What is roblox-ai?</h2>
 
-<p><strong>roblox-ai is a collection of visual and audio references, not an AI model.</strong> Use it to discover design ideas and give AI assistants real examples to work from instead of relying on vague prompts.</p>
+<p><strong>roblox-ai is a collection of references, not an AI model.</strong> It gives you, and your AI assistant, real examples to work from instead of vague prompts.</p>
 
-<p>The library includes images, short videos, and sound effects organized into <strong>14 reference collections</strong>. It also provides a local search tool, an MCP server, and ready-made instructions for popular coding agents.</p>
+<ul>
+  <li><strong>259 real games</strong> across 15 genres, each with its official icon and thumbnails, a play link, player numbers and a note on what its art does well.</li>
+  <li><strong>330 posts by 243 creators on X</strong> covering VFX, animation, maps, UI, systems, cinematics and more.</li>
+  <li><strong>Roblox interface captures, creator docs images and CC0 sound effects.</strong></li>
+  <li><strong>A search tool and MCP server</strong>, plus ready-made instructions for popular coding agents.</li>
+</ul>
 
 <h2 id="get-started">Get started</h2>
 
 <ol>
-  <li><strong>Find your style.</strong> Open a collection below, such as <a href="./ui-styles/">UI styles</a> or <a href="./game-refs/">game references</a>.</li>
-  <li><strong>Choose a few examples.</strong> Give your AI assistant 2–5 relevant images, or use the <a href="./tools/README.md">local search tools</a> to find them.</li>
-  <li><strong>Describe your goal.</strong> Explain what you like about the references and what should be different in your own game.</li>
-  <li><strong>Build and test.</strong> Ask for Roblox Studio / Luau output and check the result across your target devices.</li>
+  <li><strong>Pick a genre or a discipline.</strong> Browse <a href="./game-refs/">games</a> or <a href="./x-refs/">creator posts</a>.</li>
+  <li><strong>Choose a few examples.</strong> Give your AI assistant 2–5 of them, or let it search with the <a href="./tools/README.md">local tools</a>.</li>
+  <li><strong>Describe your goal.</strong> Say what you like about the references and what should differ in your game.</li>
+  <li><strong>Build and test.</strong> Check the result in Roblox Studio across your target devices.</li>
 </ol>
 
 <p><strong>Example prompt:</strong></p>
 
 <pre lang="text"><code>I'm building an original Roblox game.
-Use the attached images as visual references, not assets to copy.
+Use these as references, not assets to copy.
 
-Create a [shop / HUD / menu / environment] with:
+Create a [shop / HUD / thumbnail / environment] with:
 - Style: [colors, layout, typography]
 - Platform: [PC, mobile, controller]
-- Requirements: [features and performance constraints]
+- Requirements: [features and performance limits]
 
-Provide Roblox Studio / Luau implementation details
+Give me Studio / Luau implementation details
 and explain how to test the result.</code></pre>
 
-<h2 id="browse-the-library">Browse the library</h2>
+<h2 id="real-games">Real games</h2>
 
-<p>Jump straight to the kind of reference you need. Some files appear in multiple collections for easier discovery.</p>
+<p>One folder per game under <a href="./game-refs/"><code>game-refs/</code></a>, taken from Roblox's own charts plus a few long-running favourites. Numbers were read on 2026-12-05 and change daily.</p>
 
-<table>
-  <thead><tr><th>Collection</th><th>What you'll find</th></tr></thead>
-  <tbody>
-    <tr><td><a href="./ui-styles/"><strong>UI &amp; menus</strong></a></td><td>Menus, shops, HUDs, buttons and layout inspiration</td></tr>
-    <tr><td><a href="./game-refs/"><strong>Games</strong></a></td><td>Gameplay visuals, icons and game design references</td></tr>
-    <tr><td><a href="./visual-refs/"><strong>Visual references</strong></a></td><td>Interface styles, icons and sports-inspired designs</td></tr>
-    <tr><td><a href="./style-refs/"><strong>Art direction</strong></a></td><td>Mockups, visual styles and overall look-and-feel</td></tr>
-    <tr><td><a href="./map-refs/"><strong>Maps &amp; environments</strong></a></td><td>Environment, composition and lighting ideas</td></tr>
-    <tr><td><a href="./animations/"><strong>Animation</strong></a> / <a href="./motion-references/"><strong>motion</strong></a></td><td>Character motion, transitions and movement sequences</td></tr>
-    <tr><td><a href="./vfx/"><strong>VFX</strong></a> / <a href="./cutscenes/"><strong>cutscenes</strong></a></td><td>Impact effects, particles, cameras and storytelling</td></tr>
-    <tr><td><a href="./sfx/"><strong>Sound effects</strong></a></td><td>Interface sounds, impacts, rewards, movement and more</td></tr>
-    <tr><td><a href="./thumbnails/"><strong>Thumbnails</strong></a> / <a href="./logos/"><strong>logos</strong></a></td><td>Marketing composition and game branding inspiration</td></tr>
-    <tr><td><a href="./roblox-docs/"><strong>Roblox docs</strong></a></td><td>Visuals from Roblox creator documentation</td></tr>
-    <tr><td><a href="./previews/"><strong>Previews</strong></a></td><td>Quick browsing across multiple categories</td></tr>
-  </tbody>
-</table>
+| Genre | Genre | Genre |
+| :--- | :--- | :--- |
+| [Action](./game-refs/action/) | [Party and casual](./game-refs/party-and-casual/) | [Shooter](./game-refs/shooter/) |
+| [Adventure](./game-refs/adventure/) | [Puzzle](./game-refs/puzzle/) | [Simulation](./game-refs/simulation/) |
+| [Entertainment](./game-refs/entertainment/) | [Roleplay and avatar](./game-refs/roleplay-and-avatar-sim/) | [Sports and racing](./game-refs/sports-and-racing/) |
+| [Obby and platformer](./game-refs/obby-and-platformer/) | [RPG](./game-refs/rpg/) | [Strategy](./game-refs/strategy/) |
+| [Shopping](./game-refs/shopping/) | [Social](./game-refs/social/) | [Survival](./game-refs/survival/) |
+
+<h2 id="creator-posts-on-x">Creator posts on X</h2>
+
+<p>Links to work by Roblox developers, grouped by what you can learn from it. Every link was checked against the public data X serves for embedded posts. Nothing is downloaded or re-hosted: the work stays with its creator.</p>
+
+| Category | Category | Category |
+| :--- | :--- | :--- |
+| [VFX](./x-refs/vfx.md) | [Maps and lighting](./x-refs/maps.md) | [Cinematics](./x-refs/cinematics.md) |
+| [Animation](./x-refs/animation.md) | [Interface](./x-refs/ui.md) | [Sound design](./x-refs/audio.md) |
+| [Combat and movement](./x-refs/combat.md) | [Models](./x-refs/models.md) | [Thumbnails and renders](./x-refs/thumbnails.md) |
+| [Systems](./x-refs/systems.md) | [Game showcases](./x-refs/showcase.md) | [How they were checked](./x-refs/README.md) |
+
+<h2 id="browse-the-library">All media collections</h2>
+
+| Collection | What you'll find | Files |
+| :--- | :--- | ---: |
+| [`game-refs/`](./game-refs/) | Official icons and thumbnails of real games | 761 |
+| [`ui-styles/`](./ui-styles/) | Shops, inventories, rewards and HUDs | 82 |
+| [`visual-refs/`](./visual-refs/) | Stud and sports HUDs, icons, motion clips | 370 |
+| [`thumbnails/`](./thumbnails/) | Game cover composition | 8 |
+| [`logos/`](./logos/) | Game icon composition | 8 |
+| [`map-refs/`](./map-refs/) | Environment and lighting studies | 2 |
+| [`motion-references/`](./motion-references/) | Animation and camera frames from Roblox's docs | 172 |
+| [`roblox-docs/`](./roblox-docs/) | Creator documentation visuals | 3,732 |
+| [`sfx/`](./sfx/) | CC0 sound effects | 2,210 |
 
 <h2 id="use-with-ai">Use with AI</h2>
 
-<p>Want your agent to search the library instead of manually attaching images? The <a href="./tools/README.md"><strong>roblox-refs toolkit</strong></a> offers a local command-line search and an <strong>MCP server</strong> that can find and display reference images.</p>
+<p>The <a href="./tools/README.md"><strong>roblox-refs toolkit</strong></a> gives your agent a command line and an <strong>MCP server</strong> that can search games, posts and images, and look at what it finds.</p>
+
+<pre lang="bash"><code>uv run --project tools roblox-refs games horror
+uv run --project tools roblox-refs posts rain
+uv run --project tools roblox-refs search pet shop</code></pre>
 
 <p><strong>Ready-made integrations:</strong></p>
 
@@ -92,34 +118,34 @@ and explain how to test the result.</code></pre>
   <a href="./agents/local-llm/">Local LLMs</a>
 </p>
 
-<p>For the installation commands and configuration, see <a href="./tools/README.md"><strong>Tools &amp; setup →</strong></a>. A separate <a href="./skill/SKILL.md">Claude Code skill</a> is also available.</p>
+<p>For installation, see <a href="./tools/README.md"><strong>Tools &amp; setup →</strong></a>. A separate <a href="./skill/SKILL.md">Claude Code skill</a> is also available.</p>
 
 <details>
-<summary><strong>Clone only the collections you need</strong></summary>
+<summary><strong>Clone only what you need</strong></summary>
 <br />
-<p>The full media library is large. Use a sparse checkout to download selected collections (requires Git):</p>
+<p>The repository is large, mostly because of its history. A sparse checkout downloads selected folders (requires Git):</p>
 
 <pre lang="bash"><code>git clone -c core.longpaths=true --filter=blob:none --sparse https://github.com/isaiahagi/roblox-ai.git
 cd roblox-ai
-git sparse-checkout set tools skill ui-styles vfx animations</code></pre>
+git sparse-checkout set tools skill game-refs x-refs ui-styles</code></pre>
 
-<p>Change the collection names to suit your project. For MCP setup you will also need <a href="https://docs.astral.sh/uv/">uv</a>. Follow the <a href="./tools/README.md">full setup guide</a>.</p>
+<p>Change the folder names to suit your project. For MCP setup you will also need <a href="https://docs.astral.sh/uv/">uv</a>.</p>
 </details>
 
 <h2 id="project-information">Project information</h2>
 
 <table>
   <tbody>
-    <tr><td><strong>Contribute</strong></td><td><a href="./CONTRIBUTING.md">Contribution guidelines</a> — add useful, well-organized references with attribution where possible</td></tr>
+    <tr><td><strong>Contribute</strong></td><td><a href="./CONTRIBUTING.md">Contribution guidelines</a> — real, sourced references only</td></tr>
     <tr><td><strong>Documentation</strong></td><td><a href="./docs/">Reference guides</a> · <a href="./tools/README.md">Tool documentation</a></td></tr>
     <tr><td><strong>Security</strong></td><td><a href="./SECURITY.md">Security practices and audit details</a></td></tr>
     <tr><td><strong>Updates</strong></td><td><a href="./CHANGELOG.md">Changelog</a></td></tr>
   </tbody>
 </table>
 
-<h3>Reference rights</h3>
+## Rights
 
-<p><strong>Reference does not mean free to reuse.</strong> The library includes promotional imagery, documentation visuals, mockups and other inspiration. Create your own work and respect the original creators' rights. To request removal of a file you own, <a href="https://github.com/isaiahagi/roblox-ai/issues/new">open an issue</a>.</p>
+<p><strong>Reference does not mean free to reuse.</strong> Game art belongs to the games' creators and linked posts belong to their authors. The audio in <code>sfx/cc0-audio/</code> is CC0 and Roblox documentation images are CC BY 4.0. Create your own work. To have a file or link removed, <a href="https://github.com/isaiahagi/roblox-ai/issues/new">open an issue</a>.</p>
 
 <hr />
 
