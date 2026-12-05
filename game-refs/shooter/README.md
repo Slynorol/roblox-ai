@@ -9,3 +9,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Phantom Forces](./phantom-forces/) | StyLiS Studios | 1.8B | [Play](https://www.roblox.com/games/292439477) |
 | [Hypershot](./hypershot/) | Frosted Studio | 1.5B | [Play](https://www.roblox.com/games/17516596118) |
 | [One Tap](./one-tap/) | Stringless Banjo | 726.1M | [Play](https://www.roblox.com/games/90568084448279) |
+| [Guts & Blackpowder](./guts-blackpowder/) | Guts & Blackpowder | 647.7M | [Play](https://www.roblox.com/games/12334109280) |
