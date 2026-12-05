@@ -8,3 +8,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Adopt Me](./adopt-me/) | Uplift Games | 45.6B | [Play](https://www.roblox.com/games/920587237) |
 | [MeepCity](./meepcity/) | alexnewtron | 16.3B | [Play](https://www.roblox.com/games/370731277) |
 | [Dress To Impress](./dress-to-impress/) | Dress To Impress Group | 11.4B | [Play](https://www.roblox.com/games/15101393044) |
+| [Royale High](./royale-high/) | callmehbob | 10.5B | [Play](https://www.roblox.com/games/735030788) |
