@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Destruction system | [@VantaSystems](https://x.com/VantaSystems) | video | 2026-09-21 | [Watch](https://x.com/VantaSystems/status/2102141199196856529) |
 | Custom instance type experiment | [@tabby0x](https://x.com/tabby0x) | video | 2026-09-20 | [Watch](https://x.com/tabby0x/status/2101551250256896379) |
 | Boat buoyancy and wake simulation | [@MountLabs](https://x.com/MountLabs) | video | 2026-09-19 | [Watch](https://x.com/MountLabs/status/2101447982906278373) |
 | Screen-space reflections implemented in Roblox | [@tabby0x](https://x.com/tabby0x) | video | 2026-09-18 | [Watch](https://x.com/tabby0x/status/2100748683373404534) |
