@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Mesh cutting applied to the player character | [@Peteralm_](https://x.com/Peteralm_) | video | 2026-06-18 | [Watch](https://x.com/Peteralm_/status/2067756003907473629) |
 | Procedural models with tunable parameters | [@obviouslypurple](https://x.com/obviouslypurple) | video | 2026-05-26 | [Watch](https://x.com/obviouslypurple/status/2059091055169933716) |
 | H.264 and AAC playback implemented in-engine | [@IzakDevOfficial](https://x.com/IzakDevOfficial) | video | 2026-05-24 | [Watch](https://x.com/IzakDevOfficial/status/2058557958875660398) |
 | Building with procedural models | [@dub_dino](https://x.com/dub_dino) | video | 2026-05-18 | [Watch](https://x.com/dub_dino/status/2056252879590330669) |
