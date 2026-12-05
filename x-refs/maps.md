@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Early work-in-progress creature game map | [@SonariaRBLX](https://x.com/SonariaRBLX) | video | 2026-08-19 | [Watch](https://x.com/SonariaRBLX/status/2090119649845289201) |
 | Large chapel build | [@AtsuyaRoblox](https://x.com/AtsuyaRoblox) | video | 2026-08-07 | [Watch](https://x.com/AtsuyaRoblox/status/2085769891420712980) |
 | Zone-based lighting changes without scripts | [@KingResides](https://x.com/KingResides) | video | 2026-04-21 | [Watch](https://x.com/KingResides/status/2046574924916281476) |
 | Forest map showcase for Bite By Night | [@OzelBlox](https://x.com/OzelBlox) | video | 2026-03-11 | [Watch](https://x.com/OzelBlox/status/2031670203499663788) |
