@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Wormhole travel effect | [@GeorgieVfx19481](https://x.com/GeorgieVfx19481) | video | 2026-11-24 | [Watch](https://x.com/GeorgieVfx19481/status/2125096943039005163) |
 | VFX practice piece | [@Natevanyi](https://x.com/Natevanyi) | video | 2026-11-17 | [Watch](https://x.com/Natevanyi/status/2122589257856581738) |
 | Emote effect made for Ink Game | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-11-04 | [Watch](https://x.com/Kumokoiscool/status/2117955016719802866) |
 | Chase scene with scripting and VFX for Dress To Impress | [@VisuallyFX](https://x.com/VisuallyFX) | video | 2026-10-30 | [Watch](https://x.com/VisuallyFX/status/2116198561486442963) |
