@@ -20,3 +20,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Demonology](./demonology/) | Blaqk Magic Blue | 919.0M | [Play](https://www.roblox.com/games/18199615050) |
 | [Dig to Escape](./dig-to-escape/) | Breakout Funs | 630.4M | [Play](https://www.roblox.com/games/92122513197996) |
 | [Pressure](./pressure/) | Urbanshade: Hadal Division | 496.9M | [Play](https://www.roblox.com/games/12411473842) |
+| [100 Days at Sea](./100-days-at-sea/) | Stranded Devs | 468.3M | [Play](https://www.roblox.com/games/70411440483149) |
