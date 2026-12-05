@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Custom ground fog that parts around the player | [@ayzenrbx](https://x.com/ayzenrbx) | video | 2026-11-24 | [Watch](https://x.com/ayzenrbx/status/2125303711627120993) |
 | Characters whose voice and face react to play | [@FuelCrisisRBLX](https://x.com/FuelCrisisRBLX) | video | 2026-11-22 | [Watch](https://x.com/FuelCrisisRBLX/status/2124575318187143185) |
 | Hair and cloth physics on skins | [@hp_rexnet](https://x.com/hp_rexnet) | video | 2026-11-10 | [Watch](https://x.com/hp_rexnet/status/2119954443177484370) |
 | Official: testing TeleportAsync inside Studio | [@RobloxCreators](https://x.com/RobloxCreators) | video | 2026-11-06 | [Watch](https://x.com/RobloxCreators/status/2118501465241137320) |
