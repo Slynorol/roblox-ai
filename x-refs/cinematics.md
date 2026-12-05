@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| First-person camera motion test | [@Thelord400005](https://x.com/Thelord400005) | video | 2026-10-25 | [Watch](https://x.com/Thelord400005/status/2114397284792476097) |
 | Camera shake using Sleitnick's CameraShaker module | [@pawfishh](https://x.com/pawfishh) | video | 2026-10-21 | [Watch](https://x.com/pawfishh/status/2112975842275942410) |
 | Mall Mania official trailer | [@xocammeron](https://x.com/xocammeron) | video | 2026-10-09 | [Watch](https://x.com/xocammeron/status/2108633686921060767) |
 | Short in-engine cutscene | [@KaRachenP](https://x.com/KaRachenP) | video | 2026-09-28 | [Watch](https://x.com/KaRachenP/status/2104381851066626460) |
