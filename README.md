@@ -33,7 +33,7 @@
 <p><strong>roblox-ai is a collection of references, not an AI model.</strong> It gives you, and your AI assistant, real examples to work from instead of vague prompts.</p>
 
 <ul>
-  <li><strong>259 real games</strong> across 15 genres, each with its official icon and thumbnails, a play link, player numbers and a note on what its art does well.</li>
+  <li><strong>257 real games</strong> across 15 genres, each with its official icon and thumbnails, a play link, player numbers and a note on what its art does well.</li>
   <li><strong>328 posts by 242 creators on X</strong> covering VFX, animation, maps, UI, systems, cinematics and more, each with a preview picture and a one-command download of its video or images.</li>
   <li><strong>Roblox interface captures, creator docs images and CC0 sound effects.</strong></li>
   <li><strong>A search tool and MCP server</strong>, plus ready-made instructions for popular coding agents.</li>
@@ -93,7 +93,7 @@ uv run --project tools roblox-refs fetch --category vfx  # one category</code></
 
 | Collection | What you'll find | Files |
 | :--- | :--- | ---: |
-| [`game-refs/`](./game-refs/) | Official icons and thumbnails of real games | 761 |
+| [`game-refs/`](./game-refs/) | Official icons and thumbnails of real games | 755 |
 | [`ui-styles/`](./ui-styles/) | Shops, inventories, rewards and HUDs | 82 |
 | [`visual-refs/`](./visual-refs/) | Stud and sports HUDs, icons, motion clips | 370 |
 | [`thumbnails/`](./thumbnails/) | Game cover composition | 28 |

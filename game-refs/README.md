@@ -14,7 +14,7 @@ the games' official icons and thumbnails.
 | [Puzzle](./puzzle/) | 8 |
 | [Roleplay & Avatar Sim](./roleplay-and-avatar-sim/) | 19 |
 | [RPG](./rpg/) | 19 |
-| [Shooter](./shooter/) | 17 |
+| [Shooter](./shooter/) | 15 |
 | [Shopping](./shopping/) | 4 |
 | [Simulation](./simulation/) | 55 |
 | [Social](./social/) | 1 |

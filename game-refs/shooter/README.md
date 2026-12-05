@@ -9,9 +9,7 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Phantom Forces](./phantom-forces/) | StyLiS Studios | 1.8B | [Play](https://www.roblox.com/games/292439477) |
 | [Hypershot](./hypershot/) | Frosted Studio | 1.5B | [Play](https://www.roblox.com/games/17516596118) |
 | [One Tap](./one-tap/) | Stringless Banjo | 726.1M | [Play](https://www.roblox.com/games/90568084448279) |
-| [Guts & Blackpowder](./guts-blackpowder/) | Guts & Blackpowder | 647.7M | [Play](https://www.roblox.com/games/12334109280) |
 | [Notoriety: A PAYDAY Experience](./notoriety-a-payday-experience/) | Moonstone Games | 577.3M | [Play](https://www.roblox.com/games/21532277) |
-| [SNIPER DUELS](./sniper-duels/) | LOCKED IN NETWORK | 441.7M | [Play](https://www.roblox.com/games/109397169461300) |
 | [Sniper Arena](./sniper-arena/) | 9D GAME CLUB | 387.5M | [Play](https://www.roblox.com/games/122446657157717) |
 | [BloxStrike](./bloxstrike/) | BloxStrike | 365.3M | [Play](https://www.roblox.com/games/114234929420007) |
 | [Deagle Arena](./deagle-arena/) | Deagle Arena | 356.8M | [Play](https://www.roblox.com/games/84556640895285) |
