@@ -17,3 +17,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [A Universal Time](./a-universal-time/) | Universe Time Studio | 1.0B | [Play](https://www.roblox.com/games/5130598377) |
 | [Loomian Legacy](./loomian-legacy/) | Llama Train Studio | 914.2M | [Play](https://www.roblox.com/games/306964494) |
 | [Jujutsu Infinite](./jujutsu-infinite/) | Awesome Ninja Games | 732.9M | [Play](https://www.roblox.com/games/10450270085) |
+| [Hunty Zombie](./hunty-zombie/) | HZ DEV | 729.5M | [Play](https://www.roblox.com/games/103754275310547) |
