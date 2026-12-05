@@ -16,3 +16,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Plants & Brainrots](./plants-brainrots/) | Splitting Point - PVB | 4.7B | [Play](https://www.roblox.com/games/127742093697776) |
 | [Fling Things and People](./fling-things-and-people/) | Horomori | 3.8B | [Play](https://www.roblox.com/games/6961824067) |
 | [Driving Empire](./driving-empire/) | Driving Empire by Voldex | 3.5B | [Play](https://www.roblox.com/games/3351674303) |
+| [Pet Simulator 99](./pet-simulator-99/) | BIG Games Pets | 2.7B | [Play](https://www.roblox.com/games/8737899170) |
