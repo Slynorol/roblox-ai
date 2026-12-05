@@ -1,0 +1,23 @@
+# The library is media. Treat it as binary so a diff never tries to render it,
+# and so line-ending conversion cannot corrupt a file that happens to contain
+# a 0x0d.
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.mp3 binary
+*.mp4 binary
+*.ogg binary
+*.wav binary
+
+# Prose and code stay text, with the line endings the working tree already uses.
+*.md text
+*.py text
+*.ts text
+*.luau text
+*.yml text
+*.yaml text
+*.json text
+*.toml text
