@@ -7,3 +7,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [All Star Tower Defense](./all-star-tower-defense/) | Top Down Games | 8.0B | [Play](https://www.roblox.com/games/4996049426) |
 | [Toilet Tower Defense](./toilet-tower-defense/) | Telanthric Development | 6.3B | [Play](https://www.roblox.com/games/13775256536) |
 | [Tower Defense Simulator](./tower-defense-simulator/) | Paradoxum Games | 5.1B | [Play](https://www.roblox.com/games/3260590327) |
+| [Anime Adventures](./anime-adventures/) | Gomu | 2.7B | [Play](https://www.roblox.com/games/8304191830) |
