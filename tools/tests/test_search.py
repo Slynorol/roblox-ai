@@ -94,3 +94,21 @@ def test_offset_past_the_end_is_empty(index):
 
 def test_negative_offset_is_treated_as_zero(index):
     assert index.search("pet", limit=1, offset=-5) == index.search("pet", limit=1)
+
+
+def test_explain_names_the_field_a_word_matched(index):
+    reasons = index.explain(
+        "pet inventory",
+        "ui-styles/13-pet-collector-grid/pet-inventory-1.png",
+    )
+    fields = {(item["word"], item["field"]) for item in reasons}
+    assert ("pet", "filename") in fields
+    assert ("inventory", "filename") in fields
+
+
+def test_explain_is_empty_when_nothing_matches(index):
+    assert index.explain("zzzz", "ui-styles/13-pet-collector-grid/pet-inventory-1.png") == []
+
+
+def test_explain_is_empty_for_an_unknown_path(index):
+    assert index.explain("pet", "ui-styles/missing.png") == []

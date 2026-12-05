@@ -114,6 +114,33 @@ class SearchIndex:
         start = max(offset, 0)
         return ranked[start : start + max(limit, 0)]
 
+    def explain(self, query: str, path: str) -> list[dict]:
+        """Say which query words matched a path, and in which field.
+
+        An empty list means the query would not have returned this file. Useful
+        when a result looks wrong and you want to know why it ranked at all.
+        """
+        asset = next((item for item in self.assets if item.path == path), None)
+        if asset is None:
+            return []
+        fields = (
+            ("filename", frozenset(tokenize(_HASH_SUFFIX.sub("", asset.name)))),
+            ("folder", frozenset(tokenize(asset.category))),
+            ("collection", frozenset(tokenize(asset.collection))),
+        )
+        reasons = []
+        for word in dict.fromkeys(tokenize(query)):
+            group = _expand(word)
+            for field, tokens in fields:
+                if group & tokens:
+                    reasons.append({"word": word, "field": field, "match": "exact"})
+                elif any(
+                    len(term) >= MIN_PREFIX and any(token.startswith(term) for token in tokens)
+                    for term in group
+                ):
+                    reasons.append({"word": word, "field": field, "match": "prefix"})
+        return reasons
+
 
 def _term_score(term: frozenset[str], fields) -> float:
     total = 0.0
