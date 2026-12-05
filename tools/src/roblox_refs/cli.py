@@ -19,6 +19,7 @@ from .palette import extract_library
 from .render import render_preview
 from .sample import sample
 from .search import SearchIndex
+from .sheet import contact_sheet
 from .security import audit
 from .stats import human_size, summarise
 from .verify import verify
@@ -89,6 +90,12 @@ def build_parser() -> argparse.ArgumentParser:
     pick.add_argument("--kind", default="", choices=["", *sorted(set(KINDS.values()))])
     pick.add_argument("--seed", type=int, help="repeat a draw you liked")
     pick.add_argument("--json", action="store_true", help="print results as JSON")
+
+    sheet = commands.add_parser("sheet", help="write a contact sheet of library images")
+    sheet.add_argument("paths", nargs="+", help="library paths, as printed by search")
+    sheet.add_argument("--out", required=True, help="where to write the JPEG")
+    sheet.add_argument("--columns", type=int, default=3)
+    sheet.add_argument("--thumb", type=int, default=256)
 
     pack = commands.add_parser("pack", help="write a short context pack for a model that cannot browse")
     pack.add_argument("query", nargs="+", help="what the model is about to build")
@@ -234,6 +241,24 @@ def main(argv: list[str] | None = None) -> int:
         target = Path(args.out) if args.out else source.with_name(f"{source.stem}-preview.{image_format}")
         target.write_bytes(data)
         print(f"{note} -> {target} ({human_size(len(data))})")
+        return 0
+
+    if args.command == "sheet":
+        files = []
+        for relative in args.paths:
+            try:
+                files.append(resolve_asset(root, relative))
+            except (ValueError, FileNotFoundError) as error:
+                print(error)
+                return 1
+        try:
+            data = contact_sheet(files, columns=args.columns, thumb=args.thumb)
+        except ValueError as error:
+            print(error)
+            return 1
+        target = Path(args.out)
+        target.write_bytes(data)
+        print(f"{len(files)} images -> {target} ({human_size(len(data))})")
         return 0
 
     if args.command == "pack":

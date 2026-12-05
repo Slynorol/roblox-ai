@@ -171,6 +171,22 @@ def test_preview_refuses_audio(tmp_path, capsys):
     assert main(["--root", str(tmp_path), "preview", "sfx/click/click.mp3"]) == 1
     assert "cannot be previewed" in capsys.readouterr().out
 
+def test_sheet_writes_a_jpeg(tmp_path, capsys):
+    from PIL import Image
+
+    (tmp_path / "vfx/one").mkdir(parents=True)
+    Image.new("RGB", (40, 20), "red").save(tmp_path / "vfx/one/a.png")
+    Image.new("RGB", (40, 20), "blue").save(tmp_path / "vfx/one/b.png")
+    out = tmp_path / "sheet.jpg"
+    assert main([
+        "--root", str(tmp_path), "sheet",
+        "vfx/one/a.png", "vfx/one/b.png",
+        "--out", str(out),
+    ]) == 0
+    assert out.read_bytes()[:2] == b"\xff\xd8"
+    assert "2 images" in capsys.readouterr().out
+
+
 def test_pack_prints_the_task_and_a_hit(library, capsys):
     assert main(["--root", str(library), "pack", "pet", "inventory"]) == 0
     out = capsys.readouterr().out
