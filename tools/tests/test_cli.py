@@ -164,6 +164,20 @@ def test_preview_refuses_audio(tmp_path, capsys):
     assert main(["--root", str(tmp_path), "preview", "sfx/click/click.mp3"]) == 1
     assert "cannot be previewed" in capsys.readouterr().out
 
+def test_names_reports_a_bad_filename(tmp_path, capsys):
+    (tmp_path / "vfx").mkdir()
+    (tmp_path / "vfx/Bad Name.png").write_bytes(b"x")
+    assert main(["--root", str(tmp_path), "names", "--fail"]) == 1
+    assert "contains a space" in capsys.readouterr().out
+
+
+def test_names_passes_when_nothing_is_wrong(tmp_path, capsys):
+    (tmp_path / "vfx").mkdir()
+    (tmp_path / "vfx/spark.png").write_bytes(b"x")
+    assert main(["--root", str(tmp_path), "names"]) == 0
+    assert "0 naming issues" in capsys.readouterr().out
+
+
 def test_palette_prints_hex_and_share(tmp_path, capsys):
     from PIL import Image
 

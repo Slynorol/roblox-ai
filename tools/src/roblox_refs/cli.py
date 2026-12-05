@@ -13,6 +13,7 @@ from PIL import UnidentifiedImageError
 from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, resolve_asset, scan
 from .details import describe
 from .duplicates import find_duplicates
+from .names import check_names
 from .palette import extract_library
 from .render import render_preview
 from .sample import sample
@@ -86,6 +87,11 @@ def build_parser() -> argparse.ArgumentParser:
     pick.add_argument("--kind", default="", choices=["", *sorted(set(KINDS.values()))])
     pick.add_argument("--seed", type=int, help="repeat a draw you liked")
     pick.add_argument("--json", action="store_true", help="print results as JSON")
+
+    names = commands.add_parser("names", help="list filenames that break the curation standard")
+    names.add_argument("--prefix", default="", help="only check paths starting with this")
+    names.add_argument("--fail", action="store_true", help="exit 1 when anything is reported")
+    names.add_argument("--json", action="store_true", help="print issues as JSON")
 
     colours = commands.add_parser("palette", help="extract the dominant colours from one image")
     colours.add_argument("path", help="a library path, as printed by search")
@@ -223,6 +229,16 @@ def main(argv: list[str] | None = None) -> int:
         target.write_bytes(data)
         print(f"{note} -> {target} ({human_size(len(data))})")
         return 0
+
+    if args.command == "names":
+        issues = check_names(assets, prefix=args.prefix)
+        if args.json:
+            print(json.dumps([{"path": item.path, "reason": item.reason} for item in issues], indent=2))
+        else:
+            for item in issues:
+                print(item)
+            print(f"{len(issues)} naming issues")
+        return 1 if args.fail and issues else 0
 
     if args.command == "palette":
         try:
