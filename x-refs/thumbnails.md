@@ -4,6 +4,7 @@ GFX, game covers and icon art. Links to posts by their creators on X, newest fir
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Character transparent render | [@ky_uzikz](https://x.com/ky_uzikz) | image | 2026-11-24 | [Watch](https://x.com/ky_uzikz/status/2125237301831700748) |
 | Boss reveal render for a sea game | [@Kieroft](https://x.com/Kieroft) | image | 2026-11-23 | [Watch](https://x.com/Kieroft/status/2124783822378340403) |
 | Update thumbnail | [@BelaelanelaGFXX](https://x.com/BelaelanelaGFXX) | image | 2026-11-21 | [Watch](https://x.com/BelaelanelaGFXX/status/2124038201656696975) |
 | Event thumbnail for Solar Requiem | [@Gab7497](https://x.com/Gab7497) | image | 2026-10-09 | [Watch](https://x.com/Gab7497/status/2108588043083071689) |
