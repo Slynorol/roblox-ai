@@ -5,3 +5,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | Game | Creator | Visits | Link |
 | :--- | :--- | ---: | :--- |
 | [Steal a Brainrot](./steal-a-brainrot/) | BRAZILIAN SPYDER | 74.7B | [Play](https://www.roblox.com/games/109983668079237) |
+| [Grow a Garden](./grow-a-garden/) | The Garden Game | 36.0B | [Play](https://www.roblox.com/games/126884695634066) |
