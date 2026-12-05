@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Official: Server Authority availability | [@Roblox](https://x.com/Roblox) | video | 2026-07-09 | [Watch](https://x.com/Roblox/status/2075267517111582783) |
 | Shield ability with clashing waves | [@TuanaDes](https://x.com/TuanaDes) | video | 2026-06-25 | [Watch](https://x.com/TuanaDes/status/2070196448009068709) |
 | Plugin that bakes physics into editable animations | [@xch0nky](https://x.com/xch0nky) | video | 2026-06-20 | [Watch](https://x.com/xch0nky/status/2068343403109134826) |
 | Mesh cutting applied to the player character | [@Peteralm_](https://x.com/Peteralm_) | video | 2026-06-18 | [Watch](https://x.com/Peteralm_/status/2067756003907473629) |
