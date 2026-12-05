@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Onboarding flow for a UI plugin | [@Zac1kio](https://x.com/Zac1kio) | video | 2025-08-26 | [Watch](https://x.com/Zac1kio/status/1960429790973808735) |
 | Daily spin wheel for Anime Rivals | [@Zac1kio](https://x.com/Zac1kio) | video | 2025-03-06 | [Watch](https://x.com/Zac1kio/status/1897488179478876480) |
 | Dense interface done fully in engine | [@RobloxVoiceChat](https://x.com/RobloxVoiceChat) | image | 2023-05-21 | [Watch](https://x.com/RobloxVoiceChat/status/1660404846724358144) |
 | Dynamic blur behind panels | [@CliosowDev](https://x.com/CliosowDev) | video | 2022-10-29 | [Watch](https://x.com/CliosowDev/status/1586304063787892736) |
