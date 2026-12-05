@@ -4,6 +4,7 @@ Ability, weapon and interface sound. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Sound design for magical sword moves | [@cloud_sfx](https://x.com/cloud_sfx) | video | 2026-10-09 | [Watch](https://x.com/cloud_sfx/status/2108631732635471956) |
 | Katana sound design for the game Laplace | [@cloud_sfx](https://x.com/cloud_sfx) | video | 2026-09-27 | [Watch](https://x.com/cloud_sfx/status/2104285583237640216) |
 | Bag spar sound design, first pass | [@cloud_sfx](https://x.com/cloud_sfx) | video | 2026-08-25 | [Watch](https://x.com/cloud_sfx/status/2092242323144864247) |
 | Bag spar sound design, improved pass to compare with the first | [@cloud_sfx](https://x.com/cloud_sfx) | video | 2026-08-25 | [Watch](https://x.com/cloud_sfx/status/2092283618953506988) |
