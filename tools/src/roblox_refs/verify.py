@@ -14,6 +14,7 @@ from pathlib import Path
 from PIL import Image, UnidentifiedImageError
 
 from .catalog import COLLECTIONS, KINDS, Asset
+from .media import MEDIA_DIR
 
 SKIP_FOLDERS = {".git", ".github", "tools", "node_modules", "__pycache__"}
 IMAGE_KINDS = {"image", "animation"}
@@ -41,7 +42,11 @@ def unknown_media_folders(root: Path) -> list[Issue]:
             continue
         if entry.name in COLLECTIONS:
             continue
-        for _, _, files in os.walk(entry):
+        for folder, subfolders, files in os.walk(entry):
+            # Media fetched for local use is expected, and Git ignores it.
+            subfolders[:] = [
+                item for item in subfolders if Path(folder, item) != root / MEDIA_DIR
+            ]
             if any(Path(name).suffix.lower() in KINDS for name in files):
                 issues.append(
                     Issue("unknown-collection", entry.name, "media outside the catalog")

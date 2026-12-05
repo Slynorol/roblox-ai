@@ -63,3 +63,11 @@ def test_verify_skips_images_unless_asked(library):
     assert "bad-image" not in kinds
     kinds = {issue.kind for issue in verify(library, scan(library), check_images=True)}
     assert "bad-image" in kinds
+
+
+def test_downloaded_post_media_is_not_an_unknown_collection(tmp_path):
+    (tmp_path / "x-refs/media/vfx").mkdir(parents=True)
+    (tmp_path / "x-refs/media/vfx/1-1.mp4").write_bytes(b"x")
+    assert unknown_media_folders(tmp_path) == []
+    (tmp_path / "x-refs/stray.png").write_bytes(b"x")
+    assert [issue.path for issue in unknown_media_folders(tmp_path)] == ["x-refs"]
