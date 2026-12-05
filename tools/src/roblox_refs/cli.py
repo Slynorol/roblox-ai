@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from collections import Counter
 from dataclasses import asdict
 from pathlib import Path
@@ -18,6 +19,7 @@ from .duplicates import find_duplicates
 from .names import check_names
 from .pack import build_pack
 from .palette import extract_library
+from .records import check_records, load_games, load_posts, search_games, search_posts
 from .render import render_preview
 from .sample import sample
 from .search import SearchIndex
@@ -113,6 +115,21 @@ def build_parser() -> argparse.ArgumentParser:
 
     commands.add_parser("doctor", help="run verify and audit, and say whether the checkout is safe to trust")
 
+    games = commands.add_parser("games", help="search the real Roblox games in game-refs")
+    games.add_argument("query", nargs="*", help="words in the name, creator, genre or art note")
+    games.add_argument("--genre", default="", help="only this genre, e.g. survival")
+    games.add_argument("--limit", type=int, default=20)
+    games.add_argument("--json", action="store_true", help="print records as JSON")
+
+    posts = commands.add_parser("posts", help="search the creator posts linked in x-refs")
+    posts.add_argument("query", nargs="*", help="words in the note or handle")
+    posts.add_argument("--category", default="", help="only this category, e.g. vfx")
+    posts.add_argument("--handle", default="", help="only this creator")
+    posts.add_argument("--limit", type=int, default=20)
+    posts.add_argument("--json", action="store_true", help="print records as JSON")
+
+    commands.add_parser("records", help="check every game and post record")
+
     gaps = commands.add_parser("coverage", help="list subject folders that have media and no README")
     gaps.add_argument("--collection", default="", choices=["", *COLLECTIONS], metavar="NAME")
     gaps.add_argument("--fail", action="store_true", help="exit 1 when any folder is missing a README")
@@ -131,12 +148,42 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="replace")
     parser = build_parser()
     args = parser.parse_args(argv)
     try:
         root = find_root(args.root)
     except FileNotFoundError as error:
         parser.error(str(error))
+    if args.command == "games":
+        found = search_games(load_games(root), " ".join(args.query), args.genre, args.limit)
+        if args.json:
+            print(json.dumps(found, indent=2))
+        else:
+            for game in found:
+                print(f"{game['name']}  [{game['genre']}]  {game['url']}\n  {game['folder']}  {game['note']}")
+        return 0 if found else 1
+
+    if args.command == "posts":
+        found = search_posts(
+            load_posts(root), " ".join(args.query), args.category, args.handle, args.limit
+        )
+        if args.json:
+            print(json.dumps(found, indent=2))
+        else:
+            for post in found:
+                print(f"{post['category']:<12} @{post['handle']}  {post['note']}\n  {post['url']}")
+        return 0 if found else 1
+
+    if args.command == "records":
+        problems = check_records(root)
+        for problem in problems:
+            print(problem)
+        print(f"{len(problems)} record problems")
+        return 1 if problems else 0
+
     assets = scan(root)
 
     if args.command == "collections":
