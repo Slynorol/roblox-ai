@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Interface preview for Bite By Night | [@ThatPopplio](https://x.com/ThatPopplio) | video | 2026-02-14 | [Watch](https://x.com/ThatPopplio/status/2022799627691458805) |
 | Creature-collector animated menus | [@acturko_](https://x.com/acturko_) | video | 2026-02-10 | [Watch](https://x.com/acturko_/status/2021344765082796289) |
 | Unit selection interface | [@unouiux](https://x.com/unouiux) | video | 2026-01-24 | [Watch](https://x.com/unouiux/status/2015115946604806278) |
 | Glossy button and panel styling | [@TENFLEA](https://x.com/TENFLEA) | video | 2026-01-12 | [Watch](https://x.com/TENFLEA/status/2010775703219027990) |
