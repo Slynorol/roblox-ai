@@ -11,3 +11,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Dandy's World](./dandys-world/) | BlushCrunch Studio | 8.1B | [Play](https://www.roblox.com/games/16116270224) |
 | [DOORS](./doors/) | LSPLASH | 8.1B | [Play](https://www.roblox.com/games/6516141723) |
 | [Flee the Facility](./flee-the-facility/) | A.W. Apps | 6.2B | [Play](https://www.roblox.com/games/893973440) |
+| [Forsaken](./forsaken/) | Forsaken Dev Team | 6.0B | [Play](https://www.roblox.com/games/18687417158) |
