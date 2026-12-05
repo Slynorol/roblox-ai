@@ -16,3 +16,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Gacha Online RP](./gacha-online-rp/) | SnowdustDev | 3.0B | [Play](https://www.roblox.com/games/5289509545) |
 | [Creatures of Sonaria Survive Kaiju Animals](./creatures-of-sonaria-survive-kaiju-animals/) | Sonar Studios | 2.3B | [Play](https://www.roblox.com/games/5233782396) |
 | [Emergency Response: Liberty County](./emergency-response-liberty-county/) | Police Roleplay Community | 1.6B | [Play](https://www.roblox.com/games/2534724415) |
+| [Emergency Hamburg](./emergency-hamburg/) | Emergency Hamburg | 1.5B | [Play](https://www.roblox.com/games/7711635737) |
