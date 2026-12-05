@@ -16,3 +16,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Trivia! Roblox Game Show](./trivia-roblox-game-show/) | L27 Dev | 58.4M | [Play](https://www.roblox.com/games/5946155382) |
 | [Make The Logo](./make-the-logo/) | One More Logo | 37.5M | [Play](https://www.roblox.com/games/112232726743887) |
 | [Tumble Dash](./tumble-dash/) | Wubba Lubba Dub Dub... | 34.6M | [Play](https://www.roblox.com/games/140059366102425) |
+| [Button Battles](./button-battles/) | Triumphant Jeamus | 24.3M | [Play](https://www.roblox.com/games/80711496727566) |
