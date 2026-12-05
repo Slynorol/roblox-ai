@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Scripted opening gate | [@_kadokis](https://x.com/_kadokis) | video | 2025-08-18 | [Watch](https://x.com/_kadokis/status/1957545580374225089) |
 | Flying enemy AI using physics, with code | [@SharkieCoding](https://x.com/SharkieCoding) | video | 2024-07-12 | [Watch](https://x.com/SharkieCoding/status/1811786175990177874) |
 | Alternate-vision ability for a multiplayer horror game | [@bladeninja101](https://x.com/bladeninja101) | video | 2024-03-10 | [Watch](https://x.com/bladeninja101/status/1766719060555771958) |
 | Climbing system | [@_3Leon](https://x.com/_3Leon) | video | 2022-02-14 | [Watch](https://x.com/_3Leon/status/1493285042654691333) |
