@@ -4,6 +4,7 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Parkour mechanics set | [@MarmDevRBX](https://x.com/MarmDevRBX) | video | 2024-10-31 | [Watch](https://x.com/MarmDevRBX/status/1851870713558266099) |
 | Fight scene with animation, VFX and impact frames | [@merciilace](https://x.com/merciilace) | video | 2024-10-28 | [Watch](https://x.com/merciilace/status/1850911654709477591) |
 | Tanjiro moveset with VFX and scripting | [@Ahmedvfx_](https://x.com/Ahmedvfx_) | video | 2024-06-23 | [Watch](https://x.com/Ahmedvfx_/status/1804717548048425198) |
 | Early PvP combat prototype | [@Sol_ttu](https://x.com/Sol_ttu) | video | 2023-10-08 | [Watch](https://x.com/Sol_ttu/status/1711119788750078209) |
