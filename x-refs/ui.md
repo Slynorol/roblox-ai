@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Optimised UI blur module | [@cloudbeppXD](https://x.com/cloudbeppXD) | video | 2026-01-11 | [Watch](https://x.com/cloudbeppXD/status/2010445187869507857) |
 | Animated interface the author spent a long time on | [@EEVVGGWW](https://x.com/EEVVGGWW) | video | 2025-12-25 | [Watch](https://x.com/EEVVGGWW/status/2004309830060986428) |
 | Gacha pull sequence | [@Max1_dev](https://x.com/Max1_dev) | video | 2025-12-07 | [Watch](https://x.com/Max1_dev/status/1997728415793979769) |
 | Animated HUD bar | [@cricketrblx](https://x.com/cricketrblx) | video | 2025-10-29 | [Watch](https://x.com/cricketrblx/status/1983609781282861287) |
