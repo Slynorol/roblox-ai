@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Work-in-progress moveset inspired by Punishing: Gray Raven | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-11-30 | [Watch](https://x.com/Kumokoiscool/status/2127426600052674603) |
 | VFX models for a Sol's RNG collaboration | [@onlyyxyyz](https://x.com/onlyyxyyz) | video | 2026-11-28 | [Watch](https://x.com/onlyyxyyz/status/2126600267395453207) |
 | Realistic explosion study | [@NicoDecem](https://x.com/NicoDecem) | video | 2026-11-28 | [Watch](https://x.com/NicoDecem/status/2126608917044310276) |
 | Portfolio post from a VFX artist | [@Elevelen](https://x.com/Elevelen) | video | 2026-11-27 | [Watch](https://x.com/Elevelen/status/2126435101953175602) |
