@@ -40,3 +40,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Bubble Gum Simulator INFINITY](./bubble-gum-simulator-infinity/) | Rumble Studios | 634.1M | [Play](https://www.roblox.com/games/85896571713843) |
 | [Throw Food For Animals](./throw-food-for-animals/) | Goofy Chupacabra | 577.6M | [Play](https://www.roblox.com/games/120219252362013) |
 | [Car Driving Indonesia](./car-driving-indonesia/) | CDID Studio Official Group | 560.9M | [Play](https://www.roblox.com/games/6911148748) |
+| [Anime Card Clash](./anime-card-clash/) | RNG Lab | 550.1M | [Play](https://www.roblox.com/games/110829983956014) |
