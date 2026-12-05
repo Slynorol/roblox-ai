@@ -3,7 +3,25 @@
 Notable changes to the tools and the documentation. Reference images are not
 listed individually; their folder README is the record.
 
-## Unreleased
+## 0.3.0 - 2026-12-05
+
+### Real references only
+
+- `game-refs/` is now 259 named games with official art, links, numbers and a
+  note each. The 6,000 ID-named icons and thumbnails and the unsourced genre
+  captures are gone.
+- New `x-refs/`: 330 posts by 243 Roblox creators on X, linked, not copied.
+- Removed `previews/`, `style-refs/`, `vfx/`, `animations/`, `cutscenes/` and
+  the UI kit art: store covers and mockups, many not Roblox at all. They remain in
+  Git history.
+
+### Tools
+
+- New `games`, `posts` and `records` commands, and `search_games` and
+  `search_posts` MCP tools.
+- Emoji and non-Latin names no longer crash a legacy Windows console.
+
+## Unreleased before 0.3.0
 
 Released as tools 0.2.0.
 
