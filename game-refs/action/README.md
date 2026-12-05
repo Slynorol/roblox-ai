@@ -7,3 +7,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [The Strongest Battlegrounds](./the-strongest-battlegrounds/) | Yielding Arts | 19.8B | [Play](https://www.roblox.com/games/10449761463) |
 | [BedWars](./bedwars/) | Easy.gg | 11.9B | [Play](https://www.roblox.com/games/6872265039) |
 | [Jujutsu Shenanigans](./jujutsu-shenanigans/) | Jujutsu Shenanigans! | 8.1B | [Play](https://www.roblox.com/games/9391468976) |
+| [Jailbreak](./jailbreak/) | Badimo | 8.1B | [Play](https://www.roblox.com/games/606849621) |
