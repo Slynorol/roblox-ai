@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Colour grading with LUTs | [@PoptartNoahh](https://x.com/PoptartNoahh) | video | 2026-12-01 | [Watch](https://x.com/PoptartNoahh/status/2127790814331797933) |
 | MMO map with quests | [@ParrierDev](https://x.com/ParrierDev) | video | 2026-11-30 | [Watch](https://x.com/ParrierDev/status/2127381738532086088) |
 | Before and after of a scene | [@meepcell](https://x.com/meepcell) | image | 2026-11-30 | [Watch](https://x.com/meepcell/status/2127405666067423527) |
 | Underwater facility build | [@rblx_valid](https://x.com/rblx_valid) | image | 2026-11-26 | [Watch](https://x.com/rblx_valid/status/2126032296067383664) |
