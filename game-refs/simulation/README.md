@@ -52,3 +52,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Rebirth Champions: Ultimate](./rebirth-champions-ultimate/) | Powerful Studio | 258.0M | [Play](https://www.roblox.com/games/74260430392611) |
 | [Storage Hunters: Open World](./storage-hunters-open-world/) | Absolute Zero! | 159.1M | [Play](https://www.roblox.com/games/98800969324557) |
 | [Hyper Realistic Ragdoll](./hyper-realistic-ragdoll/) | Emo Playworks | 147.8M | [Play](https://www.roblox.com/games/101277003916102) |
+| [Tap Simulator REBORN](./tap-simulator-reborn/) | Cursor Makers | 79.3M | [Play](https://www.roblox.com/games/72858262610964) |
