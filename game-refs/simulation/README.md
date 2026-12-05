@@ -10,3 +10,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Pet Simulator X](./pet-simulator-x/) | BIG Games Pets | 9.0B | [Play](https://www.roblox.com/games/6284583030) |
 | [+1 Speed Keyboard Escape / Candy & Chocolate](./1-speed-keyboard-escape-candy-chocolate/) | SecretVerse Studio | 6.8B | [Play](https://www.roblox.com/games/95082159892680) |
 | [Build A Boat For Treasure](./build-a-boat-for-treasure/) | Chillz Studios | 5.3B | [Play](https://www.roblox.com/games/537413528) |
+| [Fisch](./fisch/) | Fisching | 5.2B | [Play](https://www.roblox.com/games/16732694052) |
