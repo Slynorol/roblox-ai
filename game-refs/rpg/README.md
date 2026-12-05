@@ -13,3 +13,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Anime Dimensions](./anime-dimensions/) | Albatross Games | 1.4B | [Play](https://www.roblox.com/games/6938803436) |
 | [Grand Piece Online](./grand-piece-online/) | Grand Quest Games | 1.4B | [Play](https://www.roblox.com/games/1730877806) |
 | [Attack on Titan Revolution](./attack-on-titan-revolution/) | AoTR (PI) | 1.3B | [Play](https://www.roblox.com/games/13379208636) |
+| [The Forge](./the-forge/) | The Forge Community | 1.1B | [Play](https://www.roblox.com/games/76558904092080) |
