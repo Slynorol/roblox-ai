@@ -5,3 +5,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | Game | Creator | Visits | Link |
 | :--- | :--- | ---: | :--- |
 | [IQ Test](./iq-test/) | Cranky Games | 340.7M | [Play](https://www.roblox.com/games/11782774748) |
+| [A Grabpack Test](./a-grabpack-test/) | PREW - X | 288.8M | [Play](https://www.roblox.com/games/112226578490421) |
