@@ -27,3 +27,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Blackhawk Rescue Mission 5](./blackhawk-rescue-mission-5/) | PLATINUM FIVE | 674.1M | [Play](https://www.roblox.com/games/2916899287) |
 | [fight in a school](./fight-in-a-school/) | Fight In A Game | 589.2M | [Play](https://www.roblox.com/games/17698425045) |
 | [Legends Battlegrounds](./legends-battlegrounds/) | Arts of Vermillion | 548.3M | [Play](https://www.roblox.com/games/15269951959) |
+| [Dueling Grounds](./dueling-grounds/) | Dueling Grounds | 470.4M | [Play](https://www.roblox.com/games/94217045453265) |
