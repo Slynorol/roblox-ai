@@ -4,5 +4,6 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Realistic environment scene work | [@ArtBlox_406](https://x.com/ArtBlox_406) | image | 2021-10-23 | [Watch](https://x.com/ArtBlox_406/status/1451985533324955655) |
 | Realistic lighting attempt | [@mewiry_](https://x.com/mewiry_) | image | 2021-04-03 | [Watch](https://x.com/mewiry_/status/1378317018105966593) |
 | Build challenge showcase renders | [@RobxSoft](https://x.com/RobxSoft) | image | 2020-04-13 | [Watch](https://x.com/RobxSoft/status/1249637956077453312) |
