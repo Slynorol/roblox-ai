@@ -86,6 +86,15 @@ def test_search_returns_paths(media):
     }
 
 
+def test_search_can_page(media):
+    first = call(media, "search_references", {"query": "", "limit": 2, "offset": 0})
+    second = call(media, "search_references", {"query": "", "limit": 2, "offset": 2})
+    page_one = [item["path"] for item in first.structured_content["result"]]
+    page_two = [item["path"] for item in second.structured_content["result"]]
+    assert page_one and page_two
+    assert set(page_one).isdisjoint(page_two)
+
+
 def test_search_clamps_the_limit(media):
     result = call(media, "search_references", {"limit": -5})
     assert len(result.structured_content["result"]) == 1

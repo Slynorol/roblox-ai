@@ -76,6 +76,7 @@ def create_server(root: Path) -> MCPServer:
         category: str = "",
         kind: Literal["", "image", "animation", "video", "audio"] = "",
         limit: int = 12,
+        offset: int = 0,
     ) -> list[dict]:
         """Find reference files by words in their file and folder names.
 
@@ -85,6 +86,7 @@ def create_server(root: Path) -> MCPServer:
             category: Only folders containing this text, e.g. "horror".
             kind: Only this type of file. "animation" means GIF.
             limit: Maximum results, up to 50.
+            offset: Skip this many ranked results, to page past the first screen.
         """
         if collection and collection not in COLLECTIONS:
             raise ToolError(f"unknown collection {collection!r}; use one of {list(COLLECTIONS)}")
@@ -94,6 +96,7 @@ def create_server(root: Path) -> MCPServer:
             category=category,
             kind=kind,
             limit=min(max(limit, 1), MAX_RESULTS),
+            offset=max(offset, 0),
         )
         return [{"path": r.asset.path, "kind": r.asset.kind} for r in results]
 
