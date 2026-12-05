@@ -9,3 +9,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Sing It! Karaoke Battles](./sing-it-karaoke-battles/) | Stupid Simple Games | 430.7M | [Play](https://www.roblox.com/games/15550215902) |
 | [The Block](./the-block/) | Live on Roblox | 166.4M | [Play](https://www.roblox.com/games/95047916580305) |
 | [Literally SPRUNKI](./literally-sprunki/) | crowned7885 | 92.3M | [Play](https://www.roblox.com/games/129172085363202) |
+| [Invincible Edit Test](./invincible-edit-test/) | Tuff Edits | 56.1M | [Play](https://www.roblox.com/games/73684979946677) |
