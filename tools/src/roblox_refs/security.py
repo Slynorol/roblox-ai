@@ -1,4 +1,6 @@
-"""Checks that the checkout contains references and nothing else.
+"""refs-audit: allow-file
+
+Checks that the checkout contains references and nothing else.
 
 This repository is a media library with a small tool attached, and it has
 acquired a reputation for hosting browser-extension and cookie-stealer code.

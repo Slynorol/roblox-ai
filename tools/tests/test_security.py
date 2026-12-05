@@ -104,6 +104,12 @@ def test_audit_combines_the_checks(tmp_path):
     assert {finding.check for finding in findings} == {"remote-script", "unexpected-file"}
 
 
+def test_this_repository_audits_clean():
+    """The detector file declares itself, so a real checkout stays at zero findings."""
+    repo = Path(__file__).resolve().parents[2]
+    assert audit(repo, []) == []
+
+
 def test_the_repository_itself_passes(tmp_path):
     """Guard against a regression in the patterns, using a clean sample."""
     write(tmp_path, "tools/src/x.py", "def f(a: int) -> int:\n    return a + 1\n")
