@@ -4,6 +4,7 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Vampire moveset rework teaser | [@KeeUzu](https://x.com/KeeUzu) | video | 2023-03-12 | [Watch](https://x.com/KeeUzu/status/1634898848312365057) |
 | 2D run-and-gun platformer concept | [@PerhapsSN](https://x.com/PerhapsSN) | video | 2023-03-05 | [Watch](https://x.com/PerhapsSN/status/1632491273906184193) |
 | Combat system progress | [@Mateyz_Roblox](https://x.com/Mateyz_Roblox) | video | 2022-06-29 | [Watch](https://x.com/Mateyz_Roblox/status/1542090357793513472) |
 | Parkour work in progress | [@oTheSilver](https://x.com/oTheSilver) | video | 2022-03-04 | [Watch](https://x.com/oTheSilver/status/1499797450533527556) |
