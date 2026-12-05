@@ -9,3 +9,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Epic Minigames](./epic-minigames/) | Typical Games | 2.4B | [Play](https://www.roblox.com/games/277751860) |
 | [Knockout](./knockout/) | braxworks | 1.1B | [Play](https://www.roblox.com/games/136764190843219) |
 | [Timebomb Duels](./timebomb-duels/) | Customs Community | 1.0B | [Play](https://www.roblox.com/games/11379739543) |
+| [Math Tower Race](./math-tower-race/) | Team Ry LLC | 408.0M | [Play](https://www.roblox.com/games/17571821642) |
