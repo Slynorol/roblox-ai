@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Work-in-progress map screenshots | [@sirnoobingtonnn](https://x.com/sirnoobingtonnn) | image | 2026-11-02 | [Watch](https://x.com/sirnoobingtonnn/status/2117118857517089186) |
 | Early work-in-progress creature game map | [@SonariaRBLX](https://x.com/SonariaRBLX) | video | 2026-08-19 | [Watch](https://x.com/SonariaRBLX/status/2090119649845289201) |
 | Harbour on a stormy night | [@GameLoadedDev](https://x.com/GameLoadedDev) | video | 2026-08-19 | [Watch](https://x.com/GameLoadedDev/status/2090224675611640145) |
 | Large chapel build | [@AtsuyaRoblox](https://x.com/AtsuyaRoblox) | video | 2026-08-07 | [Watch](https://x.com/AtsuyaRoblox/status/2085769891420712980) |
