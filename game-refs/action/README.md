@@ -11,3 +11,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Blade Ball](./blade-ball/) | Wiggity. | 6.6B | [Play](https://www.roblox.com/games/13772394625) |
 | [Slap Battles](./slap-battles/) | Slap Battles | 3.7B | [Play](https://www.roblox.com/games/6403373529) |
 | [Prison Life](./prison-life/) | Aesthetical | 3.1B | [Play](https://www.roblox.com/games/155615604) |
+| [Da Hood](./da-hood/) | Da Hood Entertainment | 3.0B | [Play](https://www.roblox.com/games/2788229376) |
