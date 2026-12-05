@@ -103,3 +103,11 @@ def test_this_repository_records_are_sound():
     if not (repo / "x-refs").is_dir():
         pytest.skip("x-refs was not downloaded")
     assert check_records(repo) == []
+
+
+def test_a_preview_from_another_host_is_reported(library):
+    wrong = post(4)
+    wrong["preview"] = "https://example.com/picture.jpg"
+    with (library / "x-refs/vfx.jsonl").open("a", encoding="utf-8") as handle:
+        handle.write(json.dumps(wrong) + "\n")
+    assert "preview is not" in "\n".join(check_records(library))

@@ -137,6 +137,8 @@ def check_records(root: Path) -> list[str]:
                 continue
             if post["url"] != f"https://x.com/{post['handle']}/status/{post['id']}":
                 problems.append(f"{name}:{number}: url does not match handle and id")
+            if "preview" in post and not post["preview"].startswith("https://pbs.twimg.com/"):
+                problems.append(f"{name}:{number}: preview is not a picture on pbs.twimg.com")
             if post["category"] != path.stem:
                 problems.append(f"{name}:{number}: category does not match the file")
             if post["id"] in seen:
