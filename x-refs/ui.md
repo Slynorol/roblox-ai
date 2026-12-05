@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Overhauled strategy game interface | [@clericythegoat](https://x.com/clericythegoat) | video | 2026-11-09 | [Watch](https://x.com/clericythegoat/status/2119743405446123847) |
 | Animated ability HUD | [@KentiqDev](https://x.com/KentiqDev) | video | 2026-11-06 | [Watch](https://x.com/KentiqDev/status/2118635138078908586) |
 | Persona 3 Reload style menus | [@t0kyohorror](https://x.com/t0kyohorror) | video | 2026-10-04 | [Watch](https://x.com/t0kyohorror/status/2106575543995093162) |
 | Recreated menu and loading sequence | [@tabby0x](https://x.com/tabby0x) | video | 2026-10-03 | [Watch](https://x.com/tabby0x/status/2106445716927193355) |
