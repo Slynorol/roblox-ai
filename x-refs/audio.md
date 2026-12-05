@@ -5,6 +5,7 @@ Ability, weapon and interface sound. Links to posts by their creators on X, newe
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
 | Sound design paired with a VFX sequence | [@Elderwicked](https://x.com/Elderwicked) | video | 2026-10-19 | [Watch](https://x.com/Elderwicked/status/2112123642805112853) |
+| Ability sound design with a retro console feel | [@thonato_](https://x.com/thonato_) | video | 2026-10-19 | [Watch](https://x.com/thonato_/status/2112165009409102241) |
 | Redesigned ability sound effects in the creator's own style | [@Elderwicked](https://x.com/Elderwicked) | video | 2026-10-13 | [Watch](https://x.com/Elderwicked/status/2110023703992140233) |
 | Sound design for magical sword moves | [@cloud_sfx](https://x.com/cloud_sfx) | video | 2026-10-09 | [Watch](https://x.com/cloud_sfx/status/2108631732635471956) |
 | Katana sound design for the game Laplace | [@cloud_sfx](https://x.com/cloud_sfx) | video | 2026-09-27 | [Watch](https://x.com/cloud_sfx/status/2104285583237640216) |
