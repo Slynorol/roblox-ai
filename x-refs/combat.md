@@ -4,6 +4,7 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Early PvP combat prototype | [@Sol_ttu](https://x.com/Sol_ttu) | video | 2023-10-08 | [Watch](https://x.com/Sol_ttu/status/1711119788750078209) |
 | Heavy weapon moveset | [@Sol_ttu](https://x.com/Sol_ttu) | video | 2023-10-04 | [Watch](https://x.com/Sol_ttu/status/1709684303817224208) |
 | Vampire moveset rework teaser | [@KeeUzu](https://x.com/KeeUzu) | video | 2023-03-12 | [Watch](https://x.com/KeeUzu/status/1634898848312365057) |
 | 2D run-and-gun platformer concept | [@PerhapsSN](https://x.com/PerhapsSN) | video | 2023-03-05 | [Watch](https://x.com/PerhapsSN/status/1632491273906184193) |
