@@ -13,6 +13,7 @@ from PIL import UnidentifiedImageError
 from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, resolve_asset, scan
 from .details import describe
 from .duplicates import find_duplicates
+from .palette import extract_library
 from .render import render_preview
 from .sample import sample
 from .search import SearchIndex
@@ -85,6 +86,11 @@ def build_parser() -> argparse.ArgumentParser:
     pick.add_argument("--kind", default="", choices=["", *sorted(set(KINDS.values()))])
     pick.add_argument("--seed", type=int, help="repeat a draw you liked")
     pick.add_argument("--json", action="store_true", help="print results as JSON")
+
+    colours = commands.add_parser("palette", help="extract the dominant colours from one image")
+    colours.add_argument("path", help="a library path, as printed by search")
+    colours.add_argument("--colours", type=int, default=5, help="how many colours to keep")
+    colours.add_argument("--json", action="store_true", help="print the palette as JSON")
     return parser
 
 
@@ -217,6 +223,19 @@ def main(argv: list[str] | None = None) -> int:
         target.write_bytes(data)
         print(f"{note} -> {target} ({human_size(len(data))})")
         return 0
+
+    if args.command == "palette":
+        try:
+            colours_found = extract_library(root, args.path, args.colours)
+        except (ValueError, FileNotFoundError) as error:
+            print(error)
+            return 1
+        if args.json:
+            print(json.dumps(colours_found, indent=2))
+            return 0
+        for item in colours_found:
+            print(f"{item['hex']}  {item['share']:>5.1%}")
+        return 0 if colours_found else 1
 
     if args.command == "random":
         picked = sample(

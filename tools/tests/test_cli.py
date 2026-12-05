@@ -164,6 +164,22 @@ def test_preview_refuses_audio(tmp_path, capsys):
     assert main(["--root", str(tmp_path), "preview", "sfx/click/click.mp3"]) == 1
     assert "cannot be previewed" in capsys.readouterr().out
 
+def test_palette_prints_hex_and_share(tmp_path, capsys):
+    from PIL import Image
+
+    (tmp_path / "vfx/one").mkdir(parents=True)
+    Image.new("RGB", (24, 24), (16, 32, 64)).save(tmp_path / "vfx/one/flat.png")
+    assert main(["--root", str(tmp_path), "palette", "vfx/one/flat.png"]) == 0
+    assert "#102040" in capsys.readouterr().out
+
+
+def test_palette_rejects_audio(tmp_path, capsys):
+    (tmp_path / "sfx/click").mkdir(parents=True)
+    (tmp_path / "sfx/click/click.mp3").write_bytes(b"ID3")
+    assert main(["--root", str(tmp_path), "palette", "sfx/click/click.mp3"]) == 1
+    assert "not an image" in capsys.readouterr().out
+
+
 def test_random_picks_within_the_filter(library, capsys):
     assert main(["--root", str(library), "random", "--count", "2", "--kind", "audio", "--seed", "3"]) == 0
     lines = capsys.readouterr().out.split()
