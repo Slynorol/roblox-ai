@@ -6,3 +6,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | :--- | :--- | ---: | :--- |
 | [RIVALS](./rivals/) | Nosniy Games | 19.6B | [Play](https://www.roblox.com/games/17625359962) |
 | [Arsenal](./arsenal/) | ROLVe | 6.3B | [Play](https://www.roblox.com/games/286090429) |
+| [Phantom Forces](./phantom-forces/) | StyLiS Studios | 1.8B | [Play](https://www.roblox.com/games/292439477) |
