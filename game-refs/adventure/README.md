@@ -11,3 +11,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Secret Staycation](./secret-staycation/) | ひみつのおるすばん：Secret Staycation | 1.2B | [Play](https://www.roblox.com/games/15240723287) |
 | [Break In 2](./break-in-2/) | Cracky4 | 1.1B | [Play](https://www.roblox.com/games/13864661000) |
 | [Expedition Antarctica](./expedition-antarctica/) | Playduo Studio | 729.6M | [Play](https://www.roblox.com/games/2693023319) |
+| [Mr.Mix](./mr-mix/) | AirAlarm Games | 478.5M | [Play](https://www.roblox.com/games/18948446518) |
