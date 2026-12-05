@@ -23,3 +23,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [100 Days at Sea](./100-days-at-sea/) | Stranded Devs | 468.3M | [Play](https://www.roblox.com/games/70411440483149) |
 | [Lethal Ape Experience](./lethal-ape-experience/) | Breet Studios | 220.7M | [Play](https://www.roblox.com/games/117713779364528) |
 | [Survive Your Ideas](./survive-your-ideas/) | Survive Your Ideas | 212.1M | [Play](https://www.roblox.com/games/77900175935766) |
+| [NIGHT WITH OPAH](./night-with-opah/) | Sabun Studios | 122.1M | [Play](https://www.roblox.com/games/91246277860636) |
