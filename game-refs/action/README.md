@@ -20,3 +20,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Heroes Battlegrounds](./heroes-battlegrounds/) | more awesome games yo | 1.8B | [Play](https://www.roblox.com/games/13076380114) |
 | [Death Ball](./death-ball/) | ⨯ Small World Games | 1.7B | [Play](https://www.roblox.com/games/15002061926) |
 | [untitled boxing game](./untitled-boxing-game/) | drowningsome | 1.5B | [Play](https://www.roblox.com/games/13621938427) |
+| [KAT](./kat/) | Fierzaa | 1.5B | [Play](https://www.roblox.com/games/621129760) |
