@@ -4,6 +4,7 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Surf mechanics inside an MMO | [@ParrierDev](https://x.com/ParrierDev) | video | 2026-12-01 | [Watch](https://x.com/ParrierDev/status/2127816081901568116) |
 | Backpack animations in a solo-built MMO | [@ParrierDev](https://x.com/ParrierDev) | video | 2026-11-29 | [Watch](https://x.com/ParrierDev/status/2127057099465109508) |
 | Custom movement replacing the Roblox default | [@grajzyt](https://x.com/grajzyt) | video | 2026-11-28 | [Watch](https://x.com/grajzyt/status/2126483806836130000) |
 | Pixel-art styled technique combo | [@clozysushi](https://x.com/clozysushi) | video | 2026-11-26 | [Watch](https://x.com/clozysushi/status/2125812469016961527) |
