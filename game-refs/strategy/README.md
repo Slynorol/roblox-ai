@@ -14,3 +14,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Tower Heroes](./tower-heroes/) | Pixel-bit Studio | 544.4M | [Play](https://www.roblox.com/games/4646477729) |
 | [Skibi Defense](./skibi-defense/) | Archkos Studios | 494.7M | [Play](https://www.roblox.com/games/14279693118) |
 | [Tower Defense X: BETA](./tower-defense-x-beta/) | Tower Defense X | 440.6M | [Play](https://www.roblox.com/games/9503261072) |
+| [Conquer The World WW2](./conquer-the-world-ww2/) | Marian_Dev | 338.9M | [Play](https://www.roblox.com/games/14422394494) |
