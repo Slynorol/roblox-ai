@@ -4,6 +4,7 @@ Character motion, rigs and animation workflow. Links to posts by their creators 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Official: Studio beta tools for bringing avatars to life | [@RobloxCreators](https://x.com/RobloxCreators) | video | 2026-11-05 | [Watch](https://x.com/RobloxCreators/status/2118490965954412790) |
 | Puppet-style animation pack made for Halloween | [@Thmaximo_](https://x.com/Thmaximo_) | video | 2026-10-24 | [Watch](https://x.com/Thmaximo_/status/2114063728996213045) |
 | Mini tank animation set with rotating wheels | [@100Alphh](https://x.com/100Alphh) | video | 2026-10-10 | [Watch](https://x.com/100Alphh/status/2108967904184283468) |
 | Modernised R6 animation set | [@NothingS_ecial](https://x.com/NothingS_ecial) | video | 2026-09-20 | [Watch](https://x.com/NothingS_ecial/status/2101788659288547353) |
