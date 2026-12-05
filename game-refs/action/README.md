@@ -17,3 +17,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Murderers VS Sheriffs](./murderers-vs-sheriffs/) | MVS Duels Community | 2.2B | [Play](https://www.roblox.com/games/135856908115931) |
 | [Funky Friday](./funky-friday/) | Lyte Interactive | 2.0B | [Play](https://www.roblox.com/games/6447798030) |
 | [Baddies](./baddies/) | Meow Meow Games! | 1.9B | [Play](https://www.roblox.com/games/11158043705) |
+| [Heroes Battlegrounds](./heroes-battlegrounds/) | more awesome games yo | 1.8B | [Play](https://www.roblox.com/games/13076380114) |
