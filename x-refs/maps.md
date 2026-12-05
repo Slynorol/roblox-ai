@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Zone-based lighting changes without scripts | [@KingResides](https://x.com/KingResides) | video | 2026-04-21 | [Watch](https://x.com/KingResides/status/2046574924916281476) |
 | Forest map showcase for Bite By Night | [@OzelBlox](https://x.com/OzelBlox) | video | 2026-03-11 | [Watch](https://x.com/OzelBlox/status/2031670203499663788) |
 | Heaven-inspired environment | [@AsenDev](https://x.com/AsenDev) | video | 2026-03-09 | [Watch](https://x.com/AsenDev/status/2030918265850257755) |
 | Forest map based on Five Nights at Freddy's 4 | [@OzelBlox](https://x.com/OzelBlox) | image | 2026-03-09 | [Watch](https://x.com/OzelBlox/status/2031002957689340070) |
