@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Stylised environment screenshots | [@conecat64](https://x.com/conecat64) | image | 2026-01-19 | [Watch](https://x.com/conecat64/status/2013196155912323171) |
 | Environment clip posted without a caption | [@wuusai](https://x.com/wuusai) | video | 2026-01-02 | [Watch](https://x.com/wuusai/status/2007119694218788884) |
 | Official: texture streaming rollout | [@Roblox](https://x.com/Roblox) | video | 2025-12-12 | [Watch](https://x.com/Roblox/status/1999556509940760782) |
 | Third uncaptioned environment clip | [@wuusai](https://x.com/wuusai) | video | 2025-11-28 | [Watch](https://x.com/wuusai/status/1994436128980762759) |
