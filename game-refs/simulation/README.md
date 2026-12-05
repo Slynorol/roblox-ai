@@ -55,3 +55,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Tap Simulator REBORN](./tap-simulator-reborn/) | Cursor Makers | 79.3M | [Play](https://www.roblox.com/games/72858262610964) |
 | [BloxNG](./bloxng/) | Deform Dynamics | 75.0M | [Play](https://www.roblox.com/games/83784149502814) |
 | [Stack A Butter Squishy](./stack-a-butter-squishy/) | Team Lychee! | 74.7M | [Play](https://www.roblox.com/games/80959592833753) |
+| [Criminal Simulator](./criminal-simulator/) | Pigged Out Studios | 53.2M | [Play](https://www.roblox.com/games/83048653078891) |
