@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Hair and cloth physics on skins | [@hp_rexnet](https://x.com/hp_rexnet) | video | 2026-11-10 | [Watch](https://x.com/hp_rexnet/status/2119954443177484370) |
 | Official: testing TeleportAsync inside Studio | [@RobloxCreators](https://x.com/RobloxCreators) | video | 2026-11-06 | [Watch](https://x.com/RobloxCreators/status/2118501465241137320) |
 | Moving sea with rolling waves | [@VantaSystems](https://x.com/VantaSystems) | video | 2026-11-05 | [Watch](https://x.com/VantaSystems/status/2118450423346475499) |
 | Third-person controller with procedural legs | [@PoptartNoahh](https://x.com/PoptartNoahh) | video | 2026-10-13 | [Watch](https://x.com/PoptartNoahh/status/2109988843747148090) |
