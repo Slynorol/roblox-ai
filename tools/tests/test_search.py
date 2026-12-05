@@ -38,6 +38,14 @@ def test_synonyms_match(index):
     )
 
 
+def test_gui_finds_a_ui_folder(index):
+    assert any("studs-ui" in path for path in paths(index.search("gui")))
+
+
+def test_backpack_finds_an_inventory(index):
+    assert paths(index.search("backpack"))[0].endswith("pet-inventory-1.png")
+
+
 def test_hash_suffix_is_not_searchable(index):
     assert index.search("e50d3e8f") == []
 

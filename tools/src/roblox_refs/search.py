@@ -17,12 +17,19 @@ PREFIX_FACTOR = 0.5
 MIN_PREFIX = 3
 
 SYNONYMS: tuple[frozenset[str], ...] = (
-    frozenset({"ui", "gui", "interface"}),
+    frozenset({"ui", "gui", "interface", "hud"}),
     frozenset({"sfx", "sound", "audio"}),
     frozenset({"vfx", "effect", "particle"}),
     frozenset({"shop", "store"}),
     frozenset({"cutscene", "cinematic"}),
     frozenset({"thumbnail", "cover"}),
+    frozenset({"inventory", "backpack"}),
+    frozenset({"button", "control"}),
+    frozenset({"icon", "glyph"}),
+    frozenset({"map", "environment"}),
+    frozenset({"lighting", "atmosphere"}),
+    frozenset({"shrine", "temple"}),
+    frozenset({"animation", "motion"}),
 )
 
 _WORDS = re.compile(r"[A-Z]+(?![a-z])|[A-Z]?[a-z]+|\d+")

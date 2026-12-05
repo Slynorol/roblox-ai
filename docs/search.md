@@ -32,12 +32,19 @@ A few words are treated as the same:
 
 | You can type | It also matches |
 | :--- | :--- |
-| `ui`, `gui`, `interface` | each other |
+| `ui`, `gui`, `interface`, `hud` | each other |
 | `sfx`, `sound`, `audio` | each other |
 | `vfx`, `effect`, `particle` | each other |
 | `shop`, `store` | each other |
 | `cutscene`, `cinematic` | each other |
 | `thumbnail`, `cover` | each other |
+| `inventory`, `backpack` | each other |
+| `button`, `control` | each other |
+| `icon`, `glyph` | each other |
+| `map`, `environment` | each other |
+| `lighting`, `atmosphere` | each other |
+| `shrine`, `temple` | each other |
+| `animation`, `motion` | each other |
 
 ## Ranking
 
