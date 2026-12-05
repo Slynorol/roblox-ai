@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Eleon Adventures official trailer | [@EleonsOnline](https://x.com/EleonsOnline) | video | 2025-12-08 | [Watch](https://x.com/EleonsOnline/status/1998091890919616687) |
 | Night Shift launch trailer | [@realr0cu](https://x.com/realr0cu) | video | 2025-05-17 | [Watch](https://x.com/realr0cu/status/1923770486674104424) |
 | The Inn, game trailer directed by an anime director | [@TheInnRoblox](https://x.com/TheInnRoblox) | video | 2025-04-09 | [Watch](https://x.com/TheInnRoblox/status/1909996710543421643) |
 | The Find Everything update trailer | [@FindEverythang](https://x.com/FindEverythang) | video | 2023-07-11 | [Watch](https://x.com/FindEverythang/status/1678788740486139904) |
