@@ -1,56 +1,49 @@
 # Game references
 
-Thumbnails, icons and gameplay captures sorted by genre. This is the largest
-collection in the library, and the one to use when you want to know what a genre
-actually looks like on Roblox today rather than what a design document says it
-should look like.
+Real Roblox experiences, one folder each, grouped by Roblox's own genre. The
+list comes from Roblox's charts plus a few long-running favourites. Images are
+the games' official icons and thumbnails.
 
-## Folders
+| Genre | Games |
+| :--- | ---: |
+| [Action](./action/) | 28 |
+| [Adventure](./adventure/) | 15 |
+| [Entertainment](./entertainment/) | 8 |
+| [Obby & Platformer](./obby-and-platformer/) | 14 |
+| [Party & Casual](./party-and-casual/) | 14 |
+| [Puzzle](./puzzle/) | 8 |
+| [Roleplay & Avatar Sim](./roleplay-and-avatar-sim/) | 19 |
+| [RPG](./rpg/) | 19 |
+| [Shooter](./shooter/) | 17 |
+| [Shopping](./shopping/) | 4 |
+| [Simulation](./simulation/) | 55 |
+| [Social](./social/) | 1 |
+| [Sports & Racing](./sports-and-racing/) | 20 |
+| [Strategy](./strategy/) | 16 |
+| [Survival](./survival/) | 21 |
 
-| Folder | Genre |
+## What is in a game folder
+
+| File | Contents |
 | :--- | :--- |
-| `anime-fighting/` | Battlegrounds, anime fighters, ability arenas |
-| `fantasy-rpg/` | Medieval, dungeon, kingdom and RPG |
-| `simulator/` | Incremental and collection simulators |
-| `horror/` | Survival horror and co-op horror |
-| `sci-fi-space/` | Space, mech and futuristic |
-| `survival/` | Open-world and wave survival |
-| `roleplay-town/` | Town and life roleplay |
-| `studs-obby/` | Obstacle courses and classic studs style |
-| `sports/` | Sports and arcade sports |
-| `speed-racing/` | Racing and driving |
-| `tower-defense/` | Tower defense and base defense |
-| `pirate-ocean/` | Pirate and ocean themes |
-| `cartoon/` | Cartoon and licensed-adjacent themes |
-| `candy-sweet/` | Food, candy and cozy themes |
-| `winter-holiday/` | Seasonal and holiday |
-| `game-icons/` | 5,000 game icons, named by Roblox ID |
-| `game-thumbnails/` | 1,000 game thumbnails, named by Roblox ID |
-| `curated-2026-11/` | Mixed highlights |
-
-`game-icons/` and `game-thumbnails/` are named by asset ID rather than subject,
-so search them by folder rather than by keyword.
+| `icon.jpg` | Official game icon |
+| `thumb-1.jpg`, `thumb-2.jpg` | Up to two official thumbnails |
+| `game.json` | Creator, genre, IDs, play link, player numbers and the date they were read |
+| `README.md` | The same in readable form, with what to study |
 
 ## How to use it
 
-- **Genre benchmarking.** Open three to five thumbnails in a genre and note the
-  common composition. That is what players in that genre already expect.
-- **Icon grids.** Look at a full batch of icons to see what survives at small
-  size. The answer is almost always a single subject with strong contrast.
-- **Gameplay captures.** Use these for HUD density and camera framing, not for
-  art style.
-- **Do not copy.** These are other developers' games. Take the pattern, not the
-  layout, the logo or the artwork.
+- Open three to five games in your genre and note what their art has in common.
+  That is what players there already expect.
+- Shrink the icons to thumb size. The ones that still read have one subject and
+  strong contrast.
+- `uv run --project tools roblox-refs games <words>` searches names, creators,
+  genres and notes.
 
-## A warning about genre mimicry
-
-Copying a genre's current look is the fastest way to look dated in six months.
-Use the folder to learn the *expectations* (where the currency counter goes, how
-big the shop button is, what a thumbnail needs to promise) and then build a look
-that is your own.
+These are thumbnails and icons, not gameplay captures. For how something moves or
+feels, use [x-refs](../x-refs/). For interfaces, use [ui-styles](../ui-styles/).
 
 ## Rights
 
-Roblox promotional imagery and game thumbnails, included as references only.
-Takedown requests are honoured; see the
-[rights section](../README.md#rights) in the root README.
+© the creators of each experience. Reference only: do not reuse the art, names or
+logos. Takedown requests are honoured through a repository issue.
