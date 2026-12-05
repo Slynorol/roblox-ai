@@ -1,0 +1,7 @@
+# Adventure games
+
+Real Roblox experiences in this genre. Open a folder for its official icon, thumbnails and what to study.
+
+| Game | Creator | Visits | Link |
+| :--- | :--- | ---: | :--- |
+| [Dead Rails](./dead-rails/) | RCM Games | 6.7B | [Play](https://www.roblox.com/games/116495829188952) |
