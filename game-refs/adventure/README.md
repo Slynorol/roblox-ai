@@ -12,3 +12,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Break In 2](./break-in-2/) | Cracky4 | 1.1B | [Play](https://www.roblox.com/games/13864661000) |
 | [Expedition Antarctica](./expedition-antarctica/) | Playduo Studio | 729.6M | [Play](https://www.roblox.com/games/2693023319) |
 | [Mr.Mix](./mr-mix/) | AirAlarm Games | 478.5M | [Play](https://www.roblox.com/games/18948446518) |
+| [Catch a Monster](./catch-a-monster/) | LDS II | 476.4M | [Play](https://www.roblox.com/games/98664161516921) |
