@@ -30,3 +30,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Dueling Grounds](./dueling-grounds/) | Dueling Grounds | 470.4M | [Play](https://www.roblox.com/games/94217045453265) |
 | [Westbound](./westbound/) | Moondrop Studios | 457.1M | [Play](https://www.roblox.com/games/2474168535) |
 | [The Wild West](./the-wild-west/) | Starboard Studios | 349.1M | [Play](https://www.roblox.com/games/2317712696) |
+| [Huss Valley](./huss-valley/) | Huss Valley Official | 340.3M | [Play](https://www.roblox.com/games/107535308163741) |
