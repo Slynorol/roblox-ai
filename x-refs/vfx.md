@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Timeline tool for sequencing emissions | [@qwinkletee](https://x.com/qwinkletee) | video | 2026-12-03 | [Watch](https://x.com/qwinkletee/status/2128418979509424233) |
 | Remade Sol's RNG aura | [@AusraUmi](https://x.com/AusraUmi) | video | 2026-12-01 | [Watch](https://x.com/AusraUmi/status/2127604162934554674) |
 | Star magic recreation in Studio | [@TJNexus27](https://x.com/TJNexus27) | video | 2026-12-01 | [Watch](https://x.com/TJNexus27/status/2127667642882248965) |
 | Thirty-minute test of new particle features | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-12-01 | [Watch](https://x.com/Kumokoiscool/status/2127848406387180002) |
