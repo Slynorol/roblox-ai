@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Sol's RNG contest aura | [@cloudssradar](https://x.com/cloudssradar) | video | 2026-10-29 | [Watch](https://x.com/cloudssradar/status/2115658967632482585) |
 | Emote VFX made for Forsaken | [@maxmdp_](https://x.com/maxmdp_) | video | 2026-10-25 | [Watch](https://x.com/maxmdp_/status/2114457352090857684) |
 | Personal VFX work | [@fal_xddd](https://x.com/fal_xddd) | video | 2026-10-14 | [Watch](https://x.com/fal_xddd/status/2110372785243693216) |
 | Ground cracks driven by forces | [@qwinkletee](https://x.com/qwinkletee) | video | 2026-10-10 | [Watch](https://x.com/qwinkletee/status/2108934742435651851) |
