@@ -6,3 +6,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | :--- | :--- | ---: | :--- |
 | [Blox Fruits](./blox-fruits/) | Gamer Robot Inc | 65.8B | [Play](https://www.roblox.com/games/2753915549) |
 | [King Legacy](./king-legacy/) | Sea King Games | 4.1B | [Play](https://www.roblox.com/games/4520749081) |
+| [Shindo Life](./shindo-life/) | RELL World | 2.7B | [Play](https://www.roblox.com/games/4616652839) |
