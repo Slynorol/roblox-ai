@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| The Find Everything update trailer | [@FindEverythang](https://x.com/FindEverythang) | video | 2023-07-11 | [Watch](https://x.com/FindEverythang/status/1678788740486139904) |
 | Early access release trailer | [@_vetex](https://x.com/_vetex) | video | 2023-02-23 | [Watch](https://x.com/_vetex/status/1628869860246552576) |
 | DOORS Figure cutscene reworked to suit the monster | [@testobrit](https://x.com/testobrit) | video | 2023-02-04 | [Watch](https://x.com/testobrit/status/1621799455061065728) |
 | PLS DONATE trailer collaboration | [@Shift4D](https://x.com/Shift4D) | video | 2023-01-28 | [Watch](https://x.com/Shift4D/status/1619464103290077185) |
