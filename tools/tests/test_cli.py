@@ -163,3 +163,21 @@ def test_preview_refuses_audio(tmp_path, capsys):
     (tmp_path / "sfx/click/click.mp3").write_bytes(b"ID3")
     assert main(["--root", str(tmp_path), "preview", "sfx/click/click.mp3"]) == 1
     assert "cannot be previewed" in capsys.readouterr().out
+
+def test_random_picks_within_the_filter(library, capsys):
+    assert main(["--root", str(library), "random", "--count", "2", "--kind", "audio", "--seed", "3"]) == 0
+    lines = capsys.readouterr().out.split()
+    assert len(lines) == 2
+    assert all(line.endswith(".mp3") for line in lines)
+
+
+def test_random_is_repeatable_with_a_seed(library, capsys):
+    main(["--root", str(library), "random", "--count", "3", "--seed", "9"])
+    first = capsys.readouterr().out
+    main(["--root", str(library), "random", "--count", "3", "--seed", "9"])
+    assert capsys.readouterr().out == first
+
+
+def test_random_returns_nothing_for_an_empty_filter(library, capsys):
+    assert main(["--root", str(library), "random", "--kind", "video"]) == 1
+    assert capsys.readouterr().out == ""

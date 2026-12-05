@@ -14,6 +14,7 @@ from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, resolv
 from .details import describe
 from .duplicates import find_duplicates
 from .render import render_preview
+from .sample import sample
 from .search import SearchIndex
 from .security import audit
 from .stats import human_size, summarise
@@ -76,6 +77,14 @@ def build_parser() -> argparse.ArgumentParser:
     search.add_argument("--limit", type=int, default=20)
     search.add_argument("--offset", type=int, default=0, help="skip this many ranked results")
     search.add_argument("--json", action="store_true", help="print results as JSON")
+
+    pick = commands.add_parser("random", help="pick references at random, to break out of a rut")
+    pick.add_argument("--count", type=int, default=5, help="how many to pick")
+    pick.add_argument("--collection", default="", choices=["", *COLLECTIONS], metavar="NAME")
+    pick.add_argument("--category", default="", help="only folders containing this text")
+    pick.add_argument("--kind", default="", choices=["", *sorted(set(KINDS.values()))])
+    pick.add_argument("--seed", type=int, help="repeat a draw you liked")
+    pick.add_argument("--json", action="store_true", help="print results as JSON")
     return parser
 
 
@@ -208,6 +217,22 @@ def main(argv: list[str] | None = None) -> int:
         target.write_bytes(data)
         print(f"{note} -> {target} ({human_size(len(data))})")
         return 0
+
+    if args.command == "random":
+        picked = sample(
+            assets,
+            count=args.count,
+            collection=args.collection,
+            category=args.category,
+            kind=args.kind,
+            seed=args.seed,
+        )
+        if args.json:
+            print(json.dumps([asdict(asset) for asset in picked], indent=2))
+        else:
+            for asset in picked:
+                print(asset.path)
+        return 0 if picked else 1
 
     results = SearchIndex(assets).search(
         " ".join(args.query),
