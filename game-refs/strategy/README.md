@@ -13,3 +13,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [SpongeBob Tower Defense](./spongebob-tower-defense/) | Krabby Krew | 694.7M | [Play](https://www.roblox.com/games/123662243100680) |
 | [Tower Heroes](./tower-heroes/) | Pixel-bit Studio | 544.4M | [Play](https://www.roblox.com/games/4646477729) |
 | [Skibi Defense](./skibi-defense/) | Archkos Studios | 494.7M | [Play](https://www.roblox.com/games/14279693118) |
+| [Tower Defense X: BETA](./tower-defense-x-beta/) | Tower Defense X | 440.6M | [Play](https://www.roblox.com/games/9503261072) |
