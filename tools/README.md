@@ -63,18 +63,44 @@ The server only reads files inside the collection folders. It indexes them when 
 
 ## Command line
 
-Run these from inside your clone:
+Run these from inside your clone. `--json` is available on the commands that print a list.
 
 ```bash
 uv run --project tools roblox-refs collections
 uv run --project tools roblox-refs search pet shop
 uv run --project tools roblox-refs search level up --kind audio --limit 5
 uv run --project tools roblox-refs search horror --collection game-refs --json
+uv run --project tools roblox-refs search backpack --explain
+uv run --project tools roblox-refs show ui-styles/103-settings-menu/roblox-button-fx-1.png
+uv run --project tools roblox-refs palette map-refs/japanese-shrine-parking/shrine-gate-close-up.jpg
+uv run --project tools roblox-refs pack dark settings
+uv run --project tools roblox-refs random --collection vfx --count 4 --seed 7
+uv run --project tools roblox-refs stats
+uv run --project tools roblox-refs doctor
 ```
+
+| Command | What it does |
+| :--- | :--- |
+| `collections` | Collections, file counts, and what each is for |
+| `stats` | Size, kind and which collections this checkout did not download |
+| `search` | Ranked paths. `--offset` pages, `--explain` says why a path matched |
+| `show` | Dimensions, frames, bytes and a content hash for one file |
+| `palette` | Dominant colours and their share of the frame |
+| `preview` | A downscaled copy, or a GIF frame strip |
+| `sheet` | A contact sheet of several library paths |
+| `pack` | A short paste for a model that cannot browse |
+| `random` | A sample, repeatable with `--seed` |
+| `duplicates` | Files stored more than once, and the bytes that could be reclaimed |
+| `verify` | Structure: unknown collections, missing READMEs, empty files |
+| `names` | Filenames that break the curation standard |
+| `coverage` | Subject folders with media and no README |
+| `import` | Re-encode one image into a folder, and stub a README |
+| `audit` | Cookie access, webhooks, payloads, disguised media |
+| `doctor` | `verify` and `audit` together |
 
 ## How search works
 
-Search matches words in file and folder names, not what a picture shows. It handles plurals, word beginnings and a few synonyms (`ui`/`gui`, `sfx`/`sound`, `vfx`/`effect`). Files in `previews/` and `game-refs/game-icons/` are named by number or ID, so search those by folder, for example `neon` or `horror`.
+Search matches words in file and folder names, not what a picture shows. It handles plurals, word beginnings and synonyms (`ui`/`gui`/`hud`, `sfx`/`sound`, `inventory`/`backpack`, `map`/`environment`, and others listed in [docs/search.md](../docs/search.md)). Files in `previews/` and `game-refs/game-icons/` are named by number or ID, so search those by folder, for example `neon` or `horror`.
 
 ## Development
 
