@@ -37,3 +37,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Drag Drive Simulator](./drag-drive-simulator/) | ADV Gamers Team | 722.5M | [Play](https://www.roblox.com/games/131378148336503) |
 | [Mansion Tycoon](./mansion-tycoon/) | Capybara's Productions | 675.8M | [Play](https://www.roblox.com/games/12912731475) |
 | [+1 Speed Monkey Escape](./1-speed-monkey-escape/) | 100% ALGO SHOT | 663.8M | [Play](https://www.roblox.com/games/114697347887839) |
+| [Bubble Gum Simulator INFINITY](./bubble-gum-simulator-infinity/) | Rumble Studios | 634.1M | [Play](https://www.roblox.com/games/85896571713843) |
