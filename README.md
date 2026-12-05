@@ -77,9 +77,15 @@ Do not reuse another game's logos or copyrighted artwork.
 
 Reference does not mean free to reuse. The collection mixes Roblox promotional and documentation imagery, original mockups, and other visual inspiration. Build an original result and respect the rights of the creators. If you own a file and want it removed, open an issue and it will be taken down.
 
+## Tools, docs and security
+
+The command line does more than search. `show`, `palette`, `pack`, `random`, `verify`, `audit` and `doctor` are documented in the [tools guide](./tools/README.md). How search ranks, how to read scale, and how to read lighting are in [docs/](./docs/).
+
+This repository does not read cookies, host a browser extension, or send data anywhere. That is checked, not just stated: see [SECURITY.md](./SECURITY.md) and `roblox-refs audit`.
+
 ## Contributing
 
-Contributions should improve **quality and discoverability**, not just increase the number.
+Contributions should improve **quality and discoverability**, not just increase the number. The bar and the commands are in [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 - Add real, readable media files, rather than link files or placeholders.
 - Choose the correct category and use descriptive filenames that explain the subject.
