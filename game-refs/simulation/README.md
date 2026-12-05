@@ -35,3 +35,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Pilot Training Flight Simulator](./pilot-training-flight-simulator/) | Pilot Training Club | 829.7M | [Play](https://www.roblox.com/games/20321167) |
 | [Southwest Florida](./southwest-florida/) | Strigid | 785.9M | [Play](https://www.roblox.com/games/5104202731) |
 | [Drag Drive Simulator](./drag-drive-simulator/) | ADV Gamers Team | 722.5M | [Play](https://www.roblox.com/games/131378148336503) |
+| [Mansion Tycoon](./mansion-tycoon/) | Capybara's Productions | 675.8M | [Play](https://www.roblox.com/games/12912731475) |
