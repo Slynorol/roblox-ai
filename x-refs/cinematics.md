@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Night Shift launch trailer | [@realr0cu](https://x.com/realr0cu) | video | 2025-05-17 | [Watch](https://x.com/realr0cu/status/1923770486674104424) |
 | The Inn, game trailer directed by an anime director | [@TheInnRoblox](https://x.com/TheInnRoblox) | video | 2025-04-09 | [Watch](https://x.com/TheInnRoblox/status/1909996710543421643) |
 | The Find Everything update trailer | [@FindEverythang](https://x.com/FindEverythang) | video | 2023-07-11 | [Watch](https://x.com/FindEverythang/status/1678788740486139904) |
 | Early access release trailer | [@_vetex](https://x.com/_vetex) | video | 2023-02-23 | [Watch](https://x.com/_vetex/status/1628869860246552576) |
