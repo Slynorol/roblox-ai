@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Manual lathe crafting system | [@SlimyDev](https://x.com/SlimyDev) | video | 2026-07-23 | [Watch](https://x.com/SlimyDev/status/2080089635707851142) |
 | Character wings driven by SmartBone | [@W4YK3S](https://x.com/W4YK3S) | video | 2026-07-19 | [Watch](https://x.com/W4YK3S/status/2078833182992990591) |
 | Brick building system | [@SlimyDev](https://x.com/SlimyDev) | video | 2026-07-19 | [Watch](https://x.com/SlimyDev/status/2078956026355732881) |
 | Fully custom car system | [@devxrxs](https://x.com/devxrxs) | video | 2026-07-14 | [Watch](https://x.com/devxrxs/status/2076886368798585286) |
