@@ -111,6 +111,8 @@ def build_parser() -> argparse.ArgumentParser:
     bring.add_argument("--title", default="", help="heading for the folder README, if one is created")
     bring.add_argument("--source-note", default="Inspiration only.", help="attribution line for the README")
 
+    commands.add_parser("doctor", help="run verify and audit, and say whether the checkout is safe to trust")
+
     gaps = commands.add_parser("coverage", help="list subject folders that have media and no README")
     gaps.add_argument("--collection", default="", choices=["", *COLLECTIONS], metavar="NAME")
     gaps.add_argument("--fail", action="store_true", help="exit 1 when any folder is missing a README")
@@ -280,6 +282,19 @@ def main(argv: list[str] | None = None) -> int:
         text = build_pack(root, assets, " ".join(args.query), limit=args.limit)
         print(text, end="")
         return 0 if text and "(none" not in text else 1
+
+    if args.command == "doctor":
+        issues = verify(root, assets)
+        findings = audit(root, assets)
+        print(f"verify: {len(issues)} issues in {len(assets)} files")
+        for issue in issues:
+            print(f"  {issue}")
+        print(f"audit: {len(findings)} findings")
+        for finding in findings:
+            print(f"  {finding}")
+        if not issues and not findings:
+            print("checkout looks sound")
+        return 0 if not issues and not findings else 1
 
     if args.command == "import":
         try:

@@ -194,6 +194,22 @@ def test_pack_prints_the_task_and_a_hit(library, capsys):
     assert "pet-inventory-1.png" in out
 
 
+def test_doctor_passes_a_small_clean_tree(tmp_path, capsys):
+    (tmp_path / "vfx").mkdir()
+    (tmp_path / "vfx/README.md").write_text("effects")
+    (tmp_path / "vfx/spark.png").write_bytes(b"\x89PNG\r\n\x1a\n")
+    assert main(["--root", str(tmp_path), "doctor"]) == 0
+    assert "checkout looks sound" in capsys.readouterr().out
+
+
+def test_doctor_fails_when_audit_finds_something(tmp_path, capsys):
+    (tmp_path / "vfx").mkdir()
+    (tmp_path / "tools").mkdir()
+    (tmp_path / "tools/evil.js").write_text("const c = document.cookie\n")  # refs-audit: allow
+    assert main(["--root", str(tmp_path), "doctor"]) == 1
+    assert "cookie-access" in capsys.readouterr().out
+
+
 def test_import_reencodes_into_the_library(tmp_path, capsys):
     from PIL import Image
 
