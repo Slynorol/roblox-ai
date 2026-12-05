@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Stylised boat effects | [@DKEaterrr](https://x.com/DKEaterrr) | video | 2026-07-11 | [Watch](https://x.com/DKEaterrr/status/2076036353993650342) |
 | VFX style practice | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-06-28 | [Watch](https://x.com/Kumokoiscool/status/2071078663999602864) |
 | Viewport and front-end scripted effect practice | [@northeasttprod](https://x.com/northeasttprod) | video | 2026-06-28 | [Watch](https://x.com/northeasttprod/status/2071097633016316070) |
 | Rain system study | [@plscommissionme](https://x.com/plscommissionme) | video | 2026-06-11 | [Watch](https://x.com/plscommissionme/status/2065151310882549910) |
