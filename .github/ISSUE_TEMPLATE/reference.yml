@@ -1,0 +1,51 @@
+name: Reference
+description: Propose a reference, or ask for one the library does not have
+title: "Reference: "
+labels: ["reference"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this?
+      options:
+        - A reference I can add
+        - A reference the library is missing
+        - A file that should be removed
+    validations:
+      required: true
+  - type: dropdown
+    id: discipline
+    attributes:
+      label: Discipline
+      options:
+        - UI
+        - VFX
+        - Map
+        - 3D model
+        - Animation
+        - Thumbnail or logo
+        - Sound
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: teaches
+    attributes:
+      label: What does it teach?
+      description: One sentence. "Cool map" is not enough.
+      placeholder: A single warm accent against a blue field, readable from across a parking lot.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Creator handle and a link. Say "inspiration only" unless you have checked a licence.
+      placeholder: "@someone — https://x.com/someone — inspiration only"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Do not paste cookies, tokens, or a request to scrape a login-gated post.
