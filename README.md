@@ -1,9 +1,9 @@
 <div align="center">
 
   <p>
-    <img src="https://raw.githubusercontent.com/isaiahagi/roblox-ai/main/roblox.png" alt="Roblox" width="56" height="56" />
+    <img src="./roblox.png" alt="Roblox" width="56" height="56" />
     &nbsp;&nbsp;
-    <img src="https://raw.githubusercontent.com/isaiahagi/roblox-ai/main/claude.png" alt="Claude" width="56" height="56" />
+    <img src="./claude.png" alt="Claude" width="56" height="56" />
   </p>
 
   <h1>roblox-ai</h1>
