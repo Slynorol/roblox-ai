@@ -18,3 +18,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [A desrt](./a-desrt/) | DarkCodes studio | 304.3M | [Play](https://www.roblox.com/games/107467295209358) |
 | [Unseen Liminality](./unseen-liminality/) | The Unseen Zone | 117.2M | [Play](https://www.roblox.com/games/82797688803922) |
 | [Drill to Earth’s Core](./drill-to-earths-core/) | Game Name. | 105.7M | [Play](https://www.roblox.com/games/101906032112547) |
+| [PINKIE PROMISE](./pinkie-promise/) | Party Cannon Studios | 60.8M | [Play](https://www.roblox.com/games/75815532269840) |
