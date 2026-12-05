@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Underwater facility build | [@rblx_valid](https://x.com/rblx_valid) | image | 2026-11-26 | [Watch](https://x.com/rblx_valid/status/2126032296067383664) |
 | Before and after of light attenuation | [@conwaytaylor2](https://x.com/conwaytaylor2) | image | 2026-11-18 | [Watch](https://x.com/conwaytaylor2/status/2122973609983385898) |
 | Building and texturing work in progress | [@sirnoobingtonnn](https://x.com/sirnoobingtonnn) | image | 2026-11-16 | [Watch](https://x.com/sirnoobingtonnn/status/2122217061506302454) |
 | Work-in-progress map screenshots | [@sirnoobingtonnn](https://x.com/sirnoobingtonnn) | image | 2026-11-02 | [Watch](https://x.com/sirnoobingtonnn/status/2117118857517089186) |
