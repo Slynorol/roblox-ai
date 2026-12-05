@@ -5,6 +5,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
 | VFX style practice | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-06-28 | [Watch](https://x.com/Kumokoiscool/status/2071078663999602864) |
+| Viewport and front-end scripted effect practice | [@northeasttprod](https://x.com/northeasttprod) | video | 2026-06-28 | [Watch](https://x.com/northeasttprod/status/2071097633016316070) |
 | Rain system study | [@plscommissionme](https://x.com/plscommissionme) | video | 2026-06-11 | [Watch](https://x.com/plscommissionme/status/2065151310882549910) |
 | Sakura themed skins and VFX for a seasonal event | [@MontiCats](https://x.com/MontiCats) | video | 2026-06-01 | [Watch](https://x.com/MontiCats/status/2061484087710257168) |
 | Attack effect collaboration | [@x5RtL8e9Ih5Ppwn](https://x.com/x5RtL8e9Ih5Ppwn) | video | 2026-05-22 | [Watch](https://x.com/x5RtL8e9Ih5Ppwn/status/2057962155350360135) |
