@@ -4,5 +4,6 @@ Ability, weapon and interface sound. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Kurohitsugi ability with scripting and sound credits | [@3Kazo__](https://x.com/3Kazo__) | video | 2025-11-25 | [Watch](https://x.com/3Kazo__/status/1993108433554620440) |
 | Emote with animation and effects, sound by @ollymyster | [@egornomika77](https://x.com/egornomika77) | video | 2025-11-18 | [Watch](https://x.com/egornomika77/status/1990795936252244313) |
 | Death dragon ability with animation and sound credits | [@primevoxel](https://x.com/primevoxel) | video | 2024-03-10 | [Watch](https://x.com/primevoxel/status/1766673198853280055) |
