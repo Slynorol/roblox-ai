@@ -17,3 +17,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Conquer The World WW2](./conquer-the-world-ww2/) | Marian_Dev | 338.9M | [Play](https://www.roblox.com/games/14422394494) |
 | [Sorcerer Tower Defense](./sorcerer-tower-defense/) | Peanut Butter Entertainment | 213.7M | [Play](https://www.roblox.com/games/17720162456) |
 | [Cameraman Tower Defense](./cameraman-tower-defense/) | Aligators Games | 186.0M | [Play](https://www.roblox.com/games/132929771812494) |
+| [Anime Crusaders X](./anime-crusaders-x/) | 32x | 180.1M | [Play](https://www.roblox.com/games/107573139811370) |
