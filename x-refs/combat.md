@@ -4,6 +4,7 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Scissor blades weapon animation set for Combat Warriors | [@egoriqk](https://x.com/egoriqk) | video | 2024-12-24 | [Watch](https://x.com/egoriqk/status/1871609039622492648) |
 | Parkour mechanics set | [@MarmDevRBX](https://x.com/MarmDevRBX) | video | 2024-10-31 | [Watch](https://x.com/MarmDevRBX/status/1851870713558266099) |
 | Fight scene with animation, VFX and impact frames | [@merciilace](https://x.com/merciilace) | video | 2024-10-28 | [Watch](https://x.com/merciilace/status/1850911654709477591) |
 | Tanjiro moveset with VFX and scripting | [@Ahmedvfx_](https://x.com/Ahmedvfx_) | video | 2024-06-23 | [Watch](https://x.com/Ahmedvfx_/status/1804717548048425198) |
