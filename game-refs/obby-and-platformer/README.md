@@ -12,3 +12,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [DONT SPLASH](./dont-splash/) | Bacon Theory | 398.3M | [Play](https://www.roblox.com/games/119958473240233) |
 | [Dash World](./dash-world/) | Tarylem | 225.9M | [Play](https://www.roblox.com/games/80607040330429) |
 | [Would You Rather: Teamwork Outfit Tower](./would-you-rather-teamwork-outfit-tower/) | Cold Obbys | 193.3M | [Play](https://www.roblox.com/games/72763503064951) |
+| [Wax ASMR Tower](./wax-asmr-tower/) | solarstone314 | 152.2M | [Play](https://www.roblox.com/games/107894105055312) |
