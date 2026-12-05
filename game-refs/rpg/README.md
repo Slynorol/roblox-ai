@@ -15,3 +15,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Attack on Titan Revolution](./attack-on-titan-revolution/) | AoTR (PI) | 1.3B | [Play](https://www.roblox.com/games/13379208636) |
 | [The Forge](./the-forge/) | The Forge Community | 1.1B | [Play](https://www.roblox.com/games/76558904092080) |
 | [A Universal Time](./a-universal-time/) | Universe Time Studio | 1.0B | [Play](https://www.roblox.com/games/5130598377) |
+| [Loomian Legacy](./loomian-legacy/) | Llama Train Studio | 914.2M | [Play](https://www.roblox.com/games/306964494) |
