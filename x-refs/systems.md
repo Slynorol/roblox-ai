@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Third-person controller with procedural legs | [@PoptartNoahh](https://x.com/PoptartNoahh) | video | 2026-10-13 | [Watch](https://x.com/PoptartNoahh/status/2109988843747148090) |
 | NPC dialogue and cozy-game systems | [@derpitect](https://x.com/derpitect) | video | 2026-10-06 | [Watch](https://x.com/derpitect/status/2107287986404475006) |
 | Destruction system | [@VantaSystems](https://x.com/VantaSystems) | video | 2026-09-21 | [Watch](https://x.com/VantaSystems/status/2102141199196856529) |
 | Custom instance type experiment | [@tabby0x](https://x.com/tabby0x) | video | 2026-09-20 | [Watch](https://x.com/tabby0x/status/2101551250256896379) |
