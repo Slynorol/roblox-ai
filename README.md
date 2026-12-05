@@ -96,7 +96,7 @@ uv run --project tools roblox-refs fetch --category vfx  # one category</code></
 | [`game-refs/`](./game-refs/) | Official icons and thumbnails of real games | 761 |
 | [`ui-styles/`](./ui-styles/) | Shops, inventories, rewards and HUDs | 82 |
 | [`visual-refs/`](./visual-refs/) | Stud and sports HUDs, icons, motion clips | 370 |
-| [`thumbnails/`](./thumbnails/) | Game cover composition | 8 |
+| [`thumbnails/`](./thumbnails/) | Game cover composition | 28 |
 | [`logos/`](./logos/) | Game icon composition | 8 |
 | [`map-refs/`](./map-refs/) | Environment and lighting studies | 2 |
 | [`motion-references/`](./motion-references/) | Animation and camera frames from Roblox's docs | 172 |

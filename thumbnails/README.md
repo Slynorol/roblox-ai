@@ -7,7 +7,16 @@ composition rules, not for volume.
 ## What is here
 
 The root of the folder holds a
-handful of well-known Roblox thumbnails used as composition examples.
+handful of well-known Roblox thumbnails used as composition examples, plus a set
+of unattributed covers named by style:
+
+| Prefix | What to study |
+| :--- | :--- |
+| `shooter-` | Single hero or squad, painted and rendered lighting |
+| `soccer-` | Mystery silhouette and rarity-number hooks |
+| `transform-` | Before and after progression |
+| `ragdoll-` | One readable impact on a flat, bright backdrop |
+| `speed-` | Motion trail and `+1` counter hook |
 
 ## What a thumbnail has to do
 
@@ -40,6 +49,6 @@ Everything else is support.
 
 ## Rights
 
-The named thumbnails belong to their respective games and are included as
+The thumbnails belong to their respective games and creators and are included as
 composition references only. Do not reuse them in your own marketing. See the
 [rights section](../README.md#rights) in the root README.
