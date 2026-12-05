@@ -23,3 +23,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Street Soccer Pro](./street-soccer-pro/) | Unnamed Football Prod | 68.9M | [Play](https://www.roblox.com/games/119242658671952) |
 | [CRAZY 8 Ball](./crazy-8-ball/) | Lucky 8 | 41.0M | [Play](https://www.roblox.com/games/107430170196919) |
 | [Slap Volleyball](./slap-volleyball/) | Slap Volleyball! | 40.7M | [Play](https://www.roblox.com/games/129047269843989) |
+| [Basketball Duels](./basketball-duels/) | The Roblox Basketball Association. | 33.3M | [Play](https://www.roblox.com/games/134954408729617) |
