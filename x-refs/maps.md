@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| The extended lighting range in use | [@Fluorlite](https://x.com/Fluorlite) | video | 2025-09-25 | [Watch](https://x.com/Fluorlite/status/1971008046139871564) |
 | Cliffside showcase experience from a Jailbreak developer | [@asimo3089](https://x.com/asimo3089) | image | 2025-08-15 | [Watch](https://x.com/asimo3089/status/1956466476199919747) |
 | Rain and greenery showcase | [@Zesti03](https://x.com/Zesti03) | video | 2025-03-03 | [Watch](https://x.com/Zesti03/status/1896536171435692380) |
 | Recreation of a Murder Mystery 2 map | [@CyrphexRBLX](https://x.com/CyrphexRBLX) | image | 2025-02-20 | [Watch](https://x.com/CyrphexRBLX/status/1892665665439318155) |
