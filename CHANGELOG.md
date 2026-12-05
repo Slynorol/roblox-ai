@@ -5,6 +5,8 @@ listed individually; their folder README is the record.
 
 ## Unreleased
 
+Released as tools 0.2.0.
+
 ### Search and inspection
 
 - `search` pages with `--offset` and explains a hit with `--explain`.
@@ -27,6 +29,9 @@ listed individually; their folder README is the record.
 - `audit` fails on cookie access, browser storage, webhooks, dynamic evaluation,
   shell-outs, download-and-execute one-liners, embedded payloads, unexpected
   extensions, and media whose header does not match its extension.
+- `import` re-encodes one image into a collection folder and stubs a README.
+- `doctor` runs `verify` and `audit` together.
+- `palette_reference` is an MCP tool, next to describe, sample and paged search.
 
 ### Agents
 
