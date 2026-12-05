@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Environment work for The Games | [@Fluorlite](https://x.com/Fluorlite) | image | 2024-08-08 | [Watch](https://x.com/Fluorlite/status/1821605341039358100) |
 | Chapel build walkthrough with a character | [@_3Leon](https://x.com/_3Leon) | video | 2024-08-06 | [Watch](https://x.com/_3Leon/status/1820867445910909417) |
 | Racing map blocked out in about six hours | [@conecat64](https://x.com/conecat64) | video | 2024-07-01 | [Watch](https://x.com/conecat64/status/1807885172760891723) |
 | Scene preview ahead of a map reveal | [@_3Leon](https://x.com/_3Leon) | video | 2024-06-18 | [Watch](https://x.com/_3Leon/status/1803067750748667953) |
