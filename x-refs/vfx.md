@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Attack effect collaboration | [@x5RtL8e9Ih5Ppwn](https://x.com/x5RtL8e9Ih5Ppwn) | video | 2026-05-22 | [Watch](https://x.com/x5RtL8e9Ih5Ppwn/status/2057962155350360135) |
 | Cosmic transformation for a battlegrounds character | [@ILoveMrCool](https://x.com/ILoveMrCool) | video | 2026-05-17 | [Watch](https://x.com/ILoveMrCool/status/2056025883668840819) |
 | Stylised waterfalls | [@icedxmon1](https://x.com/icedxmon1) | video | 2026-04-11 | [Watch](https://x.com/icedxmon1/status/2043001216158851274) |
 | Vampire moveset work in progress | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-04-09 | [Watch](https://x.com/Kumokoiscool/status/2042315676455452784) |
