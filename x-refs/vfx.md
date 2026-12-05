@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Scripted viewport effect | [@northeasttprod](https://x.com/northeasttprod) | video | 2026-08-31 | [Watch](https://x.com/northeasttprod/status/2094267840375521459) |
 | Aura showcase | [@MA_ABU](https://x.com/MA_ABU) | video | 2026-08-28 | [Watch](https://x.com/MA_ABU/status/2093415569542295952) |
 | Attack effect with credited animation | [@screamingcat111](https://x.com/screamingcat111) | video | 2026-07-25 | [Watch](https://x.com/screamingcat111/status/2081058049716875303) |
 | Stylised boat effects | [@DKEaterrr](https://x.com/DKEaterrr) | video | 2026-07-11 | [Watch](https://x.com/DKEaterrr/status/2076036353993650342) |
