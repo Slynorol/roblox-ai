@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Procedural rift effect | [@VisuallyFX](https://x.com/VisuallyFX) | video | 2025-04-16 | [Watch](https://x.com/VisuallyFX/status/1912585296874524987) |
 | Gravity ability VFX for Blox Fruits | [@Felku_](https://x.com/Felku_) | video | 2025-04-12 | [Watch](https://x.com/Felku_/status/1911131590358704474) |
 | Galaxy aura | [@DKEaterrr](https://x.com/DKEaterrr) | video | 2025-03-19 | [Watch](https://x.com/DKEaterrr/status/1902438913794588730) |
 | 3D particle experiment | [@mintseedss](https://x.com/mintseedss) | video | 2024-11-30 | [Watch](https://x.com/mintseedss/status/1862794578190823589) |
