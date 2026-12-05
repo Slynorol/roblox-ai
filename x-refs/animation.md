@@ -4,6 +4,7 @@ Character motion, rigs and animation workflow. Links to posts by their creators 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Character animation practice clip | [@CVswhndja](https://x.com/CVswhndja) | video | 2024-12-27 | [Watch](https://x.com/CVswhndja/status/1872626847097475325) |
 | Spider-Verse styled animation with stepped timing | [@Shapelybox](https://x.com/Shapelybox) | video | 2024-10-04 | [Watch](https://x.com/Shapelybox/status/1842281073012539764) |
 | Studio-themed animation short inspired by @ReshAnims | [@TheRankingNoob](https://x.com/TheRankingNoob) | video | 2024-07-11 | [Watch](https://x.com/TheRankingNoob/status/1811487258861597029) |
 | Character moveset with VFX, model and animation credits | [@polyrarisu](https://x.com/polyrarisu) | video | 2023-04-06 | [Watch](https://x.com/polyrarisu/status/1644039178076954626) |
