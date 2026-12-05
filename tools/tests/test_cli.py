@@ -171,6 +171,13 @@ def test_preview_refuses_audio(tmp_path, capsys):
     assert main(["--root", str(tmp_path), "preview", "sfx/click/click.mp3"]) == 1
     assert "cannot be previewed" in capsys.readouterr().out
 
+def test_pack_prints_the_task_and_a_hit(library, capsys):
+    assert main(["--root", str(library), "pack", "pet", "inventory"]) == 0
+    out = capsys.readouterr().out
+    assert out.startswith("TASK\npet inventory\n")
+    assert "pet-inventory-1.png" in out
+
+
 def test_names_reports_a_bad_filename(tmp_path, capsys):
     (tmp_path / "vfx").mkdir()
     (tmp_path / "vfx/Bad Name.png").write_bytes(b"x")

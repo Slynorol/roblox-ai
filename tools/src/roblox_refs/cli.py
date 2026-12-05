@@ -14,6 +14,7 @@ from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, resolv
 from .details import describe
 from .duplicates import find_duplicates
 from .names import check_names
+from .pack import build_pack
 from .palette import extract_library
 from .render import render_preview
 from .sample import sample
@@ -88,6 +89,10 @@ def build_parser() -> argparse.ArgumentParser:
     pick.add_argument("--kind", default="", choices=["", *sorted(set(KINDS.values()))])
     pick.add_argument("--seed", type=int, help="repeat a draw you liked")
     pick.add_argument("--json", action="store_true", help="print results as JSON")
+
+    pack = commands.add_parser("pack", help="write a short context pack for a model that cannot browse")
+    pack.add_argument("query", nargs="+", help="what the model is about to build")
+    pack.add_argument("--limit", type=int, default=4)
 
     names = commands.add_parser("names", help="list filenames that break the curation standard")
     names.add_argument("--prefix", default="", help="only check paths starting with this")
@@ -230,6 +235,11 @@ def main(argv: list[str] | None = None) -> int:
         target.write_bytes(data)
         print(f"{note} -> {target} ({human_size(len(data))})")
         return 0
+
+    if args.command == "pack":
+        text = build_pack(root, assets, " ".join(args.query), limit=args.limit)
+        print(text, end="")
+        return 0 if text and "(none" not in text else 1
 
     if args.command == "names":
         issues = check_names(assets, prefix=args.prefix)
