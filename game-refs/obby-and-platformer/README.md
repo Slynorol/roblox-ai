@@ -15,3 +15,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Wax ASMR Tower](./wax-asmr-tower/) | solarstone314 | 152.2M | [Play](https://www.roblox.com/games/107894105055312) |
 | [Obby But You're on a Scooter](./obby-but-youre-on-a-scooter/) | BINARY TECH | 147.6M | [Play](https://www.roblox.com/games/122606989565107) |
 | [Spiral Difficulty Chart Obby](./spiral-difficulty-chart-obby/) | Jindijim | 103.5M | [Play](https://www.roblox.com/games/123847390309161) |
+| [DONT SWIM](./dont-swim/) | and escape with friends | 53.0M | [Play](https://www.roblox.com/games/79468627835394) |
