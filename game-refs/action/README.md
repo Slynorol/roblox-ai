@@ -31,3 +31,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Westbound](./westbound/) | Moondrop Studios | 457.1M | [Play](https://www.roblox.com/games/2474168535) |
 | [The Wild West](./the-wild-west/) | Starboard Studios | 349.1M | [Play](https://www.roblox.com/games/2317712696) |
 | [Huss Valley](./huss-valley/) | Huss Valley Official | 340.3M | [Play](https://www.roblox.com/games/107535308163741) |
+| [Half Punch](./half-punch/) | The Big G Studio | 51.7M | [Play](https://www.roblox.com/games/73547227876007) |
