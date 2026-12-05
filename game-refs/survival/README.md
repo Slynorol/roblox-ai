@@ -22,3 +22,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Pressure](./pressure/) | Urbanshade: Hadal Division | 496.9M | [Play](https://www.roblox.com/games/12411473842) |
 | [100 Days at Sea](./100-days-at-sea/) | Stranded Devs | 468.3M | [Play](https://www.roblox.com/games/70411440483149) |
 | [Lethal Ape Experience](./lethal-ape-experience/) | Breet Studios | 220.7M | [Play](https://www.roblox.com/games/117713779364528) |
+| [Survive Your Ideas](./survive-your-ideas/) | Survive Your Ideas | 212.1M | [Play](https://www.roblox.com/games/77900175935766) |
