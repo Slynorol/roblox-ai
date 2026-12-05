@@ -4,6 +4,7 @@ GFX, game covers and icon art. Links to posts by their creators on X, newest fir
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Arsenal seasonal thumbnail | [@JAAZIAR_](https://x.com/JAAZIAR_) | image | 2021-07-07 | [Watch](https://x.com/JAAZIAR_/status/1412592750524997632) |
 | Jailbreak scene render | [@ItalimpexFX](https://x.com/ItalimpexFX) | image | 2021-06-22 | [Watch](https://x.com/ItalimpexFX/status/1407401362997006345) |
 | Realistic style GFX | [@nabisnotfunny](https://x.com/nabisnotfunny) | image | 2021-03-25 | [Watch](https://x.com/nabisnotfunny/status/1375083973274071043) |
 | Arsenal collaboration renders | [@EmirpERIF94](https://x.com/EmirpERIF94) | image | 2021-03-16 | [Watch](https://x.com/EmirpERIF94/status/1371863467930570756) |
