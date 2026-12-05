@@ -44,3 +44,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Plane Crazy](./plane-crazy/) | Plane Crazy Developers | 518.3M | [Play](https://www.roblox.com/games/166986752) |
 | [Break and Steal an Egg](./break-and-steal-an-egg/) | ILGames x Eggs | 517.5M | [Play](https://www.roblox.com/games/114326934417838) |
 | [Sell Lemons](./sell-lemons/) | BloxByte Games | 507.9M | [Play](https://www.roblox.com/games/79268393072444) |
+| [Restaurant Tycoon 3](./restaurant-tycoon-3/) | Ultraw | 400.2M | [Play](https://www.roblox.com/games/119048529960596) |
