@@ -5,3 +5,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | Game | Creator | Visits | Link |
 | :--- | :--- | ---: | :--- |
 | [Tower of Hell](./tower-of-hell/) | YXceptional Studios | 29.6B | [Play](https://www.roblox.com/games/1962086868) |
+| [BARRY'S PRISON RUN](./barrys-prison-run/) | PlatinumFalls | 4.8B | [Play](https://www.roblox.com/games/8712817601) |
