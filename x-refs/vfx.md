@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Water surf attack, rig and effects by one creator | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2025-08-14 | [Watch](https://x.com/Kumokoiscool/status/1955956504374251616) |
 | Procedural rift effect | [@VisuallyFX](https://x.com/VisuallyFX) | video | 2025-04-16 | [Watch](https://x.com/VisuallyFX/status/1912585296874524987) |
 | Gravity ability VFX for Blox Fruits | [@Felku_](https://x.com/Felku_) | video | 2025-04-12 | [Watch](https://x.com/Felku_/status/1911131590358704474) |
 | Galaxy aura | [@DKEaterrr](https://x.com/DKEaterrr) | video | 2025-03-19 | [Watch](https://x.com/DKEaterrr/status/1902438913794588730) |
