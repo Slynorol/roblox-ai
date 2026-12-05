@@ -6,3 +6,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | :--- | :--- | ---: | :--- |
 | [Dead Rails](./dead-rails/) | RCM Games | 6.7B | [Play](https://www.roblox.com/games/116495829188952) |
 | [Rainbow Friends](./rainbow-friends/) | Roy & Charcle | 5.2B | [Play](https://www.roblox.com/games/7991339063) |
+| [Break In](./break-in/) | Cracky4 | 3.0B | [Play](https://www.roblox.com/games/3851622790) |
