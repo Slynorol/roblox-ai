@@ -10,3 +10,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [a dusty trip](./a-dusty-trip/) | Jandel's Road Trip | 2.7B | [Play](https://www.roblox.com/games/16389395869) |
 | [Secret Staycation](./secret-staycation/) | ひみつのおるすばん：Secret Staycation | 1.2B | [Play](https://www.roblox.com/games/15240723287) |
 | [Break In 2](./break-in-2/) | Cracky4 | 1.1B | [Play](https://www.roblox.com/games/13864661000) |
+| [Expedition Antarctica](./expedition-antarctica/) | Playduo Studio | 729.6M | [Play](https://www.roblox.com/games/2693023319) |
