@@ -13,6 +13,7 @@ from PIL import UnidentifiedImageError
 from .catalog import COLLECTIONS, describe_collections, find_root, resolve_asset, scan
 from .details import describe
 from .render import render_preview
+from .sample import sample
 from .search import SearchIndex
 from .stats import human_size, summarise
 
@@ -95,6 +96,35 @@ def create_server(root: Path) -> MCPServer:
             limit=min(max(limit, 1), MAX_RESULTS),
         )
         return [{"path": r.asset.path, "kind": r.asset.kind} for r in results]
+
+    @server.tool()
+    def sample_references(
+        count: int = 5,
+        collection: str = "",
+        category: str = "",
+        kind: Literal["", "image", "animation", "video", "audio"] = "",
+        seed: int = -1,
+    ) -> list[dict]:
+        """Pick references at random, to see a direction you would not have searched for.
+
+        Args:
+            count: How many to return, up to 20.
+            collection: Only this collection. See list_collections.
+            category: Only folders containing this text.
+            kind: Only this type of file.
+            seed: Repeat a draw. Omit it (or pass -1) for a fresh one.
+        """
+        if collection and collection not in COLLECTIONS:
+            raise ToolError(f"unknown collection {collection!r}; use one of {list(COLLECTIONS)}")
+        picked = sample(
+            assets,
+            count=min(max(count, 1), 20),
+            collection=collection,
+            category=category,
+            kind=kind,
+            seed=None if seed < 0 else seed,
+        )
+        return [{"path": asset.path, "kind": asset.kind} for asset in picked]
 
     @server.tool()
     def describe_reference(path: str) -> dict:

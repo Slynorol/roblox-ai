@@ -57,6 +57,7 @@ def test_exposes_the_three_tools(media):
         "list_collections",
         "library_stats",
         "search_references",
+        "sample_references",
         "describe_reference",
         "view_references",
     ]
@@ -88,6 +89,19 @@ def test_search_returns_paths(media):
 def test_search_clamps_the_limit(media):
     result = call(media, "search_references", {"limit": -5})
     assert len(result.structured_content["result"]) == 1
+
+
+def test_sample_references_is_repeatable(media):
+    first = call(media, "sample_references", {"count": 3, "seed": 4})
+    second = call(media, "sample_references", {"count": 3, "seed": 4})
+    assert first.structured_content["result"] == second.structured_content["result"]
+    assert len(first.structured_content["result"]) == 3
+
+
+def test_sample_references_rejects_an_unknown_collection(media):
+    result = call(media, "sample_references", {"collection": "nope"})
+    assert result.is_error
+    assert "unknown collection" in text(result)
 
 
 def test_search_rejects_an_unknown_collection(media):
