@@ -71,6 +71,11 @@ def test_unexpected_extension_is_reported(tmp_path):
     assert findings[0].check == "unexpected-file"
 
 
+def test_only_the_root_licence_may_lack_an_extension(tmp_path):
+    findings = unexpected_suffixes(tmp_path, ["LICENSE", "tools/LICENSE"])
+    assert [finding.path for finding in findings] == ["tools/LICENSE"]
+
+
 def test_dotfiles_are_ignored(tmp_path):
     write(tmp_path, ".envrc", "export A=1")
     assert unexpected_suffixes(tmp_path, [".envrc"]) == []

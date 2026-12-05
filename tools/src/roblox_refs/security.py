@@ -170,7 +170,7 @@ def unexpected_suffixes(root: Path, files: Iterable[str] | None = None) -> list[
     findings = []
     for name in files:
         path = Path(name)
-        if path.name.startswith("."):
+        if path.name.startswith(".") or name == "LICENSE":
             continue
         suffix = path.suffix.lower()
         if suffix in ALLOWED_SUFFIXES:
