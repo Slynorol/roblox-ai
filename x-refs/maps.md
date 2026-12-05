@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Switchable lighting environments | [@ArtBlox_406](https://x.com/ArtBlox_406) | video | 2022-09-02 | [Watch](https://x.com/ArtBlox_406/status/1565744382074052609) |
 | Showcase revisited with new additions | [@Fluorlite](https://x.com/Fluorlite) | video | 2022-03-16 | [Watch](https://x.com/Fluorlite/status/1503990682935083013) |
 | Realistic environment scene work | [@ArtBlox_406](https://x.com/ArtBlox_406) | image | 2021-10-23 | [Watch](https://x.com/ArtBlox_406/status/1451985533324955655) |
 | Realistic lighting attempt | [@mewiry_](https://x.com/mewiry_) | image | 2021-04-03 | [Watch](https://x.com/mewiry_/status/1378317018105966593) |
