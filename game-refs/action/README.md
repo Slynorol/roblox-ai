@@ -24,3 +24,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Combat Warriors](./combat-warriors/) | PlayCombatWarriors | 1.5B | [Play](https://www.roblox.com/games/4282985734) |
 | [ABA](./aba/) | Dogs Studios: South | 1.4B | [Play](https://www.roblox.com/games/1458767429) |
 | [BlockSpin](./blockspin/) | Cinnamon Go! | 1.4B | [Play](https://www.roblox.com/games/104715542330896) |
+| [Blackhawk Rescue Mission 5](./blackhawk-rescue-mission-5/) | PLATINUM FIVE | 674.1M | [Play](https://www.roblox.com/games/2916899287) |
