@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| VFX practice with credited model and sound | [@ennbrre](https://x.com/ennbrre) | video | 2026-01-18 | [Watch](https://x.com/ennbrre/status/2012806200966910077) |
 | Lightning strike skill built on a custom lightning module | [@eternalanthem_](https://x.com/eternalanthem_) | video | 2025-12-31 | [Watch](https://x.com/eternalanthem_/status/2006174277385548029) |
 | Quick tutorial on negative highlight frames | [@bladeofsaints](https://x.com/bladeofsaints) | video | 2025-11-20 | [Watch](https://x.com/bladeofsaints/status/1991345612458234116) |
 | Anime battlegrounds attack with animation and VFX | [@x5RtL8e9Ih5Ppwn](https://x.com/x5RtL8e9Ih5Ppwn) | video | 2025-11-20 | [Watch](https://x.com/x5RtL8e9Ih5Ppwn/status/1991573519231221938) |
