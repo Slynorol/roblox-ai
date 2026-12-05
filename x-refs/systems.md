@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Fully custom car system | [@devxrxs](https://x.com/devxrxs) | video | 2026-07-14 | [Watch](https://x.com/devxrxs/status/2076886368798585286) |
 | Soft-body style character and performance notes | [@MrChickenRocket](https://x.com/MrChickenRocket) | video | 2026-07-13 | [Watch](https://x.com/MrChickenRocket/status/2076559535066779814) |
 | Physics-driven mechanic | [@hoob3D](https://x.com/hoob3D) | video | 2026-07-11 | [Watch](https://x.com/hoob3D/status/2076016230876811586) |
 | Official: Server Authority availability | [@Roblox](https://x.com/Roblox) | video | 2026-07-09 | [Watch](https://x.com/Roblox/status/2075267517111582783) |
