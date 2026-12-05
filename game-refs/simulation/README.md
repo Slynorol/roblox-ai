@@ -58,3 +58,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Criminal Simulator](./criminal-simulator/) | Pigged Out Studios | 53.2M | [Play](https://www.roblox.com/games/83048653078891) |
 | [Clean The Ballpit](./clean-the-ballpit/) | Mutrix Games | 40.5M | [Play](https://www.roblox.com/games/126221718321318) |
 | [Steal an Anime Pack](./steal-an-anime-pack/) | Anime Tuff Games | 35.2M | [Play](https://www.roblox.com/games/133151378618377) |
+| [Snipe For Animals](./snipe-for-animals/) | Marde Studios | 29.8M | [Play](https://www.roblox.com/games/134649509355224) |
