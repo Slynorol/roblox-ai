@@ -10,3 +10,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [FIFA Super Soccer](./fifa-super-soccer/) | Play! Football | 1.6B | [Play](https://www.roblox.com/games/12177325772) |
 | [Basketball: Zero](./basketball-zero/) | Current. | 1.2B | [Play](https://www.roblox.com/games/130739873848552) |
 | [NFL Universe Football](./nfl-universe-football/) | NFL Universe Football by Voldex | 1.0B | [Play](https://www.roblox.com/games/2338325648) |
+| [TPS: Street Soccer](./tps-street-soccer/) | TAYFUN7 | 797.0M | [Play](https://www.roblox.com/games/335760407) |
