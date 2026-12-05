@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Interface update for a live game | [@vitianvoyage](https://x.com/vitianvoyage) | video | 2026-06-06 | [Watch](https://x.com/vitianvoyage/status/2063320216977736086) |
 | Design-tool style UI editor plugin | [@electrickflare](https://x.com/electrickflare) | video | 2026-05-30 | [Watch](https://x.com/electrickflare/status/2060613950086254740) |
 | Interface redesign in progress | [@FadedB_Fox](https://x.com/FadedB_Fox) | video | 2026-05-18 | [Watch](https://x.com/FadedB_Fox/status/2056426238273540580) |
 | Loading screen | [@kekuzav](https://x.com/kekuzav) | video | 2026-04-19 | [Watch](https://x.com/kekuzav/status/2045934278668882302) |
