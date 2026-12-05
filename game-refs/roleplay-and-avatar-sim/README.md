@@ -19,3 +19,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Emergency Hamburg](./emergency-hamburg/) | Emergency Hamburg | 1.5B | [Play](https://www.roblox.com/games/7711635737) |
 | [Greenville RP](./greenville-rp/) | Greenville, Wisconsin | 1.5B | [Play](https://www.roblox.com/games/891852901) |
 | [NewSmith RP](./newsmith-rp/) | ARKverse office | 817.2M | [Play](https://www.roblox.com/games/16625391970) |
+| [Warrior Cats: Ultimate Edition](./warrior-cats-ultimate-edition/) | WarriorCatsRP | 805.3M | [Play](https://www.roblox.com/games/3663340706) |
