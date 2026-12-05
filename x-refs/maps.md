@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Scene preview ahead of a map reveal | [@_3Leon](https://x.com/_3Leon) | video | 2024-06-18 | [Watch](https://x.com/_3Leon/status/1803067750748667953) |
 | Lighting study | [@addidevv](https://x.com/addidevv) | image | 2024-02-20 | [Watch](https://x.com/addidevv/status/1759857622902296722) |
 | Cliff island environment study | [@_3Leon](https://x.com/_3Leon) | video | 2023-05-07 | [Watch](https://x.com/_3Leon/status/1655211882695782402) |
 | Finished playable map | [@ArtoriasDev](https://x.com/ArtoriasDev) | image | 2023-05-02 | [Watch](https://x.com/ArtoriasDev/status/1653317047999143939) |
