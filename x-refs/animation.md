@@ -4,6 +4,7 @@ Character motion, rigs and animation workflow. Links to posts by their creators 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Replica of the default R15 run, a baseline for your own locomotion | [@FoxyTheIceFox](https://x.com/FoxyTheIceFox) | video | 2026-09-17 | [Watch](https://x.com/FoxyTheIceFox/status/2100468520286912709) |
 | Swordsman animation set that works with any handheld item | [@tomthebighead](https://x.com/tomthebighead) | video | 2026-07-21 | [Watch](https://x.com/tomthebighead/status/2079585267808125019) |
 | Praying emote animation | [@NOR0i_](https://x.com/NOR0i_) | video | 2026-07-17 | [Watch](https://x.com/NOR0i_/status/2078214011770880065) |
 | The old default R15 run, recreated | [@Synween](https://x.com/Synween) | video | 2026-07-10 | [Watch](https://x.com/Synween/status/2075413164418633932) |
