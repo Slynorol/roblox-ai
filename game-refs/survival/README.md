@@ -17,3 +17,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Animal Hospital](./animal-hospital/) | Animal Anomaly | 2.6B | [Play](https://www.roblox.com/games/78515283254292) |
 | [Violence District](./violence-district/) | VIOLENCE DISTRICT | 1.8B | [Play](https://www.roblox.com/games/93978595733734) |
 | [The Mimic](./the-mimic/) | CTStudio | 1.3B | [Play](https://www.roblox.com/games/6243699076) |
+| [Demonology](./demonology/) | Blaqk Magic Blue | 919.0M | [Play](https://www.roblox.com/games/18199615050) |
