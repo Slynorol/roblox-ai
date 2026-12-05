@@ -5,3 +5,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | Game | Creator | Visits | Link |
 | :--- | :--- | ---: | :--- |
 | [Ink Game](./ink-game/) | games i think | 3.4B | [Play](https://www.roblox.com/games/99567941238278) |
+| [Squid Game X](./squid-game-x/) | redifi | 2.4B | [Play](https://www.roblox.com/games/7554888362) |
