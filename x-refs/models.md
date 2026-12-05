@@ -4,6 +4,7 @@ Characters, props, vehicles and modelling workflow. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| 3D replica of a horror character | [@NoelleXD_](https://x.com/NoelleXD_) | gif | 2026-11-05 | [Watch](https://x.com/NoelleXD_/status/2118198151043760501) |
 | Character skin | [@jaidensleeps](https://x.com/jaidensleeps) | video | 2026-10-31 | [Watch](https://x.com/jaidensleeps/status/2116548666802762076) |
 | Hard-surface model made in Plasticity | [@jaidensleeps](https://x.com/jaidensleeps) | image | 2026-10-02 | [Watch](https://x.com/jaidensleeps/status/2105990547638808731) |
 | Knight starting class design | [@_r_Link](https://x.com/_r_Link) | video | 2026-09-04 | [Watch](https://x.com/_r_Link/status/2095774275135250438) |
