@@ -4,6 +4,7 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Pixel-art styled technique combo | [@clozysushi](https://x.com/clozysushi) | video | 2026-11-26 | [Watch](https://x.com/clozysushi/status/2125812469016961527) |
 | Gears of War style movement: roadie run, slide, evade, mantle | [@stringstress](https://x.com/stringstress) | video | 2026-11-23 | [Watch](https://x.com/stringstress/status/2124915393177473267) |
 | Third-person movement test | [@Thelord400005](https://x.com/Thelord400005) | video | 2026-10-28 | [Watch](https://x.com/Thelord400005/status/2115301860181791034) |
 | Improved hit response on characters | [@PoptartNoahh](https://x.com/PoptartNoahh) | video | 2026-10-08 | [Watch](https://x.com/PoptartNoahh/status/2108225565673316555) |
