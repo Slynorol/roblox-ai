@@ -25,3 +25,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [ABA](./aba/) | Dogs Studios: South | 1.4B | [Play](https://www.roblox.com/games/1458767429) |
 | [BlockSpin](./blockspin/) | Cinnamon Go! | 1.4B | [Play](https://www.roblox.com/games/104715542330896) |
 | [Blackhawk Rescue Mission 5](./blackhawk-rescue-mission-5/) | PLATINUM FIVE | 674.1M | [Play](https://www.roblox.com/games/2916899287) |
+| [fight in a school](./fight-in-a-school/) | Fight In A Game | 589.2M | [Play](https://www.roblox.com/games/17698425045) |
