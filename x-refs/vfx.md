@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Necromancer ability set | [@KatsuoDev_](https://x.com/KatsuoDev_) | video | 2025-10-10 | [Watch](https://x.com/KatsuoDev_/status/1976446499996504346) |
 | Mesh and texture practice, all hand made | [@stalvfx](https://x.com/stalvfx) | video | 2025-10-02 | [Watch](https://x.com/stalvfx/status/1973770701711774083) |
 | Animated loot chests | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2025-08-21 | [Watch](https://x.com/Kumokoiscool/status/1958644586093384115) |
 | Water surf attack, rig and effects by one creator | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2025-08-14 | [Watch](https://x.com/Kumokoiscool/status/1955956504374251616) |
