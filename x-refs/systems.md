@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Boss fight with parries, posture breaks and phases | [@SKATERSTUDIOS](https://x.com/SKATERSTUDIOS) | video | 2026-09-14 | [Watch](https://x.com/SKATERSTUDIOS/status/2099321342143222096) |
 | Two players under server authority | [@7suitchi](https://x.com/7suitchi) | video | 2026-09-08 | [Watch](https://x.com/7suitchi/status/2097293927061536953) |
 | Car handling modelled on heavier, weighty driving | [@IdleBrick](https://x.com/IdleBrick) | video | 2026-09-08 | [Watch](https://x.com/IdleBrick/status/2097369374172807587) |
 | Skateboard replay system | [@nooby12310](https://x.com/nooby12310) | video | 2026-08-31 | [Watch](https://x.com/nooby12310/status/2094242726891917475) |
