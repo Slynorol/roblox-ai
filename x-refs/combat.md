@@ -4,4 +4,5 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Traversal ability for crossing terrain | [@RB_Nostalgia](https://x.com/RB_Nostalgia) | video | 2021-10-06 | [Watch](https://x.com/RB_Nostalgia/status/1445866128312438788) |
 | Weapon that is half shield, half gun | [@willowthedumb](https://x.com/willowthedumb) | video | 2020-11-04 | [Watch](https://x.com/willowthedumb/status/1323790323231895560) |
