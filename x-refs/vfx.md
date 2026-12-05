@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Ability VFX for Jujutsu Shenanigans that goes beyond emitters | [@beanie_not](https://x.com/beanie_not) | video | 2026-03-20 | [Watch](https://x.com/beanie_not/status/2035081794781884835) |
 | Effect built in about ninety minutes | [@ItsmoxVFX](https://x.com/ItsmoxVFX) | video | 2026-03-06 | [Watch](https://x.com/ItsmoxVFX/status/2030034344396701891) |
 | Customisable procedural lightning module | [@aquifye_](https://x.com/aquifye_) | video | 2026-02-02 | [Watch](https://x.com/aquifye_/status/2018412453479272739) |
 | VFX practice with credited model and sound | [@ennbrre](https://x.com/ennbrre) | video | 2026-01-18 | [Watch](https://x.com/ennbrre/status/2012806200966910077) |
