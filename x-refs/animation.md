@@ -4,6 +4,7 @@ Character motion, rigs and animation workflow. Links to posts by their creators 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Short close-quarters-battle sequence | [@nocturnaliss](https://x.com/nocturnaliss) | video | 2026-02-02 | [Watch](https://x.com/nocturnaliss/status/2018144004739867012) |
 | Recreation of an @_SrPelo_ animation to compare production quality | [@WitheraldZ](https://x.com/WitheraldZ) | video | 2026-01-30 | [Watch](https://x.com/WitheraldZ/status/2017377745194405953) |
 | Custom tool that shortens the animation upload workflow | [@rblx_tyridge77](https://x.com/rblx_tyridge77) | video | 2026-01-17 | [Watch](https://x.com/rblx_tyridge77/status/2012331230805610804) |
 | Extraction scenario: animation, staging and render | [@hp_rexnet](https://x.com/hp_rexnet) | video | 2026-01-16 | [Watch](https://x.com/hp_rexnet/status/2011959053639962955) |
