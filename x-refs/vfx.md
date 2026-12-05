@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Older ability set based on the character Skirk | [@KatsuoDev_](https://x.com/KatsuoDev_) | video | 2026-03-29 | [Watch](https://x.com/KatsuoDev_/status/2038398075157278758) |
 | Ability VFX for Jujutsu Shenanigans that goes beyond emitters | [@beanie_not](https://x.com/beanie_not) | video | 2026-03-20 | [Watch](https://x.com/beanie_not/status/2035081794781884835) |
 | Effect built in about ninety minutes | [@ItsmoxVFX](https://x.com/ItsmoxVFX) | video | 2026-03-06 | [Watch](https://x.com/ItsmoxVFX/status/2030034344396701891) |
 | Customisable procedural lightning module | [@aquifye_](https://x.com/aquifye_) | video | 2026-02-02 | [Watch](https://x.com/aquifye_/status/2018412453479272739) |
