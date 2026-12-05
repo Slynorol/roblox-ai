@@ -14,6 +14,7 @@ from .catalog import COLLECTIONS, describe_collections, find_root, resolve_asset
 from .details import describe
 from .render import render_preview
 from .search import SearchIndex
+from .stats import human_size, summarise
 
 MAX_RESULTS = 50
 MAX_VIEW = 6
@@ -40,6 +41,32 @@ def create_server(root: Path) -> MCPServer:
     def list_collections() -> list[dict]:
         """List the collections, what each is for, and its folders."""
         return describe_collections(assets)
+
+    @server.tool()
+    def library_stats() -> dict:
+        """Report how much of the library this checkout actually has.
+
+        A sparse checkout reports what was downloaded, not what exists upstream.
+        Use this before assuming a collection is empty.
+        """
+        stats = summarise(assets)
+        return {
+            "files": stats.files,
+            "size": human_size(stats.size),
+            "bytes": stats.size,
+            "kinds": stats.kinds,
+            "collections": [
+                {
+                    "collection": item.collection,
+                    "files": item.files,
+                    "size": human_size(item.size),
+                    "folders": item.folders,
+                    "kinds": item.kinds,
+                }
+                for item in stats.collections
+            ],
+            "not_downloaded": list(stats.empty_collections),
+        }
 
     @server.tool()
     def search_references(

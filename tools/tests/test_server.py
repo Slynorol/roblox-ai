@@ -55,6 +55,7 @@ def test_exposes_the_three_tools(media):
 
     assert [tool.name for tool in asyncio.run(run()).tools] == [
         "list_collections",
+        "library_stats",
         "search_references",
         "describe_reference",
         "view_references",
@@ -67,6 +68,13 @@ def test_list_collections_skips_empty_ones(media):
     assert "logos" not in listed
     assert listed["sfx"]["files"] == 2
     assert listed["sfx"]["folders"] == ["cc0-audio"]
+
+
+def test_library_stats_counts_what_was_downloaded(media):
+    info = json.loads(text(call(media, "library_stats")))
+    assert info["files"] == 13  # fixture files plus the three real images
+    assert info["kinds"]["audio"] == 2
+    assert "roblox-docs" in info["not_downloaded"]
 
 
 def test_search_returns_paths(media):
