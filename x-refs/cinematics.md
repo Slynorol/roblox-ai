@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Fractured Franchise: Rewrite official trailer | [@GatorGamesTeam](https://x.com/GatorGamesTeam) | video | 2026-09-23 | [Watch](https://x.com/GatorGamesTeam/status/2102858040911237630) |
 | Sky Pixel teaser, a 2D game built on Roblox | [@SeizariRH](https://x.com/SeizariRH) | video | 2026-08-23 | [Watch](https://x.com/SeizariRH/status/2091328790115086573) |
 | Gyro cutscene from Steel Ball Run | [@soopomode](https://x.com/soopomode) | video | 2026-08-12 | [Watch](https://x.com/soopomode/status/2087627357322416533) |
 | Cutscene VFX for Anime Expeditions | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-08-10 | [Watch](https://x.com/Kumokoiscool/status/2086837256220778664) |
