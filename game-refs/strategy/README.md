@@ -19,3 +19,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Cameraman Tower Defense](./cameraman-tower-defense/) | Aligators Games | 186.0M | [Play](https://www.roblox.com/games/132929771812494) |
 | [Anime Crusaders X](./anime-crusaders-x/) | 32x | 180.1M | [Play](https://www.roblox.com/games/107573139811370) |
 | [RoWorld](./roworld/) | Torrey Pines | 175.4M | [Play](https://www.roblox.com/games/137151641329864) |
+| [BUCKSHOT](./buckshot/) | crookit | 167.2M | [Play](https://www.roblox.com/games/16154918775) |
