@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Mining system with progressive cracking | [@MountLabs](https://x.com/MountLabs) | video | 2026-09-15 | [Watch](https://x.com/MountLabs/status/2099737253564060083) |
 | Boss fight with parries, posture breaks and phases | [@SKATERSTUDIOS](https://x.com/SKATERSTUDIOS) | video | 2026-09-14 | [Watch](https://x.com/SKATERSTUDIOS/status/2099321342143222096) |
 | Replacement swimming system | [@MountLabs](https://x.com/MountLabs) | video | 2026-09-14 | [Watch](https://x.com/MountLabs/status/2099345226967949810) |
 | Two players under server authority | [@7suitchi](https://x.com/7suitchi) | video | 2026-09-08 | [Watch](https://x.com/7suitchi/status/2097293927061536953) |
