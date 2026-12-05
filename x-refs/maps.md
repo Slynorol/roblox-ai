@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Second uncaptioned environment clip | [@wuusai](https://x.com/wuusai) | video | 2025-10-12 | [Watch](https://x.com/wuusai/status/1977396340226183431) |
 | The extended lighting range in use | [@Fluorlite](https://x.com/Fluorlite) | video | 2025-09-25 | [Watch](https://x.com/Fluorlite/status/1971008046139871564) |
 | Cliffside showcase experience from a Jailbreak developer | [@asimo3089](https://x.com/asimo3089) | image | 2025-08-15 | [Watch](https://x.com/asimo3089/status/1956466476199919747) |
 | Rain and greenery showcase | [@Zesti03](https://x.com/Zesti03) | video | 2025-03-03 | [Watch](https://x.com/Zesti03/status/1896536171435692380) |
