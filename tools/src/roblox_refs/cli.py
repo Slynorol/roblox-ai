@@ -16,6 +16,7 @@ from .coverage import folders_missing_readmes
 from .details import describe
 from .importer import import_image, readme_stub, validate_placement
 from .duplicates import find_duplicates
+from .media import MEDIA_DIR, QUALITIES, fetch_posts, local_media
 from .names import check_names
 from .pack import build_pack
 from .palette import extract_library
@@ -130,6 +131,15 @@ def build_parser() -> argparse.ArgumentParser:
 
     commands.add_parser("records", help="check every game and post record")
 
+    fetch = commands.add_parser(
+        "fetch", help="download the videos and images behind x-refs posts (uses the network)"
+    )
+    fetch.add_argument("--category", default="", help="only this category, e.g. vfx")
+    fetch.add_argument("--handle", default="", help="only this creator")
+    fetch.add_argument("--quality", default="720", choices=list(QUALITIES), help="video height")
+    fetch.add_argument("--limit", type=int, default=0, help="stop after this many posts")
+    fetch.add_argument("--dry-run", action="store_true", help="say what would be fetched")
+
     gaps = commands.add_parser("coverage", help="list subject folders that have media and no README")
     gaps.add_argument("--collection", default="", choices=["", *COLLECTIONS], metavar="NAME")
     gaps.add_argument("--fail", action="store_true", help="exit 1 when any folder is missing a README")
@@ -175,7 +185,28 @@ def main(argv: list[str] | None = None) -> int:
         else:
             for post in found:
                 print(f"{post['category']:<12} @{post['handle']}  {post['note']}\n  {post['url']}")
+                for path in local_media(root, post):
+                    print(f"    {path}")
         return 0 if found else 1
+
+    if args.command == "fetch":
+        everything = load_posts(root)
+        chosen = search_posts(
+            everything,
+            category=args.category,
+            handle=args.handle,
+            limit=args.limit or len(everything),
+        )
+        if args.dry_run or not chosen:
+            print(f"{len(chosen)} posts would be fetched into {MEDIA_DIR}/ at {args.quality}p")
+            return 0 if chosen else 1
+        saved, total, failures = fetch_posts(root, chosen, quality=args.quality)
+        for failure in failures:
+            print(f"failed: {failure}")
+        print(
+            f"{saved} new files, {total / 1e6:.0f} MB, {len(failures)} failures, in {MEDIA_DIR}/"
+        )
+        return 1 if failures else 0
 
     if args.command == "records":
         problems = check_records(root)
