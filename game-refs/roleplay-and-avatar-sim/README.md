@@ -22,3 +22,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Warrior Cats: Ultimate Edition](./warrior-cats-ultimate-edition/) | WarriorCatsRP | 805.3M | [Play](https://www.roblox.com/games/3663340706) |
 | [Wild Horse Islands](./wild-horse-islands/) | Happy Acres | 698.2M | [Play](https://www.roblox.com/games/6989310863) |
 | [Mukbang Game](./mukbang-game/) | sorynn22 | 626.1M | [Play](https://www.roblox.com/games/74188431054457) |
+| [Dubai RP](./dubai-rp/) | GameOver Productions. | 352.9M | [Play](https://www.roblox.com/games/122485613019196) |
