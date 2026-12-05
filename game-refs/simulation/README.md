@@ -12,3 +12,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Build A Boat For Treasure](./build-a-boat-for-treasure/) | Chillz Studios | 5.3B | [Play](https://www.roblox.com/games/537413528) |
 | [Fisch](./fisch/) | Fisching | 5.2B | [Play](https://www.roblox.com/games/16732694052) |
 | [Fish It](./fish-it/) | Fish Atelier | 4.9B | [Play](https://www.roblox.com/games/121864768012064) |
+| [Bee Swarm Simulator](./bee-swarm-simulator/) | Onett | 4.7B | [Play](https://www.roblox.com/games/1537690962) |
