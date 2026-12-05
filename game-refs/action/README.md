@@ -13,3 +13,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Prison Life](./prison-life/) | Aesthetical | 3.1B | [Play](https://www.roblox.com/games/155615604) |
 | [Da Hood](./da-hood/) | Da Hood Entertainment | 3.0B | [Play](https://www.roblox.com/games/2788229376) |
 | [MVSD / Murderers VS Sheriffs Duels](./mvsd-murderers-vs-sheriffs-duels/) | RED21 Games | 2.8B | [Play](https://www.roblox.com/games/12355337193) |
+| [Mad City: Chapter 2](./mad-city-chapter-2/) | Schwifty Studios | 2.6B | [Play](https://www.roblox.com/games/1224212277) |
