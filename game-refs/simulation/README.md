@@ -22,3 +22,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Sol's RNG x Ado](./sols-rng-x-ado/) | Sol's Studio | 2.3B | [Play](https://www.roblox.com/games/15532962292) |
 | [Muscle Legends](./muscle-legends/) | Muscle Legends Studio | 2.3B | [Play](https://www.roblox.com/games/3623096087) |
 | [Legends Of Speed](./legends-of-speed/) | Muscle Legends Studio | 1.9B | [Play](https://www.roblox.com/games/3101667897) |
+| [Brainrot Evolution](./brainrot-evolution/) | Brainrot Evolution | 1.9B | [Play](https://www.roblox.com/games/111989938562194) |
