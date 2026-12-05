@@ -9,3 +9,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Jujutsu Shenanigans](./jujutsu-shenanigans/) | Jujutsu Shenanigans! | 8.1B | [Play](https://www.roblox.com/games/9391468976) |
 | [Jailbreak](./jailbreak/) | Badimo | 8.1B | [Play](https://www.roblox.com/games/606849621) |
 | [Blade Ball](./blade-ball/) | Wiggity. | 6.6B | [Play](https://www.roblox.com/games/13772394625) |
+| [Slap Battles](./slap-battles/) | Slap Battles | 3.7B | [Play](https://www.roblox.com/games/6403373529) |
