@@ -8,3 +8,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Squid Game X](./squid-game-x/) | redifi | 2.4B | [Play](https://www.roblox.com/games/7554888362) |
 | [Epic Minigames](./epic-minigames/) | Typical Games | 2.4B | [Play](https://www.roblox.com/games/277751860) |
 | [Knockout](./knockout/) | braxworks | 1.1B | [Play](https://www.roblox.com/games/136764190843219) |
+| [Timebomb Duels](./timebomb-duels/) | Customs Community | 1.0B | [Play](https://www.roblox.com/games/11379739543) |
