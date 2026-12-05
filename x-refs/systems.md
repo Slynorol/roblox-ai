@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Custom instance type experiment | [@tabby0x](https://x.com/tabby0x) | video | 2026-09-20 | [Watch](https://x.com/tabby0x/status/2101551250256896379) |
 | Boat buoyancy and wake simulation | [@MountLabs](https://x.com/MountLabs) | video | 2026-09-19 | [Watch](https://x.com/MountLabs/status/2101447982906278373) |
 | Screen-space reflections implemented in Roblox | [@tabby0x](https://x.com/tabby0x) | video | 2026-09-18 | [Watch](https://x.com/tabby0x/status/2100748683373404534) |
 | Water physics | [@AusraUmi](https://x.com/AusraUmi) | video | 2026-09-16 | [Watch](https://x.com/AusraUmi/status/2100105257326149648) |
