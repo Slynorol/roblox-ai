@@ -1,6 +1,7 @@
 import asyncio
 import base64
 import io
+import json
 import os
 import sys
 
@@ -55,6 +56,7 @@ def test_exposes_the_three_tools(media):
     assert [tool.name for tool in asyncio.run(run()).tools] == [
         "list_collections",
         "search_references",
+        "describe_reference",
         "view_references",
     ]
 
@@ -84,6 +86,21 @@ def test_search_rejects_an_unknown_collection(media):
     result = call(media, "search_references", {"collection": "nope"})
     assert result.is_error
     assert "unknown collection" in text(result)
+
+
+def test_describe_reference_reports_dimensions(media):
+    result = call(media, "describe_reference", {"path": STILL})
+    info = json.loads(text(result))
+    assert info["width"] == 1600
+    assert info["height"] == 800
+    assert info["kind"] == "image"
+    assert len(info["sha256"]) == 64
+
+
+def test_describe_reference_rejects_a_path_outside_the_library(media):
+    result = call(media, "describe_reference", {"path": "../secret.png"})
+    assert result.is_error
+    assert "outside the library" in text(result)
 
 
 def test_view_shrinks_large_images(media):
