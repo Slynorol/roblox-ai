@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Physics-based flight with dynamic camera | [@devxrxs](https://x.com/devxrxs) | video | 2026-02-01 | [Watch](https://x.com/devxrxs/status/2018056474274963715) |
 | Lens flare built from ParticleEmitters | [@glugpu](https://x.com/glugpu) | video | 2025-10-23 | [Watch](https://x.com/glugpu/status/1981397943153238063) |
 | Scripted opening gate | [@_kadokis](https://x.com/_kadokis) | video | 2025-08-18 | [Watch](https://x.com/_kadokis/status/1957545580374225089) |
 | Flying enemy AI using physics, with code | [@SharkieCoding](https://x.com/SharkieCoding) | video | 2024-07-12 | [Watch](https://x.com/SharkieCoding/status/1811786175990177874) |
