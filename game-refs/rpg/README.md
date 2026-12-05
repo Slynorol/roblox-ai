@@ -11,3 +11,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Dragon Adventures](./dragon-adventures/) | Sonar Studios | 1.8B | [Play](https://www.roblox.com/games/3475397644) |
 | [Deepwoken](./deepwoken/) | Monad Studios East | 1.7B | [Play](https://www.roblox.com/games/4111023553) |
 | [Anime Dimensions](./anime-dimensions/) | Albatross Games | 1.4B | [Play](https://www.roblox.com/games/6938803436) |
+| [Grand Piece Online](./grand-piece-online/) | Grand Quest Games | 1.4B | [Play](https://www.roblox.com/games/1730877806) |
