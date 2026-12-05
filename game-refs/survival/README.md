@@ -16,3 +16,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [3008](./3008/) | uglyburger0 | 3.4B | [Play](https://www.roblox.com/games/2768379856) |
 | [Animal Hospital](./animal-hospital/) | Animal Anomaly | 2.6B | [Play](https://www.roblox.com/games/78515283254292) |
 | [Violence District](./violence-district/) | VIOLENCE DISTRICT | 1.8B | [Play](https://www.roblox.com/games/93978595733734) |
+| [The Mimic](./the-mimic/) | CTStudio | 1.3B | [Play](https://www.roblox.com/games/6243699076) |
