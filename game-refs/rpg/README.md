@@ -10,3 +10,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Your Bizarre Adventure](./your-bizarre-adventure/) | Bizarre Studios® | 2.3B | [Play](https://www.roblox.com/games/2809202155) |
 | [Dragon Adventures](./dragon-adventures/) | Sonar Studios | 1.8B | [Play](https://www.roblox.com/games/3475397644) |
 | [Deepwoken](./deepwoken/) | Monad Studios East | 1.7B | [Play](https://www.roblox.com/games/4111023553) |
+| [Anime Dimensions](./anime-dimensions/) | Albatross Games | 1.4B | [Play](https://www.roblox.com/games/6938803436) |
