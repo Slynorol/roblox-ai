@@ -4,6 +4,7 @@ Whole-game reveals and gameplay previews. Links to posts by their creators on X,
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| DOGMA follow-up footage | [@dogmaRoblox](https://x.com/dogmaRoblox) | video | 2026-12-04 | [Watch](https://x.com/dogmaRoblox/status/2128866925560152333) |
 | Dragon flight in an upcoming adventure game | [@JadeAscension](https://x.com/JadeAscension) | video | 2026-12-03 | [Watch](https://x.com/JadeAscension/status/2128614358158594371) |
 | Character preview for a horror project | [@iyoriwildflower](https://x.com/iyoriwildflower) | video | 2026-11-27 | [Watch](https://x.com/iyoriwildflower/status/2126155959227801993) |
 | DOGMA, a horror game reveal | [@dogmaRoblox](https://x.com/dogmaRoblox) | video | 2026-11-27 | [Watch](https://x.com/dogmaRoblox/status/2126405706811388088) |
