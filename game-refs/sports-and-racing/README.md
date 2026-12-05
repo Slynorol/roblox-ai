@@ -9,3 +9,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Realistic Street Soccer](./realistic-street-soccer/) | The Builder's Legion | 1.8B | [Play](https://www.roblox.com/games/14315258385) |
 | [FIFA Super Soccer](./fifa-super-soccer/) | Play! Football | 1.6B | [Play](https://www.roblox.com/games/12177325772) |
 | [Basketball: Zero](./basketball-zero/) | Current. | 1.2B | [Play](https://www.roblox.com/games/130739873848552) |
+| [NFL Universe Football](./nfl-universe-football/) | NFL Universe Football by Voldex | 1.0B | [Play](https://www.roblox.com/games/2338325648) |
