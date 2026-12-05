@@ -29,3 +29,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Lumber Tycoon 2](./lumber-tycoon-2/) | Defaultio | 1.3B | [Play](https://www.roblox.com/games/13822889) |
 | [Arm Wrestle Simulator](./arm-wrestle-simulator/) | Kubo Games | 1.3B | [Play](https://www.roblox.com/games/13127800756) |
 | [War Tycoon](./war-tycoon/) | KizmoTek Studio | 1.2B | [Play](https://www.roblox.com/games/4639625707) |
+| [Climb and Jump Tower](./climb-and-jump-tower/) | Climbing World | 1.1B | [Play](https://www.roblox.com/games/123921593837160) |
