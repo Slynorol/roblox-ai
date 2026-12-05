@@ -4,6 +4,7 @@ Ability, weapon and interface sound. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Sound effect work on a ported ability | [@kyphns](https://x.com/kyphns) | video | 2026-07-23 | [Watch](https://x.com/kyphns/status/2080421544250200427) |
 | Gojo mastery sound design for Sorcerer Battlegrounds | [@starburstw_](https://x.com/starburstw_) | video | 2026-02-05 | [Watch](https://x.com/starburstw_/status/2019557902629982274) |
 | Dragon Ball style ability with VFX, sound and animation | [@d229n](https://x.com/d229n) | video | 2026-01-04 | [Watch](https://x.com/d229n/status/2007846765496762682) |
 | Semi-modern combat sound design practice | [@Krazaa_](https://x.com/Krazaa_) | video | 2025-12-28 | [Watch](https://x.com/Krazaa_/status/2005138864361619514) |
