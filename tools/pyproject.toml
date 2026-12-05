@@ -1,6 +1,6 @@
 [project]
 name = "roblox-refs"
-version = "0.1.0"
+version = "0.2.0"
 description = "Search and view the roblox-ai reference library from the terminal or any MCP client."
 requires-python = ">=3.10"
 dependencies = ["mcp>=2.0,<3", "pillow>=10.1"]
