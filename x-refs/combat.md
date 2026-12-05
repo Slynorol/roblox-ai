@@ -5,6 +5,7 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
 | Sword surfing traversal | [@ParrierDev](https://x.com/ParrierDev) | video | 2026-12-04 | [Watch](https://x.com/ParrierDev/status/2128835862553329866) |
+| Lag-compensated ragdolls that react instantly on hit | [@narcolepticDerg](https://x.com/narcolepticDerg) | video | 2026-12-04 | [Watch](https://x.com/narcolepticDerg/status/2128857080438333797) |
 | Parry-based boss fight | [@ParrierDev](https://x.com/ParrierDev) | video | 2026-12-02 | [Watch](https://x.com/ParrierDev/status/2128184738741670369) |
 | Surf mechanics inside an MMO | [@ParrierDev](https://x.com/ParrierDev) | video | 2026-12-01 | [Watch](https://x.com/ParrierDev/status/2127816081901568116) |
 | Backpack animations in a solo-built MMO | [@ParrierDev](https://x.com/ParrierDev) | video | 2026-11-29 | [Watch](https://x.com/ParrierDev/status/2127057099465109508) |
