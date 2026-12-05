@@ -4,6 +4,7 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Custom eight-direction R6 movement animations | [@55Epa](https://x.com/55Epa) | video | 2026-03-10 | [Watch](https://x.com/55Epa/status/2031352914170536273) |
 | Impact-focused combat animation | [@gourgtg](https://x.com/gourgtg) | video | 2026-02-11 | [Watch](https://x.com/gourgtg/status/2021384479634587785) |
 | Killer character showcase built around mobility | [@CompProtocol](https://x.com/CompProtocol) | video | 2026-02-09 | [Watch](https://x.com/CompProtocol/status/2020946690409365887) |
 | Combat system for a Naruto game | [@in_oval](https://x.com/in_oval) | video | 2025-05-26 | [Watch](https://x.com/in_oval/status/1927085719903752280) |
