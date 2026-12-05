@@ -22,3 +22,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Pixel Blade](./pixel-blade/) | Frost Blade Games | 277.1M | [Play](https://www.roblox.com/games/18172550962) |
 | [Project Slayers 2](./project-slayers-2/) | Ouw Productions | 167.1M | [Play](https://www.roblox.com/games/16205713724) |
 | [Weak Legacy 2](./weak-legacy-2/) | Weak Games Corp. | 162.3M | [Play](https://www.roblox.com/games/18337464872) |
+| [STAND OUT](./stand-out/) | Studio Umbra: Europa | 59.1M | [Play](https://www.roblox.com/games/128828638194450) |
