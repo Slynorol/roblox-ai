@@ -32,3 +32,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Climb and Jump Tower](./climb-and-jump-tower/) | Climbing World | 1.1B | [Play](https://www.roblox.com/games/123921593837160) |
 | [ARISE CROSSOVER](./arise-crossover/) | CL GAMES! | 1.0B | [Play](https://www.roblox.com/games/87039211657390) |
 | [Taxi Boss](./taxi-boss/) | Taxi Boss Group | 907.5M | [Play](https://www.roblox.com/games/7305309231) |
+| [Pilot Training Flight Simulator](./pilot-training-flight-simulator/) | Pilot Training Club | 829.7M | [Play](https://www.roblox.com/games/20321167) |
