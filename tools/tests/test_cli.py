@@ -194,6 +194,13 @@ def test_pack_prints_the_task_and_a_hit(library, capsys):
     assert "pet-inventory-1.png" in out
 
 
+def test_coverage_lists_a_folder_without_a_readme(tmp_path, capsys):
+    (tmp_path / "vfx/sparks").mkdir(parents=True)
+    (tmp_path / "vfx/sparks/hit.png").write_bytes(b"x")
+    assert main(["--root", str(tmp_path), "coverage", "--collection", "vfx", "--fail"]) == 1
+    assert "vfx/sparks" in capsys.readouterr().out
+
+
 def test_names_reports_a_bad_filename(tmp_path, capsys):
     (tmp_path / "vfx").mkdir()
     (tmp_path / "vfx/Bad Name.png").write_bytes(b"x")

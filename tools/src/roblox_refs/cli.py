@@ -11,6 +11,7 @@ from pathlib import Path
 from PIL import UnidentifiedImageError
 
 from .catalog import COLLECTIONS, KINDS, describe_collections, find_root, resolve_asset, scan
+from .coverage import folders_missing_readmes
 from .details import describe
 from .duplicates import find_duplicates
 from .names import check_names
@@ -100,6 +101,11 @@ def build_parser() -> argparse.ArgumentParser:
     pack = commands.add_parser("pack", help="write a short context pack for a model that cannot browse")
     pack.add_argument("query", nargs="+", help="what the model is about to build")
     pack.add_argument("--limit", type=int, default=4)
+
+    gaps = commands.add_parser("coverage", help="list subject folders that have media and no README")
+    gaps.add_argument("--collection", default="", choices=["", *COLLECTIONS], metavar="NAME")
+    gaps.add_argument("--fail", action="store_true", help="exit 1 when any folder is missing a README")
+    gaps.add_argument("--json", action="store_true", help="print the folders as JSON")
 
     names = commands.add_parser("names", help="list filenames that break the curation standard")
     names.add_argument("--prefix", default="", help="only check paths starting with this")
@@ -265,6 +271,16 @@ def main(argv: list[str] | None = None) -> int:
         text = build_pack(root, assets, " ".join(args.query), limit=args.limit)
         print(text, end="")
         return 0 if text and "(none" not in text else 1
+
+    if args.command == "coverage":
+        missing = folders_missing_readmes(root, args.collection)
+        if args.json:
+            print(json.dumps(missing, indent=2))
+        else:
+            for folder in missing:
+                print(folder)
+            print(f"{len(missing)} folders without a README")
+        return 1 if args.fail and missing else 0
 
     if args.command == "names":
         issues = check_names(assets, prefix=args.prefix)
