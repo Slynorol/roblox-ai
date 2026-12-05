@@ -4,6 +4,7 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Killer character showcase built around mobility | [@CompProtocol](https://x.com/CompProtocol) | video | 2026-02-09 | [Watch](https://x.com/CompProtocol/status/2020946690409365887) |
 | Combat system for a Naruto game | [@in_oval](https://x.com/in_oval) | video | 2025-05-26 | [Watch](https://x.com/in_oval/status/1927085719903752280) |
 | New character controller and destructibles | [@nohah2205](https://x.com/nohah2205) | video | 2025-02-12 | [Watch](https://x.com/nohah2205/status/1889824141991354514) |
 | Scissor blades weapon animation set for Combat Warriors | [@egoriqk](https://x.com/egoriqk) | video | 2024-12-24 | [Watch](https://x.com/egoriqk/status/1871609039622492648) |
