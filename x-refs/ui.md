@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Unit selection interface | [@unouiux](https://x.com/unouiux) | video | 2026-01-24 | [Watch](https://x.com/unouiux/status/2015115946604806278) |
 | Glossy button and panel styling | [@TENFLEA](https://x.com/TENFLEA) | video | 2026-01-12 | [Watch](https://x.com/TENFLEA/status/2010775703219027990) |
 | Optimised UI blur module | [@cloudbeppXD](https://x.com/cloudbeppXD) | video | 2026-01-11 | [Watch](https://x.com/cloudbeppXD/status/2010445187869507857) |
 | Animated interface the author spent a long time on | [@EEVVGGWW](https://x.com/EEVVGGWW) | video | 2025-12-25 | [Watch](https://x.com/EEVVGGWW/status/2004309830060986428) |
