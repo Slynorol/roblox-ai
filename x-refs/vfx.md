@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Chase scene with scripting and VFX for Dress To Impress | [@VisuallyFX](https://x.com/VisuallyFX) | video | 2026-10-30 | [Watch](https://x.com/VisuallyFX/status/2116198561486442963) |
 | Sol's RNG contest aura | [@cloudssradar](https://x.com/cloudssradar) | video | 2026-10-29 | [Watch](https://x.com/cloudssradar/status/2115658967632482585) |
 | Emote VFX made for Forsaken | [@maxmdp_](https://x.com/maxmdp_) | video | 2026-10-25 | [Watch](https://x.com/maxmdp_/status/2114457352090857684) |
 | Personal VFX work | [@fal_xddd](https://x.com/fal_xddd) | video | 2026-10-14 | [Watch](https://x.com/fal_xddd/status/2110372785243693216) |
