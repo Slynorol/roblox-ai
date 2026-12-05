@@ -4,6 +4,7 @@ Character motion, rigs and animation workflow. Links to posts by their creators 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Anime-style collaboration pairing animation with VFX | [@cri_vfx](https://x.com/cri_vfx) | video | 2026-03-13 | [Watch](https://x.com/cri_vfx/status/2032592798080209382) |
 | Rigging a monster character | [@SunSoulSs](https://x.com/SunSoulSs) | video | 2026-02-15 | [Watch](https://x.com/SunSoulSs/status/2023126750658445477) |
 | Short close-quarters-battle sequence | [@nocturnaliss](https://x.com/nocturnaliss) | video | 2026-02-02 | [Watch](https://x.com/nocturnaliss/status/2018144004739867012) |
 | Recreation of an @_SrPelo_ animation to compare production quality | [@WitheraldZ](https://x.com/WitheraldZ) | video | 2026-01-30 | [Watch](https://x.com/WitheraldZ/status/2017377745194405953) |
