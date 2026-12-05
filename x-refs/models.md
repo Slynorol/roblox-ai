@@ -4,6 +4,7 @@ Characters, props, vehicles and modelling workflow. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Official: Cube 3D mesh generation update | [@Roblox](https://x.com/Roblox) | video | 2025-07-21 | [Watch](https://x.com/Roblox/status/1947369075656823243) |
 | Retextured accessory | [@wojuhki](https://x.com/wojuhki) | image | 2025-07-20 | [Watch](https://x.com/wojuhki/status/1946974274725794106) |
 | Horror animatronic model | [@browser43211](https://x.com/browser43211) | image | 2025-02-06 | [Watch](https://x.com/browser43211/status/1887363920073048304) |
 | R6 character model with animation and VFX credits | [@oreI_orL](https://x.com/oreI_orL) | video | 2024-11-23 | [Watch](https://x.com/oreI_orL/status/1860283024815845611) |
