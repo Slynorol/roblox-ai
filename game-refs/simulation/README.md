@@ -14,3 +14,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Fish It](./fish-it/) | Fish Atelier | 4.9B | [Play](https://www.roblox.com/games/121864768012064) |
 | [Bee Swarm Simulator](./bee-swarm-simulator/) | Onett | 4.7B | [Play](https://www.roblox.com/games/1537690962) |
 | [Plants & Brainrots](./plants-brainrots/) | Splitting Point - PVB | 4.7B | [Play](https://www.roblox.com/games/127742093697776) |
+| [Fling Things and People](./fling-things-and-people/) | Horomori | 3.8B | [Play](https://www.roblox.com/games/6961824067) |
