@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Design-tool style UI editor plugin | [@electrickflare](https://x.com/electrickflare) | video | 2026-05-30 | [Watch](https://x.com/electrickflare/status/2060613950086254740) |
 | Interface redesign in progress | [@FadedB_Fox](https://x.com/FadedB_Fox) | video | 2026-05-18 | [Watch](https://x.com/FadedB_Fox/status/2056426238273540580) |
 | Loading screen | [@kekuzav](https://x.com/kekuzav) | video | 2026-04-19 | [Watch](https://x.com/kekuzav/status/2045934278668882302) |
 | Cartoony animated interfaces with sound | [@acturko_](https://x.com/acturko_) | video | 2026-04-18 | [Watch](https://x.com/acturko_/status/2045563918672712121) |
