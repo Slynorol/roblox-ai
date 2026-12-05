@@ -17,3 +17,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Spiral Difficulty Chart Obby](./spiral-difficulty-chart-obby/) | Jindijim | 103.5M | [Play](https://www.roblox.com/games/123847390309161) |
 | [DONT SWIM](./dont-swim/) | and escape with friends | 53.0M | [Play](https://www.roblox.com/games/79468627835394) |
 | [Board Of Hell](./board-of-hell/) | YELLOWBALLOON PROJECTS | 47.7M | [Play](https://www.roblox.com/games/85624479560888) |
+| [Bibi & Didi Obby](./bibi-didi-obby/) | GiveMeYourBlocks | 28.1M | [Play](https://www.roblox.com/games/127211126316775) |
