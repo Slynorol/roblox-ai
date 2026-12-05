@@ -56,3 +56,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [BloxNG](./bloxng/) | Deform Dynamics | 75.0M | [Play](https://www.roblox.com/games/83784149502814) |
 | [Stack A Butter Squishy](./stack-a-butter-squishy/) | Team Lychee! | 74.7M | [Play](https://www.roblox.com/games/80959592833753) |
 | [Criminal Simulator](./criminal-simulator/) | Pigged Out Studios | 53.2M | [Play](https://www.roblox.com/games/83048653078891) |
+| [Clean The Ballpit](./clean-the-ballpit/) | Mutrix Games | 40.5M | [Play](https://www.roblox.com/games/126221718321318) |
