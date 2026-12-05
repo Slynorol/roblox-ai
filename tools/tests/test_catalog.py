@@ -22,7 +22,7 @@ def test_scan_fills_in_asset_fields(library):
     assert asset.kind == "image"
     assert asset.size == 3
     assert by_path["sfx/cc0-audio/explosion/big-boom-0a1b2c3d.mp3"].kind == "audio"
-    assert by_path["animations/11-tab-switch/ui-book-styles-1.gif"].kind == "animation"
+    assert by_path["thumbnails/11-tab-switch/ui-book-styles-1.gif"].kind == "animation"
 
 
 def test_scan_skips_files_it_cannot_read(library, monkeypatch):
@@ -56,8 +56,8 @@ def test_find_root_rejects_a_folder_without_collections(tmp_path):
 
 
 def test_find_root_ignores_other_projects_with_similar_folders(tmp_path, monkeypatch):
-    """A game project with its own animations/ folder is not the library."""
-    (tmp_path / "animations").mkdir()
+    """A game project with its own thumbnails/ folder is not the library."""
+    (tmp_path / "thumbnails").mkdir()
     monkeypatch.delenv(ENV_ROOT, raising=False)
     monkeypatch.chdir(tmp_path)
     # Pretend the package is installed here too, so the real checkout isn't found.
@@ -74,7 +74,7 @@ def test_find_root_detects_a_checkout_from_a_subfolder(library, monkeypatch):
 
 
 def test_resolve_asset_returns_the_file(library):
-    path = resolve_asset(library, "vfx/01-hit-spark/combat-fx-1.png")
+    path = resolve_asset(library, "map-refs/01-hit-spark/combat-fx-1.png")
     assert path.read_bytes() == b"shared"
 
 
@@ -82,10 +82,10 @@ def test_resolve_asset_returns_the_file(library):
     "relative",
     [
         "../outside.png",
-        "vfx/../../outside.png",
+        "map-refs/../../outside.png",
         "tools/assets/icon.png",
         "README.md",
-        "vfx/01-hit-spark/notes.txt",
+        "map-refs/01-hit-spark/notes.txt",
     ],
 )
 def test_resolve_asset_refuses_paths_outside_the_collections(library, relative):
@@ -103,7 +103,7 @@ def test_resolve_asset_refuses_absolute_paths_outside_the_library(library):
 
 def test_resolve_asset_reports_missing_files(library):
     with pytest.raises(FileNotFoundError):
-        resolve_asset(library, "vfx/01-hit-spark/nope.png")
+        resolve_asset(library, "map-refs/01-hit-spark/nope.png")
 
 def test_describe_collections_reports_purpose_and_folders(library):
     rows = {row["collection"]: row for row in describe_collections(scan(library))}

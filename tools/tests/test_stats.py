@@ -27,7 +27,7 @@ def test_summarise_counts_kinds(library):
 def test_summarise_groups_by_collection(library):
     stats = summarise(scan(library))
     by_name = {item.collection: item for item in stats.collections}
-    assert set(by_name) == {"ui-styles", "visual-refs", "game-refs", "sfx", "vfx", "cutscenes", "animations"}
+    assert set(by_name) == {"ui-styles", "visual-refs", "game-refs", "sfx", "map-refs", "motion-references", "thumbnails"}
     assert by_name["sfx"].files == 2
     assert by_name["sfx"].folders == 2
     assert by_name["sfx"].kinds == {"audio": 2}

@@ -58,7 +58,7 @@ def test_roblox_ids_are_searchable(index):
 
 def test_filters_narrow_results(index):
     assert paths(index.search(kind="animation")) == [
-        "animations/11-tab-switch/ui-book-styles-1.gif"
+        "thumbnails/11-tab-switch/ui-book-styles-1.gif"
     ]
     assert all(r.asset.collection == "sfx" for r in index.search(collection="sfx"))
     assert paths(index.search(category="horror")) == ["game-refs/horror/after-3-am-1.jpg"]
@@ -72,7 +72,7 @@ def test_cross_listed_copies_appear_once(index):
 def test_ties_are_spread_across_folders():
     names = [(folder, i) for folder in ("a", "b") for i in range(3)]
     assets = [
-        Asset(f"vfx/{folder}/spark-{i}.png", "vfx", folder, f"spark-{i}", "image", size)
+        Asset(f"map-refs/{folder}/spark-{i}.png", "map-refs", folder, f"spark-{i}", "image", size)
         for size, (folder, i) in enumerate(names)
     ]
     found = paths(SearchIndex(assets).search("spark", limit=4))

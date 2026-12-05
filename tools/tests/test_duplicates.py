@@ -15,29 +15,29 @@ def test_digest_is_stable_and_content_based(tmp_path):
 
 
 def test_finds_cross_listed_copies(library):
-    """combat-fx-1.png is the same file under vfx/ and cutscenes/."""
+    """combat-fx-1.png is the same file under map-refs/ and motion-references/."""
     groups = find_duplicates(library, scan(library))
     assert len(groups) == 1
     assert groups[0].paths == (
-        "cutscenes/10-impact-hit-stop/combat-fx-1.png",
-        "vfx/01-hit-spark/combat-fx-1.png",
+        "map-refs/01-hit-spark/combat-fx-1.png",
+        "motion-references/10-impact-hit-stop/combat-fx-1.png",
     )
     assert groups[0].wasted == 6
 
 
 def test_ignores_files_that_only_share_a_name(tmp_path):
-    (tmp_path / "vfx/one").mkdir(parents=True)
-    (tmp_path / "vfx/two").mkdir(parents=True)
-    (tmp_path / "vfx/one/spark.png").write_bytes(b"aaaa")
-    (tmp_path / "vfx/two/spark.png").write_bytes(b"bbbb")
+    (tmp_path / "map-refs/one").mkdir(parents=True)
+    (tmp_path / "map-refs/two").mkdir(parents=True)
+    (tmp_path / "map-refs/one/spark.png").write_bytes(b"aaaa")
+    (tmp_path / "map-refs/two/spark.png").write_bytes(b"bbbb")
     assert find_duplicates(tmp_path, scan(tmp_path)) == []
 
 
 def test_skips_unreadable_files(tmp_path):
-    (tmp_path / "vfx/one").mkdir(parents=True)
-    (tmp_path / "vfx/one/spark.png").write_bytes(b"aaaa")
-    (tmp_path / "vfx/one/spark-copy.png").write_bytes(b"aaaa")
-    (tmp_path / "vfx/one/gone.png").write_bytes(b"")
+    (tmp_path / "map-refs/one").mkdir(parents=True)
+    (tmp_path / "map-refs/one/spark.png").write_bytes(b"aaaa")
+    (tmp_path / "map-refs/one/spark-copy.png").write_bytes(b"aaaa")
+    (tmp_path / "map-refs/one/gone.png").write_bytes(b"")
     assets = scan(tmp_path)
     # An empty file has no content to compare and is ignored by size 0.
     assert len(find_duplicates(tmp_path, assets)) == 1
@@ -55,5 +55,5 @@ def test_orders_by_wasted_space(tmp_path):
 
 
 def test_empty_library_has_no_duplicates(tmp_path):
-    (tmp_path / "vfx").mkdir()
+    (tmp_path / "map-refs").mkdir()
     assert find_duplicates(tmp_path, scan(tmp_path)) == []

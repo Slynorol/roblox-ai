@@ -47,7 +47,7 @@ def test_extract_library_refuses_audio(tmp_path):
 
 
 def test_extract_library_reads_a_real_image(tmp_path):
-    (tmp_path / "vfx/one").mkdir(parents=True)
-    Image.new("RGB", (20, 20), (10, 200, 30)).save(tmp_path / "vfx/one/spark.png")
-    [colour] = extract_library(tmp_path, "vfx/one/spark.png")
+    (tmp_path / "map-refs/one").mkdir(parents=True)
+    Image.new("RGB", (20, 20), (10, 200, 30)).save(tmp_path / "map-refs/one/spark.png")
+    [colour] = extract_library(tmp_path, "map-refs/one/spark.png")
     assert colour["hex"] == "#0ac81e"

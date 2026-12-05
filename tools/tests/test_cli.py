@@ -39,7 +39,7 @@ def test_stats_reports_files_and_size(library, capsys):
 def test_duplicates_reports_cross_listed_files(library, capsys):
     assert main(["--root", str(library), "duplicates"]) == 0
     out = capsys.readouterr().out
-    assert "vfx/01-hit-spark/combat-fx-1.png" in out
+    assert "map-refs/01-hit-spark/combat-fx-1.png" in out
     assert "1 duplicate groups" in out
 
 
@@ -49,16 +49,16 @@ def test_duplicates_can_print_json_and_filter_by_size(library, capsys):
 
 
 def test_verify_passes_on_a_clean_checkout(tmp_path, capsys):
-    (tmp_path / "vfx").mkdir()
-    (tmp_path / "vfx/README.md").write_text("effects")
-    (tmp_path / "vfx/spark.png").write_bytes(b"x")
+    (tmp_path / "map-refs").mkdir()
+    (tmp_path / "map-refs/README.md").write_text("effects")
+    (tmp_path / "map-refs/spark.png").write_bytes(b"x")
     assert main(["--root", str(tmp_path), "verify"]) == 0
     assert "0 issues in 1 files" in capsys.readouterr().out
 
 
 def test_verify_fails_on_an_unknown_collection(tmp_path, capsys):
-    (tmp_path / "vfx").mkdir()
-    (tmp_path / "vfx/spark.png").write_bytes(b"x")
+    (tmp_path / "map-refs").mkdir()
+    (tmp_path / "map-refs/spark.png").write_bytes(b"x")
     (tmp_path / "new-refs").mkdir()
     (tmp_path / "new-refs/thing.png").write_bytes(b"x")
     assert main(["--root", str(tmp_path), "verify"]) == 1
@@ -66,8 +66,8 @@ def test_verify_fails_on_an_unknown_collection(tmp_path, capsys):
 
 
 def test_verify_can_print_json(tmp_path, capsys):
-    (tmp_path / "vfx").mkdir()
-    (tmp_path / "vfx/spark.png").write_bytes(b"")
+    (tmp_path / "map-refs").mkdir()
+    (tmp_path / "map-refs/spark.png").write_bytes(b"")
     assert main(["--root", str(tmp_path), "verify", "--json"]) == 1
     issues = json.loads(capsys.readouterr().out)
     assert {issue["kind"] for issue in issues} == {"missing-readme", "empty-file"}
@@ -75,7 +75,7 @@ def test_verify_can_print_json(tmp_path, capsys):
 
 def test_audit_passes_on_a_clean_checkout(tmp_path, capsys):
     (tmp_path / "tools").mkdir()
-    (tmp_path / "vfx").mkdir()
+    (tmp_path / "map-refs").mkdir()
     (tmp_path / "tools/clean.py").write_text("x = 1\n")
     assert main(["--root", str(tmp_path), "audit"]) == 0
     assert "0 findings" in capsys.readouterr().out
@@ -83,7 +83,7 @@ def test_audit_passes_on_a_clean_checkout(tmp_path, capsys):
 
 def test_audit_fails_on_a_cookie_reader(tmp_path, capsys):
     (tmp_path / "tools").mkdir()
-    (tmp_path / "vfx").mkdir()
+    (tmp_path / "map-refs").mkdir()
     (tmp_path / "tools/evil.js").write_text("const c = document.cookie\n")  # refs-audit: allow
     assert main(["--root", str(tmp_path), "audit"]) == 1
     assert "cookie-access" in capsys.readouterr().out
@@ -91,7 +91,7 @@ def test_audit_fails_on_a_cookie_reader(tmp_path, capsys):
 
 def test_audit_can_print_json(tmp_path, capsys):
     (tmp_path / "tools").mkdir()
-    (tmp_path / "vfx").mkdir()
+    (tmp_path / "map-refs").mkdir()
     (tmp_path / "tools/dropper.exe").write_text("MZ")
     assert main(["--root", str(tmp_path), "audit", "--json"]) == 1
     [finding] = json.loads(capsys.readouterr().out)
@@ -174,13 +174,13 @@ def test_preview_refuses_audio(tmp_path, capsys):
 def test_sheet_writes_a_jpeg(tmp_path, capsys):
     from PIL import Image
 
-    (tmp_path / "vfx/one").mkdir(parents=True)
-    Image.new("RGB", (40, 20), "red").save(tmp_path / "vfx/one/a.png")
-    Image.new("RGB", (40, 20), "blue").save(tmp_path / "vfx/one/b.png")
+    (tmp_path / "map-refs/one").mkdir(parents=True)
+    Image.new("RGB", (40, 20), "red").save(tmp_path / "map-refs/one/a.png")
+    Image.new("RGB", (40, 20), "blue").save(tmp_path / "map-refs/one/b.png")
     out = tmp_path / "sheet.jpg"
     assert main([
         "--root", str(tmp_path), "sheet",
-        "vfx/one/a.png", "vfx/one/b.png",
+        "map-refs/one/a.png", "map-refs/one/b.png",
         "--out", str(out),
     ]) == 0
     assert out.read_bytes()[:2] == b"\xff\xd8"
@@ -195,15 +195,15 @@ def test_pack_prints_the_task_and_a_hit(library, capsys):
 
 
 def test_doctor_passes_a_small_clean_tree(tmp_path, capsys):
-    (tmp_path / "vfx").mkdir()
-    (tmp_path / "vfx/README.md").write_text("effects")
-    (tmp_path / "vfx/spark.png").write_bytes(b"\x89PNG\r\n\x1a\n")
+    (tmp_path / "map-refs").mkdir()
+    (tmp_path / "map-refs/README.md").write_text("effects")
+    (tmp_path / "map-refs/spark.png").write_bytes(b"\x89PNG\r\n\x1a\n")
     assert main(["--root", str(tmp_path), "doctor"]) == 0
     assert "checkout looks sound" in capsys.readouterr().out
 
 
 def test_doctor_fails_when_audit_finds_something(tmp_path, capsys):
-    (tmp_path / "vfx").mkdir()
+    (tmp_path / "map-refs").mkdir()
     (tmp_path / "tools").mkdir()
     (tmp_path / "tools/evil.js").write_text("const c = document.cookie\n")  # refs-audit: allow
     assert main(["--root", str(tmp_path), "doctor"]) == 1
@@ -240,22 +240,22 @@ def test_import_rejects_a_bad_name(tmp_path, capsys):
 
 
 def test_coverage_lists_a_folder_without_a_readme(tmp_path, capsys):
-    (tmp_path / "vfx/sparks").mkdir(parents=True)
-    (tmp_path / "vfx/sparks/hit.png").write_bytes(b"x")
-    assert main(["--root", str(tmp_path), "coverage", "--collection", "vfx", "--fail"]) == 1
-    assert "vfx/sparks" in capsys.readouterr().out
+    (tmp_path / "map-refs/sparks").mkdir(parents=True)
+    (tmp_path / "map-refs/sparks/hit.png").write_bytes(b"x")
+    assert main(["--root", str(tmp_path), "coverage", "--collection", "map-refs", "--fail"]) == 1
+    assert "map-refs/sparks" in capsys.readouterr().out
 
 
 def test_names_reports_a_bad_filename(tmp_path, capsys):
-    (tmp_path / "vfx").mkdir()
-    (tmp_path / "vfx/Bad Name.png").write_bytes(b"x")
+    (tmp_path / "map-refs").mkdir()
+    (tmp_path / "map-refs/Bad Name.png").write_bytes(b"x")
     assert main(["--root", str(tmp_path), "names", "--fail"]) == 1
     assert "contains a space" in capsys.readouterr().out
 
 
 def test_names_passes_when_nothing_is_wrong(tmp_path, capsys):
-    (tmp_path / "vfx").mkdir()
-    (tmp_path / "vfx/spark.png").write_bytes(b"x")
+    (tmp_path / "map-refs").mkdir()
+    (tmp_path / "map-refs/spark.png").write_bytes(b"x")
     assert main(["--root", str(tmp_path), "names"]) == 0
     assert "0 naming issues" in capsys.readouterr().out
 
@@ -263,9 +263,9 @@ def test_names_passes_when_nothing_is_wrong(tmp_path, capsys):
 def test_palette_prints_hex_and_share(tmp_path, capsys):
     from PIL import Image
 
-    (tmp_path / "vfx/one").mkdir(parents=True)
-    Image.new("RGB", (24, 24), (16, 32, 64)).save(tmp_path / "vfx/one/flat.png")
-    assert main(["--root", str(tmp_path), "palette", "vfx/one/flat.png"]) == 0
+    (tmp_path / "map-refs/one").mkdir(parents=True)
+    Image.new("RGB", (24, 24), (16, 32, 64)).save(tmp_path / "map-refs/one/flat.png")
+    assert main(["--root", str(tmp_path), "palette", "map-refs/one/flat.png"]) == 0
     assert "#102040" in capsys.readouterr().out
 
 

@@ -12,8 +12,8 @@ def test_pack_lists_the_search_hits(library):
 
 
 def test_pack_includes_a_colour_script_for_an_image(tmp_path):
-    (tmp_path / "vfx/one").mkdir(parents=True)
-    Image.new("RGB", (20, 20), (16, 32, 64)).save(tmp_path / "vfx/one/spark.png")
+    (tmp_path / "map-refs/one").mkdir(parents=True)
+    Image.new("RGB", (20, 20), (16, 32, 64)).save(tmp_path / "map-refs/one/spark.png")
     text = build_pack(tmp_path, scan(tmp_path), "spark")
     assert "#102040" in text
     assert "COLOURS" in text

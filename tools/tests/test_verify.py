@@ -11,8 +11,8 @@ from roblox_refs.verify import (
 
 
 def test_unknown_media_folder_is_reported(tmp_path):
-    (tmp_path / "vfx").mkdir()
-    (tmp_path / "vfx/spark.png").write_bytes(b"x")
+    (tmp_path / "map-refs").mkdir()
+    (tmp_path / "map-refs/spark.png").write_bytes(b"x")
     (tmp_path / "new-refs").mkdir()
     (tmp_path / "new-refs/thing.png").write_bytes(b"x")
     issues = unknown_media_folders(tmp_path)
@@ -21,25 +21,25 @@ def test_unknown_media_folder_is_reported(tmp_path):
 
 
 def test_text_only_folders_are_not_flagged(tmp_path):
-    (tmp_path / "vfx").mkdir()
-    (tmp_path / "vfx/spark.png").write_bytes(b"x")
+    (tmp_path / "map-refs").mkdir()
+    (tmp_path / "map-refs/spark.png").write_bytes(b"x")
     (tmp_path / "docs").mkdir()
     (tmp_path / "docs/notes.md").write_text("hi")
     assert unknown_media_folders(tmp_path) == []
 
 
 def test_missing_readme_is_reported(tmp_path):
-    (tmp_path / "vfx").mkdir()
-    (tmp_path / "vfx/spark.png").write_bytes(b"x")
+    (tmp_path / "map-refs").mkdir()
+    (tmp_path / "map-refs/spark.png").write_bytes(b"x")
     (tmp_path / "sfx").mkdir()
     (tmp_path / "sfx/README.md").write_text("sounds")
-    assert [issue.path for issue in missing_readmes(tmp_path)] == ["vfx"]
+    assert [issue.path for issue in missing_readmes(tmp_path)] == ["map-refs"]
 
 
 def test_empty_files_are_reported(library):
-    (library / "vfx/01-hit-spark/empty.png").write_bytes(b"")
+    (library / "map-refs/01-hit-spark/empty.png").write_bytes(b"")
     assert [issue.path for issue in empty_files(scan(library))] == [
-        "vfx/01-hit-spark/empty.png"
+        "map-refs/01-hit-spark/empty.png"
     ]
 
 
@@ -52,8 +52,8 @@ def test_unreadable_images_are_reported(library):
 
 
 def test_real_images_pass_the_decode_check(tmp_path):
-    (tmp_path / "vfx/one").mkdir(parents=True)
-    Image.new("RGB", (8, 8), "red").save(tmp_path / "vfx/one/real.png")
+    (tmp_path / "map-refs/one").mkdir(parents=True)
+    Image.new("RGB", (8, 8), "red").save(tmp_path / "map-refs/one/real.png")
     assert unreadable_images(tmp_path, scan(tmp_path)) == []
 
 

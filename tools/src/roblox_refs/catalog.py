@@ -13,20 +13,15 @@ from dataclasses import dataclass
 from pathlib import Path
 
 COLLECTIONS: dict[str, str] = {
-    "animations": "Motion, action and interface animation",
-    "cutscenes": "Framing, camera and storytelling",
-    "game-refs": "Gameplay, icon and thumbnail references by genre",
+    "game-refs": "Official icons and thumbnails of real Roblox games, by genre",
     "logos": "Game branding and icon composition",
     "map-refs": "Environment, layout and lighting references for maps",
-    "motion-references": "Animation, camera and cutscene frame sequences",
-    "previews": "Quick inspiration by category",
+    "motion-references": "Animation, camera and cutscene frames from Roblox's docs",
     "roblox-docs": "Creator documentation visuals",
-    "sfx": "Sound effects and visual timing cues",
-    "style-refs": "Mockups and visual direction",
+    "sfx": "CC0 sound effects",
     "thumbnails": "Game cover composition and marketing",
-    "ui-styles": "Menu, HUD, shop and layout examples",
-    "vfx": "Particles, impact effects and motion",
-    "visual-refs": "Sports, studs UI, icon and interface references",
+    "ui-styles": "Roblox menu, HUD, shop and inventory captures",
+    "visual-refs": "Sports and stud HUD captures, icons and motion clips",
 }
 
 KINDS: dict[str, str] = {
@@ -59,7 +54,7 @@ def is_library_root(path: Path) -> bool:
 
 
 def is_checkout(path: Path) -> bool:
-    """Stricter than is_library_root: game projects also have folders like animations/."""
+    """Stricter than is_library_root: game projects also have folders like thumbnails/."""
     return (path / "tools" / "src" / "roblox_refs").is_dir() and is_library_root(path)
 
 

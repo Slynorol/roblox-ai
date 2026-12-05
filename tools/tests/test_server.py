@@ -13,14 +13,14 @@ from roblox_refs.server import create_server
 
 STILL = "ui-styles/real/big-menu.png"
 SEE_THROUGH = "ui-styles/real/overlay.png"
-MOVING = "vfx/real/burst.gif"
+MOVING = "map-refs/real/burst.gif"
 SOUND = "sfx/cc0-audio/ui-click/basic-click-wooden-e50d3e8f.mp3"
 
 
 @pytest.fixture
 def media(library):
     (library / "ui-styles/real").mkdir(parents=True)
-    (library / "vfx/real").mkdir(parents=True)
+    (library / "map-refs/real").mkdir(parents=True)
     Image.new("RGB", (1600, 800), "navy").save(library / STILL)
     Image.new("RGBA", (300, 300), (255, 0, 0, 80)).save(library / SEE_THROUGH)
     frames = [Image.new("RGB", (100, 60), colour) for colour in ("red", "green", "blue", "white")]
@@ -172,7 +172,7 @@ def test_view_shows_gif_frames_side_by_side(media):
 
 
 def test_view_reports_bad_paths_without_failing_the_good_ones(media):
-    paths = ["../secret.png", "vfx/real/missing.png", "vfx/01-hit-spark/combat-fx-1.png", STILL]
+    paths = ["../secret.png", "map-refs/real/missing.png", "map-refs/01-hit-spark/combat-fx-1.png", STILL]
     result = call(media, "view_references", {"paths": paths})
     assert not result.is_error
     assert len(pictures(result)) == 1

@@ -17,19 +17,19 @@ def test_spaces_and_uppercase_are_reported():
 
 
 def test_punctuation_is_reported_once_case_is_clean():
-    [issue] = check_name("vfx/spark_01.png")
+    [issue] = check_name("map-refs/spark_01.png")
     assert "hyphen-separated" in issue.reason
 
 
 def test_a_long_name_is_reported():
     name = "a" * 81 + ".png"
-    assert any("characters" in issue.reason for issue in check_name(f"vfx/{name}"))
+    assert any("characters" in issue.reason for issue in check_name(f"map-refs/{name}"))
 
 
 def test_prefix_limits_the_scan():
     assets = [
         asset("map-refs/shrine/gate.jpg"),
-        asset("vfx/Bad Name.png"),
+        asset("logos/Bad Name.png"),
     ]
     assert check_names(assets, prefix="map-refs/") == []
-    assert len(check_names(assets, prefix="vfx/")) == 2
+    assert len(check_names(assets, prefix="logos/")) == 2

@@ -77,22 +77,22 @@ def test_dotfiles_are_ignored(tmp_path):
 
 
 def test_png_that_is_really_a_script_is_reported(tmp_path):
-    (tmp_path / "vfx/one").mkdir(parents=True)
-    (tmp_path / "vfx/one/evil.png").write_bytes(b"#!/bin/sh\nrm -rf /\n")
+    (tmp_path / "map-refs/one").mkdir(parents=True)
+    (tmp_path / "map-refs/one/evil.png").write_bytes(b"#!/bin/sh\nrm -rf /\n")
     findings = wrong_media_type(tmp_path, scan(tmp_path))
-    assert [finding.path for finding in findings] == ["vfx/one/evil.png"]
+    assert [finding.path for finding in findings] == ["map-refs/one/evil.png"]
 
 
 def test_real_images_pass_the_header_check(tmp_path):
-    (tmp_path / "vfx/one").mkdir(parents=True)
-    Image.new("RGB", (8, 8), "red").save(tmp_path / "vfx/one/real.png")
-    Image.new("RGB", (8, 8), "blue").save(tmp_path / "vfx/one/real.jpg")
+    (tmp_path / "map-refs/one").mkdir(parents=True)
+    Image.new("RGB", (8, 8), "red").save(tmp_path / "map-refs/one/real.png")
+    Image.new("RGB", (8, 8), "blue").save(tmp_path / "map-refs/one/real.jpg")
     assert wrong_media_type(tmp_path, scan(tmp_path)) == []
 
 
 def test_media_checks_are_opt_in(tmp_path):
-    (tmp_path / "vfx/one").mkdir(parents=True)
-    (tmp_path / "vfx/one/evil.png").write_bytes(b"#!/bin/sh\n")
+    (tmp_path / "map-refs/one").mkdir(parents=True)
+    (tmp_path / "map-refs/one/evil.png").write_bytes(b"#!/bin/sh\n")
     assert audit(tmp_path, scan(tmp_path), files=[]) == []
     assert audit(tmp_path, scan(tmp_path), media=True, files=[]) != []
 
