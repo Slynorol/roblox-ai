@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Building and texturing work in progress | [@sirnoobingtonnn](https://x.com/sirnoobingtonnn) | image | 2026-11-16 | [Watch](https://x.com/sirnoobingtonnn/status/2122217061506302454) |
 | Work-in-progress map screenshots | [@sirnoobingtonnn](https://x.com/sirnoobingtonnn) | image | 2026-11-02 | [Watch](https://x.com/sirnoobingtonnn/status/2117118857517089186) |
 | Early work-in-progress creature game map | [@SonariaRBLX](https://x.com/SonariaRBLX) | video | 2026-08-19 | [Watch](https://x.com/SonariaRBLX/status/2090119649845289201) |
 | Harbour on a stormy night | [@GameLoadedDev](https://x.com/GameLoadedDev) | video | 2026-08-19 | [Watch](https://x.com/GameLoadedDev/status/2090224675611640145) |
