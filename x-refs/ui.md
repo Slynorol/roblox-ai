@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Animated ability HUD | [@KentiqDev](https://x.com/KentiqDev) | video | 2026-11-06 | [Watch](https://x.com/KentiqDev/status/2118635138078908586) |
 | Persona 3 Reload style menus | [@t0kyohorror](https://x.com/t0kyohorror) | video | 2026-10-04 | [Watch](https://x.com/t0kyohorror/status/2106575543995093162) |
 | Recreated menu and loading sequence | [@tabby0x](https://x.com/tabby0x) | video | 2026-10-03 | [Watch](https://x.com/tabby0x/status/2106445716927193355) |
 | Live2D style character inside a UI | [@PunIsIntendeds](https://x.com/PunIsIntendeds) | video | 2026-10-01 | [Watch](https://x.com/PunIsIntendeds/status/2105764992792551442) |
