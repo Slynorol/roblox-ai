@@ -6,7 +6,7 @@ composition rules, not for volume.
 
 ## What is here
 
-`curated-2026-11/` holds composition studies, and the root of the folder holds a
+The root of the folder holds a
 handful of well-known Roblox thumbnails used as composition examples.
 
 ## What a thumbnail has to do

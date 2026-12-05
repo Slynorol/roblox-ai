@@ -21,7 +21,7 @@ things done well.
 
 ## What does not belong here
 
-- Single props or furniture with no environment around them. Use `style-refs/`
+- Single props or furniture with no environment around them. Use `visual-refs/`
   or `game-refs/` instead.
 - Unlit Studio viewport screenshots with the default grey baseplate visible.
 - Blurry or heavily compressed thumbnails where you cannot read the geometry.

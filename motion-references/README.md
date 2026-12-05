@@ -1,6 +1,6 @@
 # Motion references
 
-Longer frame sequences than `animations/`, sorted by what the camera or the
+Frame sequences from Roblox's creator docs, sorted by what the camera or the
 character is doing rather than by game genre.
 
 ## Folders
@@ -12,12 +12,10 @@ character is doing rather than by game genre.
 | `cutscene/` | Staged scenes with dialogue or action | Story beats, trailers |
 | `motion-sequences/` | Multi-shot sequences | Trailers, launch videos |
 
-## Why this is separate from `animations/`
+## Community examples
 
-`animations/` answers "how does this one action move". This collection answers
-"how does a sequence of actions or shots hold together". Use it when you are
-planning a trailer, an intro, a boss entrance or a multi-hit combo rather than a
-single animation.
+These frames come from Roblox's documentation. For motion made by creators,
+see [animation](../x-refs/animation.md) and [cinematics](../x-refs/cinematics.md).
 
 ## What to note
 
