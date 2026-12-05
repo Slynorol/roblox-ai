@@ -16,7 +16,8 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
-      # Only the code. The audit does not need the media, and the media is most
+      # Only the code, the post records and one small collection: the tool needs a
+      # collection folder to recognise the library. The rest of the media is most
       # of the repository.
       - uses: actions/checkout@v7
         with:
@@ -26,6 +27,8 @@ jobs:
             references
             skill
             tools
+            x-refs
+            logos
       - uses: astral-sh/setup-uv@v10.4.0
         with:
           python-version: "3.13"
