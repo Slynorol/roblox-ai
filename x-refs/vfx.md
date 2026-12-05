@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Mesh and texture practice, all hand made | [@stalvfx](https://x.com/stalvfx) | video | 2025-10-02 | [Watch](https://x.com/stalvfx/status/1973770701711774083) |
 | Animated loot chests | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2025-08-21 | [Watch](https://x.com/Kumokoiscool/status/1958644586093384115) |
 | Water surf attack, rig and effects by one creator | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2025-08-14 | [Watch](https://x.com/Kumokoiscool/status/1955956504374251616) |
 | Procedural rift effect | [@VisuallyFX](https://x.com/VisuallyFX) | video | 2025-04-16 | [Watch](https://x.com/VisuallyFX/status/1912585296874524987) |
