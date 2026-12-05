@@ -11,7 +11,7 @@ The full library is over 1 GB. To download only what you need:
 ```bash
 git clone -c core.longpaths=true --filter=blob:none --sparse https://github.com/isaiahagi/roblox-ai.git
 cd roblox-ai
-git sparse-checkout set tools skill ui-styles vfx animations
+git sparse-checkout set tools skill game-refs x-refs ui-styles
 ```
 
 Add or remove collection names on the last line. Leave out `--filter=blob:none --sparse` and the last line to get everything.
@@ -52,6 +52,8 @@ Then ask for something like *"Look at some pet shop references, then build me an
 | Tool | What it does |
 | :--- | :--- |
 | `list_collections` | Lists the collections, what each is for, and its folders |
+| `search_games` | Real games with their link, art paths and a note on the art |
+| `search_posts` | Links to posts by Roblox creators on X, by topic, category or handle |
 | `library_stats` | What this checkout downloaded, and which collections it did not |
 | `search_references` | Finds files by words in their names. `offset` pages |
 | `sample_references` | A random draw, repeatable with `seed` |
@@ -78,7 +80,10 @@ uv run --project tools roblox-refs search backpack --explain
 uv run --project tools roblox-refs show ui-styles/103-settings-menu/roblox-button-fx-1.png
 uv run --project tools roblox-refs palette map-refs/japanese-shrine-parking/shrine-gate-close-up.jpg
 uv run --project tools roblox-refs pack dark settings
-uv run --project tools roblox-refs random --collection vfx --count 4 --seed 7
+uv run --project tools roblox-refs random --collection game-refs --count 4 --seed 7
+uv run --project tools roblox-refs games horror --limit 5
+uv run --project tools roblox-refs posts cutscene --category cinematics
+uv run --project tools roblox-refs records
 uv run --project tools roblox-refs stats
 uv run --project tools roblox-refs doctor
 ```
@@ -101,10 +106,13 @@ uv run --project tools roblox-refs doctor
 | `import` | Re-encode one image into a folder, and stub a README |
 | `audit` | Cookie access, webhooks, payloads, disguised media |
 | `doctor` | `verify` and `audit` together |
+| `games` | Search real games by name, creator, genre or art note |
+| `posts` | Search linked creator posts |
+| `records` | Check every game and post record |
 
 ## How search works
 
-Search matches words in file and folder names, not what a picture shows. It handles plurals, word beginnings and synonyms (`ui`/`gui`/`hud`, `sfx`/`sound`, `inventory`/`backpack`, `map`/`environment`, and others listed in [docs/search.md](../docs/search.md)). Files in `previews/` and `game-refs/game-icons/` are named by number or ID, so search those by folder, for example `neon` or `horror`.
+Search matches words in file and folder names, not what a picture shows. It handles plurals, word beginnings and synonyms (`ui`/`gui`/`hud`, `sfx`/`sound`, `inventory`/`backpack`, `map`/`environment`, and others listed in [docs/search.md](../docs/search.md)). `games` and `posts` search the records instead of file names.
 
 ## Development
 

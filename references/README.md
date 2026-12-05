@@ -36,18 +36,9 @@ This folder is deliberately text only. It exists so that:
 
 ## A note on X (Twitter)
 
-X serves profiles publicly but gates timelines, media grids and most posts
-behind a login. That means a reference cannot be captured from X by an
-automated tool without a session, and this repository will not ask for or store
-one.
+Collected posts live in [`x-refs/`](../x-refs/) as links with a short note. Each
+one was checked against the public data X serves for embedded posts, which needs
+no account. X search and timelines need a sign-in, so finding new posts is done
+by a person, or by an assistant in that person's browser at their request.
 
-The workflow that works:
-
-1. Open the account while signed in yourself.
-2. Save the two to six frames that actually teach the technique.
-3. Drop them in a folder and run the importer described in
-   [`docs/adding-references.md`](../docs/adding-references.md).
-4. Fill in the attribution block that the importer writes for you.
-
-That keeps the library free of credentials, cookies and scraped sessions while
-still letting the references in.
+No video, image, cookie or token from X is stored here.

@@ -1,7 +1,7 @@
 # How search works
 
 `roblox-refs search` matches words in file and folder names. It does not look
-at the picture. A file called `spark.png` in `vfx/01-hit-spark/` is findable; a
+at the picture. A file called `thumb-1.jpg` in `game-refs/survival/doors/` is findable; a
 file called `image-4.png` is not, no matter what it shows.
 
 ## What a word is
@@ -20,7 +20,7 @@ Plurals lose a trailing `s`. `settings` and `setting` are the same word.
 | :--- | ---: | :--- |
 | Folder name | 4 | The folder is the subject. `horror/` should beat a file that merely mentions horror. |
 | Filename | 3 | The file is the specific shot. |
-| Collection | 1 | `vfx` matching a query for "effect" is a hint, not a hit. |
+| Collection | 1 | `map-refs` matching a query for "environment" is a hint, not a hit. |
 
 A word that is a prefix of a longer word counts for half. `explo` finds
 `explosion`. Prefixes shorter than three characters do not, so `a` does not
@@ -61,8 +61,8 @@ filename from a real hit.
 
 ## What search cannot do
 
-- It cannot find a shop screen whose file is named `roblox-10000284712.webp`.
-  Search that folder by name: `--collection game-refs --category game-icons`.
+- It cannot search inside game or post records. Use `roblox-refs games` and
+  `roblox-refs posts`, which read names, genres, creators and notes.
 - It cannot tell a good reference from a bad one. That is the curation standard.
 - It cannot read text inside an image. If the subject is not in the path, rename
   the file or put it in a folder whose name is the subject.

@@ -1,6 +1,9 @@
 # Contributing
 
 Contributions should make the library easier to search or better to learn from.
+Only real references are accepted: a named Roblox experience with its link, or
+a creator's post linked back to them. Asset-pack covers, mockups and generated
+art are not references.
 A pull request that only increases the file count will be closed.
 
 ## Before you add a file

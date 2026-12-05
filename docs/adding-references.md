@@ -16,11 +16,10 @@ does it teach" in one sentence, do not add the file.
 | The file shows | Collection |
 | :--- | :--- |
 | A screen, menu, HUD, shop, inventory, icon, button | `ui-styles/` |
-| A whole visual direction, mockup or contact sheet | `style-refs/` |
+| A game that is not in the library yet | `game-refs/<genre>/<game>/` with a `game.json` |
 | A map, environment, lighting pass, set dressing | `map-refs/` |
-| An effect, particle, impact, aura | `vfx/` |
-| A character or interface animation | `animations/` |
-| A camera move or a staged scene | `cutscenes/`, `motion-references/` |
+| A creator's post about an effect, animation or build | one line in `x-refs/<category>.jsonl` |
+| A camera or animation frame from Roblox's docs | `motion-references/` |
 | A game thumbnail or icon | `game-refs/`, `thumbnails/` |
 | Branding | `logos/` |
 | A sound | `sfx/` |
@@ -29,6 +28,18 @@ does it teach" in one sentence, do not add the file.
 If it fits none of them, it does not belong in the library. Adding a new
 top-level folder also means adding it to `COLLECTIONS` in
 `tools/src/roblox_refs/catalog.py`, or `roblox-refs verify` will reject it.
+
+## Games and posts
+
+**A game** is a folder `game-refs/<genre>/<slug>/` holding the official icon and
+thumbnails, a `game.json` and a `README.md`. Copy an existing folder, change every
+field, and record the date you read the numbers.
+
+**A post** is one line in `x-refs/<category>.jsonl` with `id`, `url`, `handle`,
+`date`, `media`, `category` and `note`, plus its row in the matching `.md` table.
+Link only. Do not commit the video or image.
+
+Then run `uv run --project tools roblox-refs records`.
 
 ## 2. Choose the folder
 
