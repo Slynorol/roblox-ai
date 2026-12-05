@@ -27,3 +27,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Sonic Speed Simulator](./sonic-speed-simulator/) | Gamefam x Sonic | 1.6B | [Play](https://www.roblox.com/games/9049840490) |
 | [Car Crushers 2 - Destruction](./car-crushers-2-destruction/) | Car Crushers Community | 1.4B | [Play](https://www.roblox.com/games/654732683) |
 | [Lumber Tycoon 2](./lumber-tycoon-2/) | Defaultio | 1.3B | [Play](https://www.roblox.com/games/13822889) |
+| [Arm Wrestle Simulator](./arm-wrestle-simulator/) | Kubo Games | 1.3B | [Play](https://www.roblox.com/games/13127800756) |
