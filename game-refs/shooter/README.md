@@ -15,3 +15,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Sniper Arena](./sniper-arena/) | 9D GAME CLUB | 387.5M | [Play](https://www.roblox.com/games/122446657157717) |
 | [BloxStrike](./bloxstrike/) | BloxStrike | 365.3M | [Play](https://www.roblox.com/games/114234929420007) |
 | [Deagle Arena](./deagle-arena/) | Deagle Arena | 356.8M | [Play](https://www.roblox.com/games/84556640895285) |
+| [Murder Duels](./murder-duels/) | Breakfast | 351.8M | [Play](https://www.roblox.com/games/120851538706364) |
