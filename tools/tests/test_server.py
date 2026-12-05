@@ -222,5 +222,5 @@ def test_search_posts_returns_links(media):
         "note": "Slash",
     }
     (media / "x-refs/vfx.jsonl").write_text(json.dumps(record), encoding="utf-8")
-    result = call(media, "search_posts", query="slash")
+    result = call(media, "search_posts", {"query": "slash"})
     assert result.structured_content["result"][0]["url"] == "https://x.com/maker/status/1"
