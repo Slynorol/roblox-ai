@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Seasonal themed menu | [@mortaluiux](https://x.com/mortaluiux) | video | 2026-11-26 | [Watch](https://x.com/mortaluiux/status/2125954285225795922) |
 | Redesigned MMO opening screen | [@ParrierDev](https://x.com/ParrierDev) | video | 2026-11-23 | [Watch](https://x.com/ParrierDev/status/2124774493130314106) |
 | Overhauled strategy game interface | [@clericythegoat](https://x.com/clericythegoat) | video | 2026-11-09 | [Watch](https://x.com/clericythegoat/status/2119743405446123847) |
 | Animated ability HUD | [@KentiqDev](https://x.com/KentiqDev) | video | 2026-11-06 | [Watch](https://x.com/KentiqDev/status/2118635138078908586) |
