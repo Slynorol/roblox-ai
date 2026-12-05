@@ -11,3 +11,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Vanguards: Embers of Justice](./vanguards-embers-of-justice/) | Kitawari | 2.1B | [Play](https://www.roblox.com/games/16146832113) |
 | [Garden Tower Defense](./garden-tower-defense/) | Garden Defenders | 844.7M | [Play](https://www.roblox.com/games/108533757090220) |
 | [SpongeBob Tower Defense](./spongebob-tower-defense/) | Krabby Krew | 694.7M | [Play](https://www.roblox.com/games/123662243100680) |
+| [Tower Heroes](./tower-heroes/) | Pixel-bit Studio | 544.4M | [Play](https://www.roblox.com/games/4646477729) |
