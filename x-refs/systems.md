@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Flight system with trails and screen effects | [@SKATERSTUDIOS](https://x.com/SKATERSTUDIOS) | video | 2026-07-27 | [Watch](https://x.com/SKATERSTUDIOS/status/2081544097391673596) |
 | Manual lathe crafting system | [@SlimyDev](https://x.com/SlimyDev) | video | 2026-07-23 | [Watch](https://x.com/SlimyDev/status/2080089635707851142) |
 | Character wings driven by SmartBone | [@W4YK3S](https://x.com/W4YK3S) | video | 2026-07-19 | [Watch](https://x.com/W4YK3S/status/2078833182992990591) |
 | Brick building system | [@SlimyDev](https://x.com/SlimyDev) | video | 2026-07-19 | [Watch](https://x.com/SlimyDev/status/2078956026355732881) |
