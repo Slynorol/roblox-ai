@@ -6,3 +6,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | :--- | :--- | ---: | :--- |
 | [My Movie](./my-movie/) | Good Ape | 646.5M | [Play](https://www.roblox.com/games/13600218266) |
 | [Clip It](./clip-it/) | Neura | 609.0M | [Play](https://www.roblox.com/games/11765402359) |
+| [Sing It! Karaoke Battles](./sing-it-karaoke-battles/) | Stupid Simple Games | 430.7M | [Play](https://www.roblox.com/games/15550215902) |
