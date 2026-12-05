@@ -5,6 +5,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
 | Quick tutorial on negative highlight frames | [@bladeofsaints](https://x.com/bladeofsaints) | video | 2025-11-20 | [Watch](https://x.com/bladeofsaints/status/1991345612458234116) |
+| Anime battlegrounds attack with animation and VFX | [@x5RtL8e9Ih5Ppwn](https://x.com/x5RtL8e9Ih5Ppwn) | video | 2025-11-20 | [Watch](https://x.com/x5RtL8e9Ih5Ppwn/status/1991573519231221938) |
 | Liquid shader | [@KatsuoDev_](https://x.com/KatsuoDev_) | video | 2025-11-06 | [Watch](https://x.com/KatsuoDev_/status/1986233357672284236) |
 | Necromancer ability set | [@KatsuoDev_](https://x.com/KatsuoDev_) | video | 2025-10-10 | [Watch](https://x.com/KatsuoDev_/status/1976446499996504346) |
 | Mesh and texture practice, all hand made | [@stalvfx](https://x.com/stalvfx) | video | 2025-10-02 | [Watch](https://x.com/stalvfx/status/1973770701711774083) |
