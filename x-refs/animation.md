@@ -4,6 +4,7 @@ Character motion, rigs and animation workflow. Links to posts by their creators 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Praying emote animation | [@NOR0i_](https://x.com/NOR0i_) | video | 2026-07-17 | [Watch](https://x.com/NOR0i_/status/2078214011770880065) |
 | The old default R15 run, recreated | [@Synween](https://x.com/Synween) | video | 2026-07-10 | [Watch](https://x.com/Synween/status/2075413164418633932) |
 | Anime-style collaboration pairing animation with VFX | [@cri_vfx](https://x.com/cri_vfx) | video | 2026-03-13 | [Watch](https://x.com/cri_vfx/status/2032592798080209382) |
 | Rigging a monster character | [@SunSoulSs](https://x.com/SunSoulSs) | video | 2026-02-15 | [Watch](https://x.com/SunSoulSs/status/2023126750658445477) |
