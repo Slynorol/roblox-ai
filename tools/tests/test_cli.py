@@ -123,6 +123,13 @@ def test_bad_root_is_a_usage_error(tmp_path, capsys):
     assert stop.value.code == 2
     assert "does not contain" in capsys.readouterr().err
 
+def test_search_can_explain_a_match(library, capsys):
+    assert main(["--root", str(library), "search", "pet", "--explain", "--limit", "1"]) == 0
+    out = capsys.readouterr().out
+    assert "pet-inventory-1.png" in out
+    assert "pet  filename  exact" in out
+
+
 def test_search_can_skip_results(library, capsys):
     # Paging past the end is reported the same way as no matches at all.
     assert main(["--root", str(library), "search", "pet", "--limit", "1", "--offset", "1"]) == 1

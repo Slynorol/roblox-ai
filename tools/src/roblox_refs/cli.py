@@ -79,6 +79,7 @@ def build_parser() -> argparse.ArgumentParser:
     search.add_argument("--limit", type=int, default=20)
     search.add_argument("--offset", type=int, default=0, help="skip this many ranked results")
     search.add_argument("--json", action="store_true", help="print results as JSON")
+    search.add_argument("--explain", action="store_true", help="say which words matched, and where")
 
     pick = commands.add_parser("random", help="pick references at random, to break out of a rut")
     pick.add_argument("--count", type=int, default=5, help="how many to pick")
@@ -269,8 +270,10 @@ def main(argv: list[str] | None = None) -> int:
                 print(asset.path)
         return 0 if picked else 1
 
-    results = SearchIndex(assets).search(
-        " ".join(args.query),
+    index = SearchIndex(assets)
+    query = " ".join(args.query)
+    results = index.search(
+        query,
         collection=args.collection,
         category=args.category,
         kind=args.kind,
@@ -278,10 +281,19 @@ def main(argv: list[str] | None = None) -> int:
         offset=args.offset,
     )
     if args.json:
-        print(json.dumps([asdict(result.asset) for result in results], indent=2))
+        rows = []
+        for result in results:
+            row = asdict(result.asset)
+            if args.explain:
+                row["why"] = index.explain(query, result.asset.path)
+            rows.append(row)
+        print(json.dumps(rows, indent=2))
     else:
         for result in results:
             print(result.asset.path)
+            if args.explain:
+                for reason in index.explain(query, result.asset.path):
+                    print(f"  {reason['word']}  {reason['field']}  {reason['match']}")
     return 0 if results else 1
 
 
