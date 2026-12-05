@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| H.264 and AAC playback implemented in-engine | [@IzakDevOfficial](https://x.com/IzakDevOfficial) | video | 2026-05-24 | [Watch](https://x.com/IzakDevOfficial/status/2058557958875660398) |
 | Building with procedural models | [@dub_dino](https://x.com/dub_dino) | video | 2026-05-18 | [Watch](https://x.com/dub_dino/status/2056252879590330669) |
 | Destruction and weapon combat together | [@0_dangerzone_0](https://x.com/0_dangerzone_0) | video | 2026-04-18 | [Watch](https://x.com/0_dangerzone_0/status/2045470849109827977) |
 | Horse riding system for an RPG | [@cri_vfx](https://x.com/cri_vfx) | video | 2026-03-31 | [Watch](https://x.com/cri_vfx/status/2039098049532662227) |
