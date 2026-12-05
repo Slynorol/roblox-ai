@@ -4,6 +4,7 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Smoother third-person camera movement | [@_3Leon](https://x.com/_3Leon) | video | 2022-02-27 | [Watch](https://x.com/_3Leon/status/1497926086100979713) |
 | Procedural gun aiming layered over existing animations | [@BelowNatural](https://x.com/BelowNatural) | video | 2022-02-24 | [Watch](https://x.com/BelowNatural/status/1496938476444467201) |
 | Traversal ability for crossing terrain | [@RB_Nostalgia](https://x.com/RB_Nostalgia) | video | 2021-10-06 | [Watch](https://x.com/RB_Nostalgia/status/1445866128312438788) |
 | Weapon that is half shield, half gun | [@willowthedumb](https://x.com/willowthedumb) | video | 2020-11-04 | [Watch](https://x.com/willowthedumb/status/1323790323231895560) |
