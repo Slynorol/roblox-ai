@@ -62,6 +62,7 @@ def test_exposes_every_tool(media):
         "palette_reference",
         "search_games",
         "search_posts",
+        "view_post",
         "view_references",
     ]
 
@@ -224,3 +225,19 @@ def test_search_posts_returns_links(media):
     (media / "x-refs/vfx.jsonl").write_text(json.dumps(record), encoding="utf-8")
     result = call(media, "search_posts", {"query": "slash"})
     assert result.structured_content["result"][0]["url"] == "https://x.com/maker/status/1"
+
+
+def test_view_post_shows_downloaded_stills(media):
+    record = {
+        "id": "1",
+        "url": "https://x.com/maker/status/1",
+        "handle": "maker",
+        "category": "vfx",
+        "note": "Slash",
+    }
+    (media / "x-refs/media/vfx").mkdir(parents=True)
+    (media / "x-refs/vfx.jsonl").write_text(json.dumps(record), encoding="utf-8")
+    before = call(media, "view_post", {"post_id": "1"})
+    assert "not downloaded" in text(before)
+    Image.new("RGB", (64, 36), "red").save(media / "x-refs/media/vfx/1-1.jpg")
+    assert len(pictures(call(media, "view_post", {"post_id": "1"}))) == 1

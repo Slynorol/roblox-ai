@@ -12,6 +12,7 @@ from PIL import UnidentifiedImageError
 
 from .catalog import COLLECTIONS, describe_collections, find_root, resolve_asset, scan
 from .details import describe
+from .media import local_media
 from .palette import extract_library
 from .records import load_games, load_posts
 from .records import search_games as find_games
@@ -31,8 +32,9 @@ screenshots and sound effects, plus real Roblox games and creator posts.
 
 For genre or thumbnail questions use search_games. For how something should
 move or feel (VFX, animation, UI, maps) use search_posts and give the user the
-links: the posts are videos on X that you cannot watch, so describe them only
-by their note.
+links. If the media was downloaded (roblox-refs fetch), each result lists its
+files and view_post shows the images and video poster frames. Do not claim to
+have watched a video you only saw a still from.
 
 Look before you design: search_references to find candidates, then
 view_references on the 2-6 most relevant ones. describe_reference answers size
@@ -183,7 +185,7 @@ def create_server(root: Path) -> MCPServer:
     def search_posts(
         query: str = "", category: str = "", handle: str = "", limit: int = 10
     ) -> list[dict]:
-        """Find posts by Roblox creators on X, newest first. Links only.
+        """Find posts by Roblox creators on X, newest first, with any downloaded files.
 
         Args:
             query: Words in the note or handle, e.g. "rain" or "cutscene".
@@ -192,7 +194,46 @@ def create_server(root: Path) -> MCPServer:
             handle: Only this creator.
             limit: Maximum results, up to 50.
         """
-        return find_posts(posts, query, category, handle, min(max(limit, 1), MAX_RESULTS))
+        found = find_posts(posts, query, category, handle, min(max(limit, 1), MAX_RESULTS))
+        return [{**post, "files": local_media(root, post)} for post in found]
+
+    @server.tool(structured_output=False)
+    def view_post(post_id: str, max_size: int = 768) -> list:
+        """Look at the downloaded images and video poster frames of one post.
+
+        Videos are returned as file locations. Posts whose media has not been
+        downloaded return their link and how to fetch them.
+
+        Args:
+            post_id: The id from search_posts.
+            max_size: Longest side of each returned image in pixels (128-2048).
+        """
+        post = next((item for item in posts if item.get("id") == post_id), None)
+        if post is None:
+            raise ToolError(f"no post with id {post_id!r}")
+        files = local_media(root, post)
+        if not files:
+            return [
+                f"{post['url']}: not downloaded. Run: roblox-refs fetch --handle {post['handle']}"
+            ]
+        content: list = [f"{post['url']}  {post['note']}"]
+        shown = 0
+        for relative in files:
+            file = root / relative
+            if file.suffix == ".mp4":
+                content.append(f"{relative}: video. File: {file.resolve()}")
+                continue
+            if shown == MAX_VIEW:
+                continue
+            try:
+                data, image_format, note = render_preview(file, max_size)
+            except (OSError, UnidentifiedImageError) as error:
+                content.append(f"{relative}: could not read the image ({error})")
+                continue
+            shown += 1
+            content.append(f"{relative} ({note})")
+            content.append(Image(data=data, format=image_format))
+        return content
 
     @server.tool(structured_output=False)
     def view_references(paths: list[str], max_size: int = 768) -> list:
