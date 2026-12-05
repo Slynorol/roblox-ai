@@ -5,6 +5,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
 | MMO map with quests | [@ParrierDev](https://x.com/ParrierDev) | video | 2026-11-30 | [Watch](https://x.com/ParrierDev/status/2127381738532086088) |
+| Before and after of a scene | [@meepcell](https://x.com/meepcell) | image | 2026-11-30 | [Watch](https://x.com/meepcell/status/2127405666067423527) |
 | Underwater facility build | [@rblx_valid](https://x.com/rblx_valid) | image | 2026-11-26 | [Watch](https://x.com/rblx_valid/status/2126032296067383664) |
 | Architectural building work | [@fltrident](https://x.com/fltrident) | image | 2026-11-26 | [Watch](https://x.com/fltrident/status/2126088878889017593) |
 | Before and after of light attenuation | [@conwaytaylor2](https://x.com/conwaytaylor2) | image | 2026-11-18 | [Watch](https://x.com/conwaytaylor2/status/2122973609983385898) |
