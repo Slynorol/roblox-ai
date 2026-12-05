@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Free control prompt icon pack | [@Pixlyee](https://x.com/Pixlyee) | image | 2026-11-29 | [Watch](https://x.com/Pixlyee/status/2127174647120834833) |
 | Seasonal themed menu | [@mortaluiux](https://x.com/mortaluiux) | video | 2026-11-26 | [Watch](https://x.com/mortaluiux/status/2125954285225795922) |
 | Redesigned MMO opening screen | [@ParrierDev](https://x.com/ParrierDev) | video | 2026-11-23 | [Watch](https://x.com/ParrierDev/status/2124774493130314106) |
 | Overhauled strategy game interface | [@clericythegoat](https://x.com/clericythegoat) | video | 2026-11-09 | [Watch](https://x.com/clericythegoat/status/2119743405446123847) |
