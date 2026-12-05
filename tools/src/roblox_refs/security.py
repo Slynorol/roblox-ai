@@ -64,6 +64,7 @@ ALLOWED_SUFFIXES = (
         ".mdc",
         ".txt",
         ".json",
+        ".jsonl",
         ".jsonc",
         ".toml",
         ".lock",
