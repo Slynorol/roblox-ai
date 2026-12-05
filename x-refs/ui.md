@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Recreated menu and loading sequence | [@tabby0x](https://x.com/tabby0x) | video | 2026-10-03 | [Watch](https://x.com/tabby0x/status/2106445716927193355) |
 | Live2D style character inside a UI | [@PunIsIntendeds](https://x.com/PunIsIntendeds) | video | 2026-10-01 | [Watch](https://x.com/PunIsIntendeds/status/2105764992792551442) |
 | Faux 3D interface | [@Niki_Interface](https://x.com/Niki_Interface) | video | 2026-08-27 | [Watch](https://x.com/Niki_Interface/status/2093003442532810807) |
 | Shooter HUD in action | [@yuabbish](https://x.com/yuabbish) | video | 2026-08-10 | [Watch](https://x.com/yuabbish/status/2086676061824176435) |
