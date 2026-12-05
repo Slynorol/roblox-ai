@@ -48,7 +48,7 @@ def text(result):
     return "\n".join(block.text for block in result.content if block.type == "text")
 
 
-def test_exposes_the_three_tools(media):
+def test_exposes_every_tool(media):
     async def run():
         async with Client(create_server(media)) as client:
             return await client.list_tools()
@@ -60,6 +60,8 @@ def test_exposes_the_three_tools(media):
         "sample_references",
         "describe_reference",
         "palette_reference",
+        "search_games",
+        "search_posts",
         "view_references",
     ]
 
@@ -206,3 +208,19 @@ def test_serves_over_stdio(media):
 
     result = asyncio.run(asyncio.wait_for(run(), timeout=60))
     assert len(pictures(result)) == 1
+
+
+def test_search_posts_returns_links(media):
+    (media / "x-refs").mkdir()
+    record = {
+        "id": "1",
+        "url": "https://x.com/maker/status/1",
+        "handle": "maker",
+        "date": "2026-01-01",
+        "media": "video",
+        "category": "vfx",
+        "note": "Slash",
+    }
+    (media / "x-refs/vfx.jsonl").write_text(json.dumps(record), encoding="utf-8")
+    result = call(media, "search_posts", query="slash")
+    assert result.structured_content["result"][0]["url"] == "https://x.com/maker/status/1"
