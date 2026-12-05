@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| DOORS Figure cutscene reworked to suit the monster | [@testobrit](https://x.com/testobrit) | video | 2023-02-04 | [Watch](https://x.com/testobrit/status/1621799455061065728) |
 | PLS DONATE trailer collaboration | [@Shift4D](https://x.com/Shift4D) | video | 2023-01-28 | [Watch](https://x.com/Shift4D/status/1619464103290077185) |
 | SharkBite 2 official trailer | [@AbracadabraRBLX](https://x.com/AbracadabraRBLX) | video | 2022-10-08 | [Watch](https://x.com/AbracadabraRBLX/status/1578777377429082114) |
 | Boss parry cutscene | [@Aaroncyyy](https://x.com/Aaroncyyy) | video | 2022-09-18 | [Watch](https://x.com/Aaroncyyy/status/1571530956271681538) |
