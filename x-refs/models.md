@@ -4,6 +4,7 @@ Characters, props, vehicles and modelling workflow. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Knight starting class design | [@_r_Link](https://x.com/_r_Link) | video | 2026-09-04 | [Watch](https://x.com/_r_Link/status/2095774275135250438) |
 | Layered clothing jacket | [@jaidensleeps](https://x.com/jaidensleeps) | image | 2026-04-27 | [Watch](https://x.com/jaidensleeps/status/2048687606435557694) |
 | Themed hammer pack | [@Galaxy_2090_2](https://x.com/Galaxy_2090_2) | video | 2026-04-19 | [Watch](https://x.com/Galaxy_2090_2/status/2045721410606354496) |
 | Free low-poly pickaxe models | [@Deheart_lullaby](https://x.com/Deheart_lullaby) | video | 2026-02-27 | [Watch](https://x.com/Deheart_lullaby/status/2027188739332575639) |
