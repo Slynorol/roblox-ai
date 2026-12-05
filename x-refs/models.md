@@ -4,6 +4,7 @@ Characters, props, vehicles and modelling workflow. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Hand-painted model at 280 triangles | [@SkadoinkNoodle](https://x.com/SkadoinkNoodle) | image | 2026-02-17 | [Watch](https://x.com/SkadoinkNoodle/status/2023807565549761011) |
 | Ennard full model preview | [@CIouderr1](https://x.com/CIouderr1) | image | 2026-02-11 | [Watch](https://x.com/CIouderr1/status/2021634725430153540) |
 | Springtrap model preview | [@CIouderr1](https://x.com/CIouderr1) | video | 2025-11-28 | [Watch](https://x.com/CIouderr1/status/1994229474984915431) |
 | Official: Cube 3D mesh generation update | [@Roblox](https://x.com/Roblox) | video | 2025-07-21 | [Watch](https://x.com/Roblox/status/1947369075656823243) |
