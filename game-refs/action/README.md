@@ -15,3 +15,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [MVSD / Murderers VS Sheriffs Duels](./mvsd-murderers-vs-sheriffs-duels/) | RED21 Games | 2.8B | [Play](https://www.roblox.com/games/12355337193) |
 | [Mad City: Chapter 2](./mad-city-chapter-2/) | Schwifty Studios | 2.6B | [Play](https://www.roblox.com/games/1224212277) |
 | [Murderers VS Sheriffs](./murderers-vs-sheriffs/) | MVS Duels Community | 2.2B | [Play](https://www.roblox.com/games/135856908115931) |
+| [Funky Friday](./funky-friday/) | Lyte Interactive | 2.0B | [Play](https://www.roblox.com/games/6447798030) |
