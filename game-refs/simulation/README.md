@@ -43,3 +43,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Anime Card Clash](./anime-card-clash/) | RNG Lab | 550.1M | [Play](https://www.roblox.com/games/110829983956014) |
 | [Plane Crazy](./plane-crazy/) | Plane Crazy Developers | 518.3M | [Play](https://www.roblox.com/games/166986752) |
 | [Break and Steal an Egg](./break-and-steal-an-egg/) | ILGames x Eggs | 517.5M | [Play](https://www.roblox.com/games/114326934417838) |
+| [Sell Lemons](./sell-lemons/) | BloxByte Games | 507.9M | [Play](https://www.roblox.com/games/79268393072444) |
