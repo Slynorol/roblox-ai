@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Cosmic transformation for a battlegrounds character | [@ILoveMrCool](https://x.com/ILoveMrCool) | video | 2026-05-17 | [Watch](https://x.com/ILoveMrCool/status/2056025883668840819) |
 | Stylised waterfalls | [@icedxmon1](https://x.com/icedxmon1) | video | 2026-04-11 | [Watch](https://x.com/icedxmon1/status/2043001216158851274) |
 | Vampire moveset work in progress | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-04-09 | [Watch](https://x.com/Kumokoiscool/status/2042315676455452784) |
 | Older ability set based on the character Skirk | [@KatsuoDev_](https://x.com/KatsuoDev_) | video | 2026-03-29 | [Watch](https://x.com/KatsuoDev_/status/2038398075157278758) |
