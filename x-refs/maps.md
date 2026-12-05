@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Official: texture streaming rollout | [@Roblox](https://x.com/Roblox) | video | 2025-12-12 | [Watch](https://x.com/Roblox/status/1999556509940760782) |
 | Third uncaptioned environment clip | [@wuusai](https://x.com/wuusai) | video | 2025-11-28 | [Watch](https://x.com/wuusai/status/1994436128980762759) |
 | Second uncaptioned environment clip | [@wuusai](https://x.com/wuusai) | video | 2025-10-12 | [Watch](https://x.com/wuusai/status/1977396340226183431) |
 | The extended lighting range in use | [@Fluorlite](https://x.com/Fluorlite) | video | 2025-09-25 | [Watch](https://x.com/Fluorlite/status/1971008046139871564) |
