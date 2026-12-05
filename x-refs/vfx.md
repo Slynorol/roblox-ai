@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Vampire moveset work in progress | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-04-09 | [Watch](https://x.com/Kumokoiscool/status/2042315676455452784) |
 | Older ability set based on the character Skirk | [@KatsuoDev_](https://x.com/KatsuoDev_) | video | 2026-03-29 | [Watch](https://x.com/KatsuoDev_/status/2038398075157278758) |
 | Ability VFX for Jujutsu Shenanigans that goes beyond emitters | [@beanie_not](https://x.com/beanie_not) | video | 2026-03-20 | [Watch](https://x.com/beanie_not/status/2035081794781884835) |
 | Effect built in about ninety minutes | [@ItsmoxVFX](https://x.com/ItsmoxVFX) | video | 2026-03-06 | [Watch](https://x.com/ItsmoxVFX/status/2030034344396701891) |
