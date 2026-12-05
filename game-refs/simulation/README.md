@@ -26,3 +26,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Theme Park Tycoon 2](./theme-park-tycoon-2/) | Den_S | 1.6B | [Play](https://www.roblox.com/games/69184822) |
 | [Sonic Speed Simulator](./sonic-speed-simulator/) | Gamefam x Sonic | 1.6B | [Play](https://www.roblox.com/games/9049840490) |
 | [Car Crushers 2 - Destruction](./car-crushers-2-destruction/) | Car Crushers Community | 1.4B | [Play](https://www.roblox.com/games/654732683) |
+| [Lumber Tycoon 2](./lumber-tycoon-2/) | Defaultio | 1.3B | [Play](https://www.roblox.com/games/13822889) |
