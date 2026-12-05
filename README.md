@@ -34,7 +34,7 @@
 
 <ul>
   <li><strong>259 real games</strong> across 15 genres, each with its official icon and thumbnails, a play link, player numbers and a note on what its art does well.</li>
-  <li><strong>330 posts by 243 creators on X</strong> covering VFX, animation, maps, UI, systems, cinematics and more.</li>
+  <li><strong>328 posts by 242 creators on X</strong> covering VFX, animation, maps, UI, systems, cinematics and more, each with a preview picture and a one-command download of its video or images.</li>
   <li><strong>Roblox interface captures, creator docs images and CC0 sound effects.</strong></li>
   <li><strong>A search tool and MCP server</strong>, plus ready-made instructions for popular coding agents.</li>
 </ul>
@@ -75,7 +75,12 @@ and explain how to test the result.</code></pre>
 
 <h2 id="creator-posts-on-x">Creator posts on X</h2>
 
-<p>Links to work by Roblox developers, grouped by what you can learn from it. Every link was checked against the public data X serves for embedded posts. Nothing is downloaded or re-hosted: the work stays with its creator.</p>
+<p>Work by Roblox developers, grouped by what you can learn from it. Each category page shows a preview of every post. The videos and images are not committed here: they belong to their creators. Download them to your own machine to watch them or hand them to your assistant:</p>
+
+<pre lang="bash"><code>uv run --project tools roblox-refs fetch                 # all of it, about 1.7 GB at 720p
+uv run --project tools roblox-refs fetch --category vfx  # one category</code></pre>
+
+<p>Files land in <code>x-refs/media/</code>, which Git ignores.</p>
 
 | Category | Category | Category |
 | :--- | :--- | :--- |

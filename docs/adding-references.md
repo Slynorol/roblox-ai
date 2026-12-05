@@ -36,8 +36,9 @@ thumbnails, a `game.json` and a `README.md`. Copy an existing folder, change eve
 field, and record the date you read the numbers.
 
 **A post** is one line in `x-refs/<category>.jsonl` with `id`, `url`, `handle`,
-`date`, `media`, `category` and `note`, plus its row in the matching `.md` table.
-Link only. Do not commit the video or image.
+`date`, `media`, `category`, `note` and `preview` (the post's own picture on
+`pbs.twimg.com`), plus its row in the matching `.md` table. Do not commit the
+video or image: `roblox-refs fetch` downloads them locally.
 
 Then run `uv run --project tools roblox-refs records`.
 

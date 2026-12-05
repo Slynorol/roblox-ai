@@ -118,9 +118,9 @@ The repository holds links to the posts, not their media. Download the media to
 your own machine with:
 
 ```bash
-uv run --project tools roblox-refs fetch                      # everything, about 2.7 GB at 720p
+uv run --project tools roblox-refs fetch                      # everything, about 1.7 GB at 720p
 uv run --project tools roblox-refs fetch --category vfx       # one category
-uv run --project tools roblox-refs fetch --quality 360        # about 1.1 GB for everything
+uv run --project tools roblox-refs fetch --quality 360        # smaller files
 ```
 
 Files land in `x-refs/media/<category>/`, named by post ID. Git ignores that

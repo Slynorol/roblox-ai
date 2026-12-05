@@ -3,6 +3,15 @@
 Notable changes to the tools and the documentation. Reference images are not
 listed individually; their folder README is the record.
 
+## 0.4.0 - 2026-12-05
+
+- `roblox-refs fetch` downloads the videos and images behind the X posts into
+  `x-refs/media/`, which Git ignores.
+- Category pages show a preview picture for every post.
+- The MCP server lists downloaded files and adds `view_post`.
+- Post notes checked against still frames: 40 corrected, 2 posts recategorised,
+  2 removed.
+
 ## 0.3.0 - 2026-12-05
 
 ### Real references only

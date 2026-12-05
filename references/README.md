@@ -41,4 +41,5 @@ one was checked against the public data X serves for embedded posts, which needs
 no account. X search and timelines need a sign-in, so finding new posts is done
 by a person, or by an assistant in that person's browser at their request.
 
-No video, image, cookie or token from X is stored here.
+No video, image, cookie or token from X is committed here. `roblox-refs fetch`
+downloads media into `x-refs/media/` on your own machine, which Git ignores.

@@ -42,8 +42,9 @@ If the user has a fixed house style, that style wins; use the library only for l
 - `roblox-refs games <words>`, or the `search_games` MCP tool: real Roblox
   experiences with their link, official art and a note on what the art does well.
 - `roblox-refs posts <words>`, or `search_posts`: posts by Roblox creators on X.
-  Most are videos you cannot watch. Give the user the links and describe each
-  one only by its note.
+- `roblox-refs fetch --category <name>` downloads their videos and images into
+  `x-refs/media/` (ask first: it is large). Then open the files, or use the
+  `view_post` MCP tool. If you only saw a still, do not describe the motion.
 
 Find images fast with Glob, e.g. `<path-to-roblox-ai>/ui-styles/**/*shop*`.
 
