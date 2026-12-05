@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Cutscene built in about two hours, with VFX and sound | [@Malvfx](https://x.com/Malvfx) | video | 2026-07-19 | [Watch](https://x.com/Malvfx/status/2078799653122736196) |
 | Part of an Ichigo cutscene, strong lighting and colour | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-06-30 | [Watch](https://x.com/Kumokoiscool/status/2072067243131744448) |
 | Opening cutscene for an act of Threadville | [@supernob12three](https://x.com/supernob12three) | video | 2026-06-22 | [Watch](https://x.com/supernob12three/status/2069128215835386096) |
 | Anime Expeditions cutscene snippet with sound | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-06-15 | [Watch](https://x.com/Kumokoiscool/status/2066541989139493130) |
