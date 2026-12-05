@@ -19,3 +19,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Turbo Soccer](./turbo-soccer/) | Turbo Soccer | 279.1M | [Play](https://www.roblox.com/games/101880234193261) |
 | [Midnight Racing: Tokyo](./midnight-racing-tokyo/) | devGem | 188.6M | [Play](https://www.roblox.com/games/3339374541) |
 | [Practical Basketball](./practical-basketball/) | Practical's Games | 181.3M | [Play](https://www.roblox.com/games/80681221431821) |
+| [Ragdoll Soccer](./ragdoll-soccer/) | Ragdoll Athletics | 118.9M | [Play](https://www.roblox.com/games/106931373443671) |
