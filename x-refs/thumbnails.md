@@ -4,6 +4,7 @@ GFX, game covers and icon art. Links to posts by their creators on X, newest fir
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Boss lineup artwork | [@Gab7497](https://x.com/Gab7497) | image | 2026-08-17 | [Watch](https://x.com/Gab7497/status/2089327049198502276) |
 | Skin crate promotional thumbnail | [@Gab7497](https://x.com/Gab7497) | image | 2026-06-24 | [Watch](https://x.com/Gab7497/status/2069626460227158402) |
 | Character render | [@Datav01d](https://x.com/Datav01d) | image | 2026-05-16 | [Watch](https://x.com/Datav01d/status/2055487093267136559) |
 | Brand collaboration thumbnail | [@DevRubenio](https://x.com/DevRubenio) | image | 2025-11-22 | [Watch](https://x.com/DevRubenio/status/1992295653305622793) |
