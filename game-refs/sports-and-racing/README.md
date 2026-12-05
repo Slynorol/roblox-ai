@@ -5,3 +5,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | Game | Creator | Visits | Link |
 | :--- | :--- | ---: | :--- |
 | [Blue Lock: Rivals](./blue-lock-rivals/) | Blue Lock Rivals Unofficial Fans | 5.1B | [Play](https://www.roblox.com/games/18668065416) |
+| [Volleyball Legends](./volleyball-legends/) | Volleyball Game Group | 4.2B | [Play](https://www.roblox.com/games/73956553001240) |
