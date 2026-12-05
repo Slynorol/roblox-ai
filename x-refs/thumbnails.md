@@ -4,6 +4,7 @@ GFX, game covers and icon art. Links to posts by their creators on X, newest fir
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Tower Defense Simulator update thumbnail | [@JAAZIAR_](https://x.com/JAAZIAR_) | image | 2021-11-30 | [Watch](https://x.com/JAAZIAR_/status/1465817477800087554) |
 | Build-themed Bloxburg thumbnail | [@SoftGB](https://x.com/SoftGB) | image | 2021-09-01 | [Watch](https://x.com/SoftGB/status/1433067366871486470) |
 | Work-themed Bloxburg thumbnail | [@SoftGB](https://x.com/SoftGB) | image | 2021-08-31 | [Watch](https://x.com/SoftGB/status/1432704884445519883) |
 | Arsenal seasonal thumbnail | [@JAAZIAR_](https://x.com/JAAZIAR_) | image | 2021-07-07 | [Watch](https://x.com/JAAZIAR_/status/1412592750524997632) |
