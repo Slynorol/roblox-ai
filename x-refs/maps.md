@@ -6,6 +6,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 | :--- | :--- | :--- | :--- | :--- |
 | Stained glass window lighting experiment | [@ShoreofOblivion](https://x.com/ShoreofOblivion) | image | 2026-12-02 | [Watch](https://x.com/ShoreofOblivion/status/2127965515750723933) |
 | Castle build | [@vexbop](https://x.com/vexbop) | video | 2026-12-02 | [Watch](https://x.com/vexbop/status/2127987088809504922) |
+| Lighting practice | [@MekuRbx](https://x.com/MekuRbx) | image | 2026-12-02 | [Watch](https://x.com/MekuRbx/status/2128073203675267526) |
 | Colour grading with LUTs | [@PoptartNoahh](https://x.com/PoptartNoahh) | video | 2026-12-01 | [Watch](https://x.com/PoptartNoahh/status/2127790814331797933) |
 | MMO map with quests | [@ParrierDev](https://x.com/ParrierDev) | video | 2026-11-30 | [Watch](https://x.com/ParrierDev/status/2127381738532086088) |
 | Before and after of a scene | [@meepcell](https://x.com/meepcell) | image | 2026-11-30 | [Watch](https://x.com/meepcell/status/2127405666067423527) |
