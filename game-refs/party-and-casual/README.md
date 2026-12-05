@@ -13,3 +13,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Regretevator](./regretevator/) | The Axolotl Sun | 271.5M | [Play](https://www.roblox.com/games/4972273297) |
 | [Ball VS Ball](./ball-vs-ball/) | ATYS 3 | 223.9M | [Play](https://www.roblox.com/games/96510596525082) |
 | [Hot Potato](./hot-potato/) | Potato Experience | 98.2M | [Play](https://www.roblox.com/games/72001091182267) |
+| [Trivia! Roblox Game Show](./trivia-roblox-game-show/) | L27 Dev | 58.4M | [Play](https://www.roblox.com/games/5946155382) |
