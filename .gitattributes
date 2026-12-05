@@ -14,6 +14,7 @@
 
 # Prose and code stay text, with the line endings the working tree already uses.
 *.md text
+*.jsonl text
 *.py text
 *.ts text
 *.luau text

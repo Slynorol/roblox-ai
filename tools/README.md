@@ -53,7 +53,8 @@ Then ask for something like *"Look at some pet shop references, then build me an
 | :--- | :--- |
 | `list_collections` | Lists the collections, what each is for, and its folders |
 | `search_games` | Real games with their link, art paths and a note on the art |
-| `search_posts` | Links to posts by Roblox creators on X, by topic, category or handle |
+| `search_posts` | Posts by Roblox creators on X, by topic, category or handle, with downloaded files |
+| `view_post` | Shows a downloaded post's images and video poster frames |
 | `library_stats` | What this checkout downloaded, and which collections it did not |
 | `search_references` | Finds files by words in their names. `offset` pages |
 | `sample_references` | A random draw, repeatable with `seed` |
@@ -109,6 +110,23 @@ uv run --project tools roblox-refs doctor
 | `games` | Search real games by name, creator, genre or art note |
 | `posts` | Search linked creator posts |
 | `records` | Check every game and post record |
+| `fetch` | Download the videos and images behind the posts (uses the network) |
+
+## Get the videos and images
+
+The repository holds links to the posts, not their media. Download the media to
+your own machine with:
+
+```bash
+uv run --project tools roblox-refs fetch                      # everything, about 2.7 GB at 720p
+uv run --project tools roblox-refs fetch --category vfx       # one category
+uv run --project tools roblox-refs fetch --quality 360        # about 1.1 GB for everything
+```
+
+Files land in `x-refs/media/<category>/`, named by post ID. Git ignores that
+folder. Running it again only fetches what is missing. A post its author has
+deleted is reported and skipped. The media belongs to its creators: use it to
+study, and do not republish it.
 
 ## How search works
 
