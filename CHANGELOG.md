@@ -1,0 +1,45 @@
+# Changelog
+
+Notable changes to the tools and the documentation. Reference images are not
+listed individually; their folder README is the record.
+
+## Unreleased
+
+### Search and inspection
+
+- `search` pages with `--offset` and explains a hit with `--explain`.
+- Synonyms cover the words people actually type: hud, backpack, environment,
+  atmosphere, temple, motion.
+- `show` describes one file: dimensions, frames, size, content hash.
+- `palette` extracts a colour script from one image.
+- `pack` writes a short context pack for a model that cannot browse.
+- `random` draws a repeatable sample so search is not the only way to look.
+- `preview` writes a downscaled copy. `sheet` writes a contact sheet.
+
+### Library health
+
+- `stats` reports size and which collections a sparse checkout did not download.
+- `duplicates` finds files stored more than once, hashing only size collisions.
+- `verify` reports media outside the catalog, missing collection READMEs, empty
+  files, and optionally images that will not decode.
+- `names` reports filenames that break the curation standard.
+- `coverage` reports subject folders with media and no README.
+- `audit` fails on cookie access, browser storage, webhooks, dynamic evaluation,
+  shell-outs, download-and-execute one-liners, embedded payloads, unexpected
+  extensions, and media whose header does not match its extension.
+
+### Agents
+
+- Drop-in integrations for Claude Code, Codex, Antigravity, OpenCode, Grok CLI,
+  Grok Build / Cursor, and local models, generated from one core prompt.
+- The MCP server can list, search, page, sample, describe, view and report
+  coverage. It refuses paths outside the catalog.
+
+### Documentation
+
+- Every collection has a README.
+- `map-refs/` is a collection, with a worked breakdown of the shrine parking lot.
+- `references/` indexes the creators to study, and the curation standard.
+- `docs/` covers adding a reference, search, scale, lighting and the glossary.
+- `SECURITY.md` states what the repository will never contain, and CI runs the
+  audit so the statement is checked.
