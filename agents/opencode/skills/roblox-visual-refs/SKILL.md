@@ -1,6 +1,6 @@
 ---
 name: roblox-visual-refs
-description: Local library of 12,000+ Roblox reference images plus sound effects (GUI styles, HUDs, icons, buttons, game thumbnails by genre, logos, VFX, animation, cutscenes, map references, Roblox docs screenshots). Use BEFORE designing or building any Roblox GUI, menu, HUD, icon, button, shop, thumbnail, logo, VFX, animation or map, to look at real examples instead of guessing a style.
+description: Local library of real Roblox game art, interface captures, creator posts on X and sound effects (GUI styles, HUDs, icons, buttons, game thumbnails by genre, logos, VFX, animation, cutscenes, map references, Roblox docs screenshots). Use BEFORE designing or building any Roblox GUI, menu, HUD, icon, button, shop, thumbnail, logo, VFX, animation or map, to look at real examples instead of guessing a style.
 ---
 
 # Roblox visual reference library
@@ -27,22 +27,28 @@ layout and composition ideas.
 ## Where to look
 
 | Task | Folder |
-| :-- | :-- |
-| Whole GUI look (simulator, candy, glass, neon, medieval, pixel, dark pro...) | `ui-styles/`, `previews/*-user-interface/` |
-| Simulator / stud-style menus, shops, buttons | `visual-refs/studs-ui/simulator-games/`, `visual-refs/studs-ui/original/` |
-| Icons | `visual-refs/icons/`, `previews/icons-user-interface/` |
-| Buttons | `previews/buttons-user-interface/`, `ui-styles/10-chunky-candy-buttons/` |
-| Specific screens | `ui-styles/103-settings-menu/`, `ui-styles/111-codes-redeem-box/`, `ui-styles/108-damage-numbers/` |
-| Style per genre (mockups, contact sheets) | `style-refs/` |
-| Maps, environments, lighting passes | `map-refs/`, `previews/nature-user-interface/` |
-| Game thumbnails / icons by genre | `game-refs/`, `thumbnails/` |
-| Logos | `logos/` |
-| VFX (hit spark, slash, fireball, aura, level-up, portal...) | `vfx/`, `previews/vfx-*/`, `previews/effects-*/` |
-| Animation (UI hover/tab switch, combat, run cycle) | `animations/`, `previews/animation-*/`, `motion-references/animation/` |
-| Camera work, cutscenes, dialogue | `cutscenes/`, `motion-references/`, `previews/cinematic/` |
-| Loading / intro screens | `previews/loading/`, `previews/intro/` |
-| How a Roblox Studio feature looks | `roblox-docs/` |
-| Sound effects (clicks, rewards, impacts, whooshes, magic...) | `sfx/cc0-audio/` |
+| :--- | :--- |
+| What a genre looks like (official icons and thumbnails) | `game-refs/`, `thumbnails/` |
+| Real in-game menus, shops and HUDs | `ui-styles/` |
+| Stud HUDs and sports menus | `visual-refs/studs-ui/`, `visual-refs/sports/` |
+| Icons and logos | `visual-refs/icons/`, `logos/` |
+| Maps, environments, lighting | `map-refs/`, `x-refs/maps.md` |
+| VFX | `x-refs/vfx.md` |
+| Animation and combat feel | `x-refs/animation.md`, `x-refs/combat.md`, `motion-references/animation/` |
+| Cutscenes and camera | `x-refs/cinematics.md`, `motion-references/camera/` |
+| Interface motion and tooling | `x-refs/ui.md` |
+| Models | `x-refs/models.md` |
+| Systems and physics | `x-refs/systems.md` |
+| Studio feature screenshots | `roblox-docs/` |
+| Sound | `sfx/cc0-audio/` (CC0), `x-refs/audio.md` |
+
+## Real games and creator posts
+
+- `roblox-refs games <words>`, or the `search_games` MCP tool: real Roblox
+  experiences with their link, official art and a note on what the art does well.
+- `roblox-refs posts <words>`, or `search_posts`: posts by Roblox creators on X.
+  Most are videos you cannot watch. Give the user the links and describe each
+  one only by its note.
 
 ## Rules
 

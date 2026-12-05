@@ -17,20 +17,15 @@ import path from "node:path"
 import { Plugin } from "@opencode/plugin"
 
 const COLLECTIONS: Record<string, string> = {
-  animations: "Animation and interface motion",
-  cutscenes: "Camera framing and dialogue staging",
-  "game-refs": "Thumbnails and icons by genre",
+  "game-refs": "Official art of real games by genre",
   logos: "Game branding and icon composition",
   "map-refs": "Environment, layout and lighting references",
-  "motion-references": "Animation, camera and cutscene sequences",
-  previews: "Representative images per category",
+  "motion-references": "Animation and camera frames from Roblox's docs",
   "roblox-docs": "Roblox creator documentation screenshots",
-  sfx: "Sound effects",
-  "style-refs": "Mockups and contact sheets per genre",
+  sfx: "CC0 sound effects",
   thumbnails: "Thumbnail composition",
-  "ui-styles": "Finished interface references",
-  vfx: "Effect references",
-  "visual-refs": "The curated working set",
+  "ui-styles": "Roblox interface captures",
+  "visual-refs": "HUD captures, icons and clips",
 }
 
 const KINDS: Record<string, string> = {

@@ -34,9 +34,9 @@ Build a shop screen for a simulator game. Currency at the top right, a 4x3 grid
 of items, one featured item, and a close button.
 
 REFERENCES
-visual-refs/studs-ui/original/mockup-shop.png
+visual-refs/studs-ui/Stud-Shop.png
 ui-styles/130-real-game-guis/<one-shipped-shop>.png
-ui-styles/10-chunky-candy-buttons/<one-button>.png
+ui-styles/120-community-shops/<one-product-card>.webp
 
 STYLE
 Palette   bg #1b1f2a, surface #232936, stroke #303849,

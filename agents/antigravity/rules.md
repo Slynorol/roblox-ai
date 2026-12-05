@@ -19,17 +19,27 @@ Before writing UI, art, VFX, animation or map code:
 
 | Task | Folder |
 | :--- | :--- |
-| Whole GUI look | `ui-styles/`, `previews/*-user-interface/` |
-| Stud-style menus, shops, HUDs | `visual-refs/studs-ui/` |
-| Icons | `visual-refs/icons/` |
-| Maps, environments, lighting | `map-refs/` |
-| Thumbnails, icons by genre | `game-refs/`, `thumbnails/` |
-| Logos | `logos/` |
-| VFX | `vfx/`, `previews/vfx-*/` |
-| Animation | `animations/`, `motion-references/` |
-| Cutscenes, camera | `cutscenes/` |
+| What a genre looks like (official icons and thumbnails) | `game-refs/`, `thumbnails/` |
+| Real in-game menus, shops and HUDs | `ui-styles/` |
+| Stud HUDs and sports menus | `visual-refs/studs-ui/`, `visual-refs/sports/` |
+| Icons and logos | `visual-refs/icons/`, `logos/` |
+| Maps, environments, lighting | `map-refs/`, `x-refs/maps.md` |
+| VFX | `x-refs/vfx.md` |
+| Animation and combat feel | `x-refs/animation.md`, `x-refs/combat.md`, `motion-references/animation/` |
+| Cutscenes and camera | `x-refs/cinematics.md`, `motion-references/camera/` |
+| Interface motion and tooling | `x-refs/ui.md` |
+| Models | `x-refs/models.md` |
+| Systems and physics | `x-refs/systems.md` |
 | Studio feature screenshots | `roblox-docs/` |
-| Sound effects | `sfx/cc0-audio/` (CC0 only) |
+| Sound | `sfx/cc0-audio/` (CC0), `x-refs/audio.md` |
+
+## Real games and creator posts
+
+- `roblox-refs games <words>`, or the `search_games` MCP tool: real Roblox
+  experiences with their link, official art and a note on what the art does well.
+- `roblox-refs posts <words>`, or `search_posts`: posts by Roblox creators on X.
+  Most are videos you cannot watch. Give the user the links and describe each
+  one only by its note.
 
 Search from a shell with:
 
