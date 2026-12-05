@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Boss parry cutscene | [@Aaroncyyy](https://x.com/Aaroncyyy) | video | 2022-09-18 | [Watch](https://x.com/Aaroncyyy/status/1571530956271681538) |
 | Over The Seas movement trailer | [@_3Leon](https://x.com/_3Leon) | video | 2022-09-11 | [Watch](https://x.com/_3Leon/status/1569047605681995777) |
 | Boss second-phase cutscene with struggle sparks | [@Aaroncyyy](https://x.com/Aaroncyyy) | video | 2022-08-27 | [Watch](https://x.com/Aaroncyyy/status/1563566898167418884) |
 | Parenthood game trailer | [@Shift4D](https://x.com/Shift4D) | video | 2020-12-05 | [Watch](https://x.com/Shift4D/status/1335237494544199681) |
