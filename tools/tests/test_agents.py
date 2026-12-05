@@ -37,7 +37,7 @@ def test_every_doc_names_folders_that_exist():
     """
     from roblox_refs.catalog import COLLECTIONS
 
-    allowed = set(COLLECTIONS) | {"agents", "docs", "references", "skill", "tools"}
+    allowed = set(COLLECTIONS) | {"agents", "docs", "references", "skill", "tools", "x-refs"}
     mentioned = re.compile(r"`([a-z][a-z0-9-]+)/")
     for doc in DOCS:
         text = doc.read_text(encoding="utf-8")

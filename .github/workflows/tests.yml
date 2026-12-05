@@ -26,6 +26,7 @@ jobs:
             references
             skill
             tools
+            x-refs
       - uses: astral-sh/setup-uv@v10.4.0
         with:
           python-version: ${{ matrix.python }}

@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 import pytest
 
@@ -95,3 +96,10 @@ def test_cli_lists_games_and_posts(library, capsys):
     assert main(["--root", str(library), "posts", "splash"]) == 0
     assert "https://x.com/maker/status/2" in capsys.readouterr().out
     assert main(["--root", str(library), "posts", "nothing-here"]) == 1
+
+
+def test_this_repository_records_are_sound():
+    repo = Path(__file__).resolve().parents[2]
+    if not (repo / "x-refs").is_dir():
+        pytest.skip("x-refs was not downloaded")
+    assert check_records(repo) == []
