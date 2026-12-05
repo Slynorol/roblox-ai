@@ -4,6 +4,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Rain and greenery showcase | [@Zesti03](https://x.com/Zesti03) | video | 2025-03-03 | [Watch](https://x.com/Zesti03/status/1896536171435692380) |
 | Recreation of a Murder Mystery 2 map | [@CyrphexRBLX](https://x.com/CyrphexRBLX) | image | 2025-02-20 | [Watch](https://x.com/CyrphexRBLX/status/1892665665439318155) |
 | Lobby showcase built over five days | [@moekordofani](https://x.com/moekordofani) | video | 2024-08-10 | [Watch](https://x.com/moekordofani/status/1822374776276410416) |
 | Environment work for The Games | [@Fluorlite](https://x.com/Fluorlite) | image | 2024-08-08 | [Watch](https://x.com/Fluorlite/status/1821605341039358100) |
