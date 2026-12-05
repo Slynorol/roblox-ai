@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Anime Expeditions cutscene snippet with sound | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-06-15 | [Watch](https://x.com/Kumokoiscool/status/2066541989139493130) |
 | The Hunt: Egg Hunt 2026 trailer | [@Koiverse_](https://x.com/Koiverse_) | video | 2026-04-21 | [Watch](https://x.com/Koiverse_/status/2046681984848552198) |
 | Bugmon official trailer | [@hypolygon](https://x.com/hypolygon) | video | 2026-04-12 | [Watch](https://x.com/hypolygon/status/2043144611309527191) |
 | Smooth camera plugin for filming inside Studio | [@gamefamstudios](https://x.com/gamefamstudios) | video | 2026-04-06 | [Watch](https://x.com/gamefamstudios/status/2041229150699372906) |
