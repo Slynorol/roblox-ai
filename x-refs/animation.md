@@ -4,6 +4,7 @@ Character motion, rigs and animation workflow. Links to posts by their creators 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Studio-themed animation short inspired by @ReshAnims | [@TheRankingNoob](https://x.com/TheRankingNoob) | video | 2024-07-11 | [Watch](https://x.com/TheRankingNoob/status/1811487258861597029) |
 | Character moveset with VFX, model and animation credits | [@polyrarisu](https://x.com/polyrarisu) | video | 2023-04-06 | [Watch](https://x.com/polyrarisu/status/1644039178076954626) |
 | Swimming animation | [@NovaAnimated](https://x.com/NovaAnimated) | video | 2022-12-28 | [Watch](https://x.com/NovaAnimated/status/1608030255104823297) |
 | "Two Things", a short character animation built over a weekend | [@NovaAnimated](https://x.com/NovaAnimated) | video | 2022-10-31 | [Watch](https://x.com/NovaAnimated/status/1587098440609079296) |
