@@ -11,3 +11,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Basketball: Zero](./basketball-zero/) | Current. | 1.2B | [Play](https://www.roblox.com/games/130739873848552) |
 | [NFL Universe Football](./nfl-universe-football/) | NFL Universe Football by Voldex | 1.0B | [Play](https://www.roblox.com/games/2338325648) |
 | [TPS: Street Soccer](./tps-street-soccer/) | TAYFUN7 | 797.0M | [Play](https://www.roblox.com/games/335760407) |
+| [Basketball Legends](./basketball-legends/) | InfinitySports | 790.2M | [Play](https://www.roblox.com/games/14259168147) |
