@@ -5,3 +5,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | Game | Creator | Visits | Link |
 | :--- | :--- | ---: | :--- |
 | [Catalog Avatar Creator](./catalog-avatar-creator/) | Muneeb | 8.4B | [Play](https://www.roblox.com/games/7041939546) |
+| [My Avatar](./my-avatar/) | THINK DIFFERENT. | 547.8M | [Play](https://www.roblox.com/games/75387700043737) |
