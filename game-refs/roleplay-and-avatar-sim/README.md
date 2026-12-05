@@ -9,3 +9,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [MeepCity](./meepcity/) | alexnewtron | 16.3B | [Play](https://www.roblox.com/games/370731277) |
 | [Dress To Impress](./dress-to-impress/) | Dress To Impress Group | 11.4B | [Play](https://www.roblox.com/games/15101393044) |
 | [Royale High](./royale-high/) | callmehbob | 10.5B | [Play](https://www.roblox.com/games/735030788) |
+| [Welcome to Bloxburg](./welcome-to-bloxburg/) | Bloxburg Development | 10.2B | [Play](https://www.roblox.com/games/185655149) |
