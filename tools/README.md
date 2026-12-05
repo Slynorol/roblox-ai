@@ -52,7 +52,11 @@ Then ask for something like *"Look at some pet shop references, then build me an
 | Tool | What it does |
 | :--- | :--- |
 | `list_collections` | Lists the collections, what each is for, and its folders |
-| `search_references` | Finds files by words in their names, filtered by collection, folder or file type |
+| `library_stats` | What this checkout downloaded, and which collections it did not |
+| `search_references` | Finds files by words in their names. `offset` pages |
+| `sample_references` | A random draw, repeatable with `seed` |
+| `describe_reference` | Size, dimensions, frames and a content hash, without viewing the image |
+| `palette_reference` | Dominant colours and their share of the frame |
 | `view_references` | Returns up to 6 images, downscaled. GIFs become a strip of frames. For audio and video it returns the file's location |
 
 The server only reads files inside the collection folders. It indexes them when it starts, so restart it after downloading more.

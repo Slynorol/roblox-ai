@@ -59,6 +59,7 @@ def test_exposes_the_three_tools(media):
         "search_references",
         "sample_references",
         "describe_reference",
+        "palette_reference",
         "view_references",
     ]
 
@@ -132,6 +133,19 @@ def test_describe_reference_rejects_a_path_outside_the_library(media):
     result = call(media, "describe_reference", {"path": "../secret.png"})
     assert result.is_error
     assert "outside the library" in text(result)
+
+
+def test_palette_reference_returns_hex(media):
+    result = call(media, "palette_reference", {"path": STILL, "colours": 3})
+    colours = result.structured_content["result"]
+    assert colours[0]["hex"].startswith("#")
+    assert colours[0]["share"] > 0
+
+
+def test_palette_reference_rejects_audio(media):
+    result = call(media, "palette_reference", {"path": SOUND})
+    assert result.is_error
+    assert "not an image" in text(result)
 
 
 def test_view_shrinks_large_images(media):

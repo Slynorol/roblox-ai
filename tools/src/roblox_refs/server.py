@@ -12,6 +12,7 @@ from PIL import UnidentifiedImageError
 
 from .catalog import COLLECTIONS, describe_collections, find_root, resolve_asset, scan
 from .details import describe
+from .palette import extract_library
 from .render import render_preview
 from .sample import sample
 from .search import SearchIndex
@@ -141,6 +142,19 @@ def create_server(root: Path) -> MCPServer:
         """
         try:
             return describe(root, path)
+        except (ValueError, FileNotFoundError) as error:
+            raise ToolError(str(error)) from error
+
+    @server.tool()
+    def palette_reference(path: str, colours: int = 5) -> list[dict]:
+        """Extract the dominant colours from one library image.
+
+        Args:
+            path: A library path from search_references.
+            colours: How many to return, up to 12.
+        """
+        try:
+            return extract_library(root, path, colours)
         except (ValueError, FileNotFoundError) as error:
             raise ToolError(str(error)) from error
 
