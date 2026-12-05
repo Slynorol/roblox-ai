@@ -12,3 +12,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Welcome to Bloxburg](./welcome-to-bloxburg/) | Bloxburg Development | 10.2B | [Play](https://www.roblox.com/games/185655149) |
 | [Berry Avenue RP](./berry-avenue-rp/) | Amberry Games | 9.1B | [Play](https://www.roblox.com/games/8481844229) |
 | [Work at a Pizza Place](./work-at-a-pizza-place/) | Dued1 | 5.6B | [Play](https://www.roblox.com/games/192800) |
+| [LifeTogether RP](./lifetogether-rp/) | Cinnamon Software | 4.2B | [Play](https://www.roblox.com/games/13967668166) |
