@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Creature-collector animated menus | [@acturko_](https://x.com/acturko_) | video | 2026-02-10 | [Watch](https://x.com/acturko_/status/2021344765082796289) |
 | Unit selection interface | [@unouiux](https://x.com/unouiux) | video | 2026-01-24 | [Watch](https://x.com/unouiux/status/2015115946604806278) |
 | Glossy button and panel styling | [@TENFLEA](https://x.com/TENFLEA) | video | 2026-01-12 | [Watch](https://x.com/TENFLEA/status/2010775703219027990) |
 | Optimised UI blur module | [@cloudbeppXD](https://x.com/cloudbeppXD) | video | 2026-01-11 | [Watch](https://x.com/cloudbeppXD/status/2010445187869507857) |
