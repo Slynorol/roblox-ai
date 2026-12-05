@@ -1,0 +1,7 @@
+# Action games
+
+Real Roblox experiences in this genre. Open a folder for its official icon, thumbnails and what to study.
+
+| Game | Creator | Visits | Link |
+| :--- | :--- | ---: | :--- |
+| [The Strongest Battlegrounds](./the-strongest-battlegrounds/) | Yielding Arts | 19.8B | [Play](https://www.roblox.com/games/10449761463) |
