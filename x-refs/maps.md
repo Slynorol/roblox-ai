@@ -5,6 +5,7 @@ Environments, builds, showcases and lighting studies. Links to posts by their cr
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
 | Heaven-inspired environment | [@AsenDev](https://x.com/AsenDev) | video | 2026-03-09 | [Watch](https://x.com/AsenDev/status/2030918265850257755) |
+| Forest map based on Five Nights at Freddy's 4 | [@OzelBlox](https://x.com/OzelBlox) | image | 2026-03-09 | [Watch](https://x.com/OzelBlox/status/2031002957689340070) |
 | Stylised environment screenshots | [@conecat64](https://x.com/conecat64) | image | 2026-01-19 | [Watch](https://x.com/conecat64/status/2013196155912323171) |
 | Environment clip posted without a caption | [@wuusai](https://x.com/wuusai) | video | 2026-01-02 | [Watch](https://x.com/wuusai/status/2007119694218788884) |
 | Official: texture streaming rollout | [@Roblox](https://x.com/Roblox) | video | 2025-12-12 | [Watch](https://x.com/Roblox/status/1999556509940760782) |
