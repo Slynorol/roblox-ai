@@ -1,0 +1,7 @@
+# RPG games
+
+Real Roblox experiences in this genre. Open a folder for its official icon, thumbnails and what to study.
+
+| Game | Creator | Visits | Link |
+| :--- | :--- | ---: | :--- |
+| [Blox Fruits](./blox-fruits/) | Gamer Robot Inc | 65.8B | [Play](https://www.roblox.com/games/2753915549) |
