@@ -4,6 +4,7 @@ GFX, game covers and icon art. Links to posts by their creators on X, newest fir
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Arsenal collaboration renders | [@EmirpERIF94](https://x.com/EmirpERIF94) | image | 2021-03-16 | [Watch](https://x.com/EmirpERIF94/status/1371863467930570756) |
 | Anime Fighting Simulator season thumbnail | [@ArtszyGFX](https://x.com/ArtszyGFX) | image | 2020-11-03 | [Watch](https://x.com/ArtszyGFX/status/1323692522594574338) |
 | Season update thumbnail | [@rightIess](https://x.com/rightIess) | image | 2020-10-25 | [Watch](https://x.com/rightIess/status/1320360525931466752) |
 | Story-driven robot render | [@Matt_Robloxs](https://x.com/Matt_Robloxs) | image | 2020-08-24 | [Watch](https://x.com/Matt_Robloxs/status/1297767405536661504) |
