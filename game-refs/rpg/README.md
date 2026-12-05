@@ -20,3 +20,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Hunty Zombie](./hunty-zombie/) | HZ DEV | 729.5M | [Play](https://www.roblox.com/games/103754275310547) |
 | [World // Zero Anime RPG](./world-zero-anime-rpg/) | World // Zero | 455.0M | [Play](https://www.roblox.com/games/2727067538) |
 | [Pixel Blade](./pixel-blade/) | Frost Blade Games | 277.1M | [Play](https://www.roblox.com/games/18172550962) |
+| [Project Slayers 2](./project-slayers-2/) | Ouw Productions | 167.1M | [Play](https://www.roblox.com/games/16205713724) |
