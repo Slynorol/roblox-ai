@@ -12,3 +12,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Guts & Blackpowder](./guts-blackpowder/) | Guts & Blackpowder | 647.7M | [Play](https://www.roblox.com/games/12334109280) |
 | [Notoriety: A PAYDAY Experience](./notoriety-a-payday-experience/) | Moonstone Games | 577.3M | [Play](https://www.roblox.com/games/21532277) |
 | [SNIPER DUELS](./sniper-duels/) | LOCKED IN NETWORK | 441.7M | [Play](https://www.roblox.com/games/109397169461300) |
+| [Sniper Arena](./sniper-arena/) | 9D GAME CLUB | 387.5M | [Play](https://www.roblox.com/games/122446657157717) |
