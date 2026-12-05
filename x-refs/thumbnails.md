@@ -4,6 +4,7 @@ GFX, game covers and icon art. Links to posts by their creators on X, newest fir
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Tool that renders thumbnails from a chosen model | [@kasjmirr](https://x.com/kasjmirr) | video | 2025-08-04 | [Watch](https://x.com/kasjmirr/status/1952466325521248268) |
 | Icon made for Pixel Piece | [@ArtszyGFX](https://x.com/ArtszyGFX) | image | 2023-02-02 | [Watch](https://x.com/ArtszyGFX/status/1621280341850734593) |
 | Tower Defense Simulator update thumbnail | [@JAAZIAR_](https://x.com/JAAZIAR_) | image | 2021-11-30 | [Watch](https://x.com/JAAZIAR_/status/1465817477800087554) |
 | Build-themed Bloxburg thumbnail | [@SoftGB](https://x.com/SoftGB) | image | 2021-09-01 | [Watch](https://x.com/SoftGB/status/1433067366871486470) |
