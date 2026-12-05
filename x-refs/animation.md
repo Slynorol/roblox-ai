@@ -4,6 +4,7 @@ Character motion, rigs and animation workflow. Links to posts by their creators 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Extraction scenario: animation, staging and render | [@hp_rexnet](https://x.com/hp_rexnet) | video | 2026-01-16 | [Watch](https://x.com/hp_rexnet/status/2011959053639962955) |
 | Procedural animation with IK foot planting, shown at one third speed | [@DonaldFReynolds](https://x.com/DonaldFReynolds) | video | 2025-10-03 | [Watch](https://x.com/DonaldFReynolds/status/1973943073597239312) |
 | Character animation practice clip | [@CVswhndja](https://x.com/CVswhndja) | video | 2024-12-27 | [Watch](https://x.com/CVswhndja/status/1872626847097475325) |
 | Spider-Verse styled animation with stepped timing | [@Shapelybox](https://x.com/Shapelybox) | video | 2024-10-04 | [Watch](https://x.com/Shapelybox/status/1842281073012539764) |
