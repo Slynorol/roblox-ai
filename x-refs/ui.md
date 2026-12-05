@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Plugin for dragging UI values | [@zeeplaysh](https://x.com/zeeplaysh) | video | 2026-07-04 | [Watch](https://x.com/zeeplaysh/status/2073327805018808587) |
 | Screen transition library | [@Mischief_RBX](https://x.com/Mischief_RBX) | video | 2026-06-18 | [Watch](https://x.com/Mischief_RBX/status/2067532932948897896) |
 | Interface update for a live game | [@vitianvoyage](https://x.com/vitianvoyage) | video | 2026-06-06 | [Watch](https://x.com/vitianvoyage/status/2063320216977736086) |
 | Design-tool style UI editor plugin | [@electrickflare](https://x.com/electrickflare) | video | 2026-05-30 | [Watch](https://x.com/electrickflare/status/2060613950086254740) |
