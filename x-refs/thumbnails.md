@@ -4,6 +4,7 @@ GFX, game covers and icon art. Links to posts by their creators on X, newest fir
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Update thumbnail | [@BelaelanelaGFXX](https://x.com/BelaelanelaGFXX) | image | 2026-11-21 | [Watch](https://x.com/BelaelanelaGFXX/status/2124038201656696975) |
 | Event thumbnail for Solar Requiem | [@Gab7497](https://x.com/Gab7497) | image | 2026-10-09 | [Watch](https://x.com/Gab7497/status/2108588043083071689) |
 | Sun and moon themed thumbnail | [@Gab7497](https://x.com/Gab7497) | image | 2026-10-02 | [Watch](https://x.com/Gab7497/status/2106057946622783927) |
 | Importing marketplace accessories into renders | [@renderbux](https://x.com/renderbux) | video | 2026-09-09 | [Watch](https://x.com/renderbux/status/2097750634363592748) |
