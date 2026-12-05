@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Cutscene VFX for Anime Expeditions | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-08-10 | [Watch](https://x.com/Kumokoiscool/status/2086837256220778664) |
 | Cutscene built in about two hours, with VFX and sound | [@Malvfx](https://x.com/Malvfx) | video | 2026-07-19 | [Watch](https://x.com/Malvfx/status/2078799653122736196) |
 | Scrapbook Saga trailer showing areas and characters | [@FadedB_Fox](https://x.com/FadedB_Fox) | video | 2026-07-19 | [Watch](https://x.com/FadedB_Fox/status/2078975840872800574) |
 | Part of an Ichigo cutscene, strong lighting and colour | [@Kumokoiscool](https://x.com/Kumokoiscool) | video | 2026-06-30 | [Watch](https://x.com/Kumokoiscool/status/2072067243131744448) |
