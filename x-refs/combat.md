@@ -4,6 +4,7 @@ Movesets, parkour, controllers and cameras in play. Links to posts by their crea
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Improved hit response on characters | [@PoptartNoahh](https://x.com/PoptartNoahh) | video | 2026-10-08 | [Watch](https://x.com/PoptartNoahh/status/2108225565673316555) |
 | 2.5D camera and movement | [@CoyannRBX](https://x.com/CoyannRBX) | video | 2026-09-29 | [Watch](https://x.com/CoyannRBX/status/2104964429477785613) |
 | Moveset rework progress | [@AtopTheHeap](https://x.com/AtopTheHeap) | video | 2026-09-26 | [Watch](https://x.com/AtopTheHeap/status/2103958305026478530) |
 | Forsaken sneak peek of a full character moveset in action | [@rblxforsaken](https://x.com/rblxforsaken) | video | 2026-05-01 | [Watch](https://x.com/rblxforsaken/status/2050015746374127898) |
