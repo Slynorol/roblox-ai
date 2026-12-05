@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Sol's RNG collaboration cutscene | [@D1verg3nt1](https://x.com/D1verg3nt1) | video | 2026-11-28 | [Watch](https://x.com/D1verg3nt1/status/2126796162321572103) |
 | Steel Ball Run style ability cinematic | [@HowlyFX](https://x.com/HowlyFX) | video | 2026-11-08 | [Watch](https://x.com/HowlyFX/status/2119376555344552388) |
 | First-person camera motion test | [@Thelord400005](https://x.com/Thelord400005) | video | 2026-10-25 | [Watch](https://x.com/Thelord400005/status/2114397284792476097) |
 | Camera shake using Sleitnick's CameraShaker module | [@pawfishh](https://x.com/pawfishh) | video | 2026-10-21 | [Watch](https://x.com/pawfishh/status/2112975842275942410) |
