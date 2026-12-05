@@ -14,3 +14,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Forsaken](./forsaken/) | Forsaken Dev Team | 6.0B | [Play](https://www.roblox.com/games/18687417158) |
 | [Natural Disaster Survival](./natural-disaster-survival/) | Stickmasterluke | 4.6B | [Play](https://www.roblox.com/games/189707) |
 | [3008](./3008/) | uglyburger0 | 3.4B | [Play](https://www.roblox.com/games/2768379856) |
+| [Animal Hospital](./animal-hospital/) | Animal Anomaly | 2.6B | [Play](https://www.roblox.com/games/78515283254292) |
