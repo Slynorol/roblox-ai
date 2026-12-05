@@ -49,3 +49,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Rensselaer County](./rensselaer-county/) | Rensselaer County Official | 362.9M | [Play](https://www.roblox.com/games/4637668954) |
 | [Tank Game](./tank-game/) | 7x3 | 289.7M | [Play](https://www.roblox.com/games/119789365111500) |
 | [Super Power Training Simulator](./super-power-training-simulator/) | The State of Mind | 258.9M | [Play](https://www.roblox.com/games/2202352383) |
+| [Rebirth Champions: Ultimate](./rebirth-champions-ultimate/) | Powerful Studio | 258.0M | [Play](https://www.roblox.com/games/74260430392611) |
