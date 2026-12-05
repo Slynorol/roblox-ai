@@ -14,3 +14,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Work at a Pizza Place](./work-at-a-pizza-place/) | Dued1 | 5.6B | [Play](https://www.roblox.com/games/192800) |
 | [LifeTogether RP](./lifetogether-rp/) | Cinnamon Software | 4.2B | [Play](https://www.roblox.com/games/13967668166) |
 | [Gacha Online RP](./gacha-online-rp/) | SnowdustDev | 3.0B | [Play](https://www.roblox.com/games/5289509545) |
+| [Creatures of Sonaria Survive Kaiju Animals](./creatures-of-sonaria-survive-kaiju-animals/) | Sonar Studios | 2.3B | [Play](https://www.roblox.com/games/5233782396) |
