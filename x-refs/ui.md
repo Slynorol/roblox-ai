@@ -4,6 +4,7 @@ Menus, HUDs, transitions and UI tooling. Links to posts by their creators on X, 
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Shooter HUD in action | [@yuabbish](https://x.com/yuabbish) | video | 2026-08-10 | [Watch](https://x.com/yuabbish/status/2086676061824176435) |
 | Interface matched to a reference style | [@kyzenith](https://x.com/kyzenith) | image | 2026-07-30 | [Watch](https://x.com/kyzenith/status/2082730083006259592) |
 | Plugin for dragging UI values | [@zeeplaysh](https://x.com/zeeplaysh) | video | 2026-07-04 | [Watch](https://x.com/zeeplaysh/status/2073327805018808587) |
 | Screen transition library | [@Mischief_RBX](https://x.com/Mischief_RBX) | video | 2026-06-18 | [Watch](https://x.com/Mischief_RBX/status/2067532932948897896) |
