@@ -9,3 +9,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Piggy](./piggy/) | Piggy Dev Team | 14.5B | [Play](https://www.roblox.com/games/4623386862) |
 | [Evade](./evade/) | Hexagon Development Community | 9.6B | [Play](https://www.roblox.com/games/9872472334) |
 | [Dandy's World](./dandys-world/) | BlushCrunch Studio | 8.1B | [Play](https://www.roblox.com/games/16116270224) |
+| [DOORS](./doors/) | LSPLASH | 8.1B | [Play](https://www.roblox.com/games/6516141723) |
