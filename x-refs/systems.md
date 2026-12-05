@@ -4,6 +4,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Screen-space reflections implemented in Roblox | [@tabby0x](https://x.com/tabby0x) | video | 2026-09-18 | [Watch](https://x.com/tabby0x/status/2100748683373404534) |
 | Water physics | [@AusraUmi](https://x.com/AusraUmi) | video | 2026-09-16 | [Watch](https://x.com/AusraUmi/status/2100105257326149648) |
 | Mining system with progressive cracking | [@MountLabs](https://x.com/MountLabs) | video | 2026-09-15 | [Watch](https://x.com/MountLabs/status/2099737253564060083) |
 | Boss fight with parries, posture breaks and phases | [@SKATERSTUDIOS](https://x.com/SKATERSTUDIOS) | video | 2026-09-14 | [Watch](https://x.com/SKATERSTUDIOS/status/2099321342143222096) |
