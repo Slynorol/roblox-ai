@@ -4,6 +4,7 @@ Cutscenes, trailers and camera work. Links to posts by their creators on X, newe
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Cutscene practice with VFX | [@1of1reborn](https://x.com/1of1reborn) | video | 2026-03-30 | [Watch](https://x.com/1of1reborn/status/2038409065454329959) |
 | Forsaken update trailer introducing a new survivor | [@rblxforsaken](https://x.com/rblxforsaken) | video | 2026-03-19 | [Watch](https://x.com/rblxforsaken/status/2034440362098401347) |
 | Action camera animation | [@MA_ABU](https://x.com/MA_ABU) | video | 2025-12-22 | [Watch](https://x.com/MA_ABU/status/2003070091781685735) |
 | Eleon Adventures official trailer | [@EleonsOnline](https://x.com/EleonsOnline) | video | 2025-12-08 | [Watch](https://x.com/EleonsOnline/status/1998091890919616687) |
