@@ -4,6 +4,7 @@ Particles, impacts, auras, slashes and effect tools. Links to posts by their cre
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Showcase effect from a plugin developer | [@qwinkletee](https://x.com/qwinkletee) | video | 2026-10-02 | [Watch](https://x.com/qwinkletee/status/2106021632003482091) |
 | Body aura on avatar clothing | [@starfall_wav](https://x.com/starfall_wav) | video | 2026-09-25 | [Watch](https://x.com/starfall_wav/status/2103336695097647237) |
 | Storm themed body aura | [@cloudssradar](https://x.com/cloudssradar) | video | 2026-09-25 | [Watch](https://x.com/cloudssradar/status/2103361620558893398) |
 | Slash effect | [@flammesvfx](https://x.com/flammesvfx) | video | 2026-09-13 | [Watch](https://x.com/flammesvfx/status/2099186005425217868) |
