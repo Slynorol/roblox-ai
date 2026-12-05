@@ -5,6 +5,7 @@ Physics, vehicles, tools and engine experiments. Links to posts by their creator
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
 | Character wings driven by SmartBone | [@W4YK3S](https://x.com/W4YK3S) | video | 2026-07-19 | [Watch](https://x.com/W4YK3S/status/2078833182992990591) |
+| Brick building system | [@SlimyDev](https://x.com/SlimyDev) | video | 2026-07-19 | [Watch](https://x.com/SlimyDev/status/2078956026355732881) |
 | Fully custom car system | [@devxrxs](https://x.com/devxrxs) | video | 2026-07-14 | [Watch](https://x.com/devxrxs/status/2076886368798585286) |
 | Soft-body style character and performance notes | [@MrChickenRocket](https://x.com/MrChickenRocket) | video | 2026-07-13 | [Watch](https://x.com/MrChickenRocket/status/2076559535066779814) |
 | Physics-driven mechanic | [@hoob3D](https://x.com/hoob3D) | video | 2026-07-11 | [Watch](https://x.com/hoob3D/status/2076016230876811586) |
