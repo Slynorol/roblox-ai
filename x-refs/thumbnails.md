@@ -4,6 +4,7 @@ GFX, game covers and icon art. Links to posts by their creators on X, newest fir
 
 | What to look at | Creator | Media | Posted | Post |
 | :--- | :--- | :--- | :--- | :--- |
+| Sun and moon themed thumbnail | [@Gab7497](https://x.com/Gab7497) | image | 2026-10-02 | [Watch](https://x.com/Gab7497/status/2106057946622783927) |
 | Importing marketplace accessories into renders | [@renderbux](https://x.com/renderbux) | video | 2026-09-09 | [Watch](https://x.com/renderbux/status/2097750634363592748) |
 | Boss lineup artwork | [@Gab7497](https://x.com/Gab7497) | image | 2026-08-17 | [Watch](https://x.com/Gab7497/status/2089327049198502276) |
 | Skin crate promotional thumbnail | [@Gab7497](https://x.com/Gab7497) | image | 2026-06-24 | [Watch](https://x.com/Gab7497/status/2069626460227158402) |
