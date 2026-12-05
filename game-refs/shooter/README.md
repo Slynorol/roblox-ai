@@ -8,3 +8,4 @@ Real Roblox experiences in this genre. Open a folder for its official icon, thum
 | [Arsenal](./arsenal/) | ROLVe | 6.3B | [Play](https://www.roblox.com/games/286090429) |
 | [Phantom Forces](./phantom-forces/) | StyLiS Studios | 1.8B | [Play](https://www.roblox.com/games/292439477) |
 | [Hypershot](./hypershot/) | Frosted Studio | 1.5B | [Play](https://www.roblox.com/games/17516596118) |
+| [One Tap](./one-tap/) | Stringless Banjo | 726.1M | [Play](https://www.roblox.com/games/90568084448279) |
