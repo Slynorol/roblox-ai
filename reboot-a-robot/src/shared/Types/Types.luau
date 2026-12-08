@@ -26,12 +26,14 @@ export type Repair = {
 export type BenchJob = {
 	uid: string,
 	model: string,
+	variant: string,
 	state: string,
 	stateStart: number,
 	stateDuration: number,
 	patches: { number }, -- rust hp per patch
 	repairs: { Repair },
 	bonus: boolean,
+	rebootSeconds: number,
 	result: { value: number, quality: number, xp: number, isNew: boolean }?,
 	rewarded: boolean,
 }
@@ -47,6 +49,7 @@ export type Profile = {
 	researchDone: { [string]: boolean },
 	discovered: { [string]: boolean },
 	mastery: { [string]: number },
+	streaks: { [string]: number }, -- consecutive 3-star restorations per model
 	robots: { [string]: RobotRecord },
 	nextSerial: number,
 	bench: BenchJob?,

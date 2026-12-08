@@ -74,5 +74,13 @@
     "minContribution": 10,
     "rewardCredits": [400, 900, 1800, 3500],
     "rewardResearch": [5, 10, 20, 40]
-  }
+  },
+  "variants": [
+    { "id": "copper",      "name": "Copper",      "multiplier": 1.10, "rule": "first_three_star", "count": 1,  "requiresResearch": "" },
+    { "id": "chrome",      "name": "Chrome",      "multiplier": 1.25, "rule": "mastery",          "count": 5,  "requiresResearch": "" },
+    { "id": "neon",        "name": "Neon",        "multiplier": 1.50, "rule": "mastery",          "count": 10, "requiresResearch": "variant_lab" },
+    { "id": "prototype",   "name": "Prototype",   "multiplier": 1.80, "rule": "perfect_streak",   "count": 3,  "requiresResearch": "variant_lab" },
+    { "id": "golden",      "name": "Golden",      "multiplier": 2.00, "rule": "mastery",          "count": 25, "requiresResearch": "variant_lab" },
+    { "id": "holographic", "name": "Holographic", "multiplier": 3.00, "rule": "mastery",          "count": 50, "requiresResearch": "variant_lab" }
+  ]
 }

@@ -42,6 +42,7 @@ function ProfileSchema.new(now: number): any
 		researchDone = {},
 		discovered = {},
 		mastery = {},
+		streaks = {},
 		robots = {},
 		nextSerial = 1,
 		bench = nil,
@@ -147,9 +148,12 @@ function ProfileSchema.sanitize(p: any, now: number): any
 		end
 		p[key] = t
 	end
-	p.mastery = tbl(p.mastery)
-	for k, v in p.mastery do
-		p.mastery[k] = if Formulas.robotStats(k) then math.floor(num(v, 0, 0)) else nil
+	for _, key in { "mastery", "streaks" } do
+		local t = tbl(p[key])
+		for k, v in t do
+			t[k] = if Formulas.robotStats(k) then math.floor(num(v, 0, 0)) else nil
+		end
+		p[key] = t
 	end
 	p.robots = tbl(p.robots)
 	for uid, r in p.robots do

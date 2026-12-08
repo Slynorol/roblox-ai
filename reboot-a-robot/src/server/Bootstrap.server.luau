@@ -16,6 +16,18 @@ local ORDER = {
 	"PlayerDataService",
 	"WorldService",
 	"PlotService",
+	"MonetizationService",
+	"EconomyService",
+	"SettingsService",
+	"InventoryService",
+	"SalvageService",
+	"RestorationService",
+	"UpgradeService",
+	"ResearchService",
+	"ContractService",
+	"AutomationService",
+	"CoopService",
+	"DevService",
 }
 
 local registry: { [string]: any } = {}
