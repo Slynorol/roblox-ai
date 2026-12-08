@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "notes": "Single source of truth for balance. Read by Formulas.luau and tools/simulate_economy.py. Money is integer Credits; rates are per second unless named otherwise.",
+  "level": { "xpBase": 40, "xpExponent": 2.0, "maxLevel": 60 },
+  "restoration": {
+    "patchHp": 1.0,
+    "cleanRatePerSecond": 1.9,
+    "deliverySeconds": 2.6,
+    "coreInstallSeconds": 1.4,
+    "rebootSeconds": 2.2,
+    "rebootSecondsShort": 0.9,
+    "precisionZoneStart": 0.52,
+    "precisionZoneEnd": 0.74,
+    "precisionTolerance": 0.06,
+    "qualityMultipliers": [1.0, 1.15, 1.3],
+    "xpPerValue": 1.0,
+    "discoveryResearch": 6
+  },
+  "robots": {
+    "tin_bot":               { "era": 1, "tier": 1,  "value": 40,   "salvageCost": 0,    "salvageComponents": 0,  "unlockLevel": 1,  "repairSeconds": 2.4, "workPower": 1.0,  "components": 1 },
+    "roller_bot":            { "era": 1, "tier": 2,  "value": 78,   "salvageCost": 12,   "salvageComponents": 0,  "unlockLevel": 2,  "repairSeconds": 2.8, "workPower": 1.8,  "components": 2 },
+    "bolt_bot":              { "era": 1, "tier": 3,  "value": 135,  "salvageCost": 28,   "salvageComponents": 0,  "unlockLevel": 3,  "repairSeconds": 3.2, "workPower": 2.8,  "components": 3 },
+    "scrubber_bot":          { "era": 1, "tier": 4,  "value": 215,  "salvageCost": 50,   "salvageComponents": 0,  "unlockLevel": 5,  "repairSeconds": 3.6, "workPower": 4.0,  "components": 4 },
+    "clockwork_bot":         { "era": 1, "tier": 5,  "value": 340,  "salvageCost": 85,   "salvageComponents": 2,  "unlockLevel": 7,  "repairSeconds": 4.0, "workPower": 5.4,  "components": 6 },
+    "mini_loader":           { "era": 1, "tier": 6,  "value": 520,  "salvageCost": 140,  "salvageComponents": 4,  "unlockLevel": 9,  "repairSeconds": 4.5, "workPower": 7.0,  "components": 8 },
+    "hydraulic_bot":         { "era": 2, "tier": 7,  "value": 900,  "salvageCost": 240,  "salvageComponents": 8,  "unlockLevel": 12, "repairSeconds": 4.8, "workPower": 9.0,  "components": 11 },
+    "welding_bot":           { "era": 2, "tier": 8,  "value": 1350, "salvageCost": 360,  "salvageComponents": 12, "unlockLevel": 14, "repairSeconds": 5.0, "workPower": 11.5, "components": 14 },
+    "magnet_bot":            { "era": 2, "tier": 9,  "value": 2000, "salvageCost": 540,  "salvageComponents": 16, "unlockLevel": 16, "repairSeconds": 5.2, "workPower": 14.0, "components": 18 },
+    "cargo_titan":           { "era": 2, "tier": 10, "value": 3000, "salvageCost": 800,  "salvageComponents": 22, "unlockLevel": 18, "repairSeconds": 5.6, "workPower": 17.0, "components": 22 },
+    "industrial_fabricator": { "era": 2, "tier": 11, "value": 4500, "salvageCost": 1200, "salvageComponents": 30, "unlockLevel": 20, "repairSeconds": 6.0, "workPower": 20.0, "components": 28 }
+  },
+  "upgrades": [
+    { "id": "clean_power",      "base": 75,   "growth": 1.42, "componentBase": 0,  "componentFromLevel": 8, "componentGrowth": 1.3, "effectPerLevel": 0.20, "maxLevel": 40, "requiresLevel": 1 },
+    { "id": "repair_speed",     "base": 140,  "growth": 1.45, "componentBase": 0,  "componentFromLevel": 8, "componentGrowth": 1.3, "effectPerLevel": 0.15, "maxLevel": 30, "requiresLevel": 2 },
+    { "id": "tool_quality",     "base": 220,  "growth": 1.50, "componentBase": 0,  "componentFromLevel": 6, "componentGrowth": 1.3, "effectPerLevel": 0.12, "maxLevel": 30, "requiresLevel": 3 },
+    { "id": "conveyor_speed",   "base": 160,  "growth": 1.55, "componentBase": 0,  "componentFromLevel": 5, "componentGrowth": 1.3, "effectPerLevel": 0.15, "maxLevel": 15, "requiresLevel": 2 },
+    { "id": "storage",          "base": 300,  "growth": 1.70, "componentBase": 4,  "componentFromLevel": 1, "componentGrowth": 1.4, "effectPerLevel": 4,    "maxLevel": 10, "requiresLevel": 4 },
+    { "id": "assistant_slots",  "base": 400,  "growth": 2.60, "componentBase": 10, "componentFromLevel": 2, "componentGrowth": 1.6, "effectPerLevel": 1,    "maxLevel": 6,  "requiresLevel": 4 },
+    { "id": "automation",       "base": 900,  "growth": 1.60, "componentBase": 8,  "componentFromLevel": 0, "componentGrowth": 1.35, "effectPerLevel": 0.15, "maxLevel": 25, "requiresLevel": 6 },
+    { "id": "research_rate",    "base": 700,  "growth": 1.60, "componentBase": 6,  "componentFromLevel": 0, "componentGrowth": 1.35, "effectPerLevel": 0.15, "maxLevel": 25, "requiresLevel": 7 },
+    { "id": "offline_capacity", "base": 1500, "growth": 2.00, "componentBase": 20, "componentFromLevel": 0, "componentGrowth": 1.6, "effectPerLevel": 1,    "maxLevel": 6,  "requiresLevel": 8 }
+  ],
+  "inventory": {
+    "baseStorage": 12,
+    "baseDisplay": 6,
+    "passStorageBonus": 12,
+    "passDisplayBonus": 6,
+    "passAssistantBonus": 2,
+    "passOfflineBonusHours": 2
+  },
+  "stations": {
+    "matchMultiplier": 1.5,
+    "bench":    { "cleanPerPower": 0.22, "repairBoostPerPower": 0.12, "repairBoostCap": 2.5 },
+    "sorter":   { "componentsPerMinutePerPower": 1.2 },
+    "research": { "researchPerMinutePerPower": 0.6 },
+    "line":     { "secondsPerRobotPerPower": 70, "valueShare": 0.45, "maxTier": 3 }
+  },
+  "offline": { "baseCapHours": 2, "efficiency": 1.0 },
+  "unlocks": { "componentsLevel": 3, "researchLevel": 3, "assistantsLevel": 4 },
+  "discovery": { "bonusEvery": 6 },
+  "research": [
+    { "id": "parts_sorter",       "rd": 0,   "credits": 250,   "components": 0,   "requires": [],                                  "requiresLevel": 4 },
+    { "id": "research_desk",      "rd": 15,  "credits": 400,   "components": 5,   "requires": ["parts_sorter"],                    "requiresLevel": 5 },
+    { "id": "restoration_line",   "rd": 30,  "credits": 2000,  "components": 20,  "requires": ["parts_sorter"],                    "requiresLevel": 6 },
+    { "id": "line_tier_2",        "rd": 60,  "credits": 5000,  "components": 60,  "requires": ["restoration_line"],                "requiresLevel": 8 },
+    { "id": "variant_lab",        "rd": 45,  "credits": 2500,  "components": 30,  "requires": ["research_desk"],                   "requiresLevel": 7 },
+    { "id": "industrial_licence", "rd": 120, "credits": 12000, "components": 150, "requires": ["line_tier_2", "research_desk"],    "requiresLevel": 10, "requiresAllEraDiscovered": 1 },
+    { "id": "pressure_washer",    "rd": 80,  "credits": 9000,  "components": 120, "requires": ["industrial_licence"],              "requiresLevel": 11 },
+    { "id": "welding_station",    "rd": 100, "credits": 14000, "components": 160, "requires": ["industrial_licence"],              "requiresLevel": 13 },
+    { "id": "automated_sorter",   "rd": 140, "credits": 20000, "components": 220, "requires": ["pressure_washer"],                 "requiresLevel": 15 }
+  ],
+  "coop": {
+    "stageComponents": [150, 300, 500, 800],
+    "minContribution": 10,
+    "rewardCredits": [400, 900, 1800, 3500],
+    "rewardResearch": [5, 10, 20, 40]
+  }
+}
